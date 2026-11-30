@@ -99,6 +99,10 @@
 	width: max-content;
 	animation: defile 60s linear infinite;
 }
+.villes:focus-visible {
+	outline: 3px solid var(--orange-text);
+	outline-offset: -3px;
+}
 .villes:hover .rail {
 	animation-play-state: paused;
 }

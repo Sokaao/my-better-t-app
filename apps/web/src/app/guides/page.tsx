@@ -35,13 +35,13 @@ export default function GuidesPage() {
 
 			<section className="sec">
 				<div className="wrap">
-					{guides.length === 0 && <p>Le premier guide arrive bientôt.</p>}
 					<ul className={s.cards}>
 						<li className={s.card}>
 							<h2>
-								<Link href="/guides/organismes-de-formation">{FORMATION.h1}</Link>
+								<Link href="/guides/organismes-de-formation">Organismes de formation : suivi des stagiaires et preuves Qualiopi</Link>
 							</h2>
-							<p>Guide métier : {FORMATION.description}</p>
+							<p>{FORMATION.description}</p>
+							<p className={s.date}>Guide métier</p>
 						</li>
 						{guides.map((g) => (
 							<li key={g.slug} className={s.card}>

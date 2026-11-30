@@ -1,11 +1,12 @@
 import Link from "next/link";
 import Shell from "@/components/site2026/Shell";
 import JsonLd from "@/components/seo/JsonLd";
-import { breadcrumbLd, faqPageLd, graph } from "@/components/seo/schemas";
+import { breadcrumbTrailLd, faqPageLd, graph } from "@/components/seo/schemas";
 import type { NicheContent } from "./types";
 import SuiviStagiaires from "./illus/SuiviStagiaires";
 import VisiteMobile from "./illus/VisiteMobile";
 import s from "./niche.module.css";
+import g from "@/components/site2026/guides/guide.module.css";
 
 // Gabarit des pages métier (une page par niche), rendu côté serveur.
 export default function NichePage({ content }: { content: NicheContent }) {
@@ -13,9 +14,17 @@ export default function NichePage({ content }: { content: NicheContent }) {
 
 	return (
 		<Shell>
-			<JsonLd data={graph(breadcrumbLd(content.breadcrumb, `/${content.slug}`), faqPageLd(`/${content.slug}`, content.faq))} />
+			<JsonLd data={graph(breadcrumbTrailLd(`/${content.slug}`, [
+				{ name: "Guides", path: "/guides" },
+				{ name: content.breadcrumb, path: `/${content.slug}` },
+			]), faqPageLd(`/${content.slug}`, content.faq))} />
 			<section className="hero">
 				<div className="wrap">
+					<nav className={g.crumbs} aria-label="Fil d'Ariane">
+						<Link href="/">Accueil</Link>
+						<span aria-hidden="true">›</span>
+						<Link href="/guides">Guides</Link>
+					</nav>
 					<p className="eyebrow">{content.eyebrow}</p>
 					<h1 className="h1">{content.h1}</h1>
 					<p className="sub">{content.intro}</p>

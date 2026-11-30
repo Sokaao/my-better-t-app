@@ -43,7 +43,7 @@ export default function ZoneInterventionPage() {
 					<div className="hero-cta">
 						<Link href="/diagnostic" className="cta big">Faire mon diagnostic</Link>
 					</div>
-					<div className={s.villes} aria-label="Villes où j'interviens sur place" role="region">
+					<div className={s.villes} aria-label="Villes où j'interviens sur place" role="region" tabIndex={0}>
 						<div className={s.rail}>
 							<ul>
 								{VILLES.map((v) => (
