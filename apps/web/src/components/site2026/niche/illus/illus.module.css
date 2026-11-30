@@ -9,7 +9,7 @@
 	background: #fff;
 	border: 1px solid var(--line);
 	border-radius: 20px;
-	box-shadow: 0 30px 70px -40px rgb(15 23 42 / .35);
+	box-shadow: var(--shadow-card);
 	text-align: left;
 }
 

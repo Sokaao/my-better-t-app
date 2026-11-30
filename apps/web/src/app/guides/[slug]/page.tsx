@@ -9,6 +9,7 @@ import Inline from "@/components/site2026/guides/Inline";
 import CopyButton from "@/components/site2026/guides/CopyButton";
 import TocAside from "@/components/site2026/guides/TocAside";
 import Illus from "@/components/site2026/guides/illus/Illus";
+import Ecran from "@/components/site2026/guides/ecrans/Ecran";
 import { formatDateFr, getAllGuides, getGuide, type Block } from "@/lib/guides";
 import s from "@/components/site2026/guides/guide.module.css";
 
@@ -105,6 +106,8 @@ function BlockView({ block }: { block: Block }) {
 					</figcaption>
 				</figure>
 			);
+		case "ecran":
+			return <Ecran data={block} />;
 		case "exergue":
 			// répète une phrase du texte : masquée aux lecteurs d'écran pour ne pas la lire deux fois
 			return (
@@ -115,7 +118,21 @@ function BlockView({ block }: { block: Block }) {
 	}
 }
 
+const UNSPLASH_SUFFIX = " / Unsplash";
+
+// « Photo : Prénom Nom / Unsplash » : seul le mot « Unsplash » est le lien vers la page de la photo (format de la maquette validée).
+// Un autre format de crédit reste entièrement cliquable, comme avant.
 function PhotoCredit({ credit, creditUrl }: { credit: string; creditUrl?: string }) {
+	if (creditUrl && credit.endsWith(UNSPLASH_SUFFIX)) {
+		return (
+			<>
+				{credit.slice(0, -UNSPLASH_SUFFIX.length)} /{" "}
+				<a href={creditUrl} rel="noopener" target="_blank">
+					Unsplash
+				</a>
+			</>
+		);
+	}
 	return creditUrl ? (
 		<a href={creditUrl} rel="noopener" target="_blank">
 			{credit}
