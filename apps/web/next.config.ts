@@ -18,6 +18,7 @@ const nextConfig: NextConfig = {
 			{ source: "/admin/:path*", destination: "/", permanent: false },
 			{ source: "/onboarding/:path*", destination: "/", permanent: false },
 			{ source: "/onboarding-celofat", destination: "/", permanent: false },
+			{ source: "/organismes-de-formation", destination: "/guides/organismes-de-formation", permanent: true },
 			{ source: "/methode", destination: "/", permanent: true },
 			{ source: "/offres", destination: "/", permanent: true },
 			{ source: "/deroulement", destination: "/", permanent: true },

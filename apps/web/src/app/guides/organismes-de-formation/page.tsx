@@ -5,8 +5,8 @@ import { FORMATION } from "./content";
 export const metadata: Metadata = {
 	title: { absolute: FORMATION.title },
 	description: FORMATION.description,
-	alternates: { canonical: "/organismes-de-formation" },
-	openGraph: { title: FORMATION.title, description: FORMATION.description, url: "/organismes-de-formation" },
+	alternates: { canonical: "/guides/organismes-de-formation" },
+	openGraph: { title: FORMATION.title, description: FORMATION.description, url: "/guides/organismes-de-formation" },
 };
 
 export default function OrganismesDeFormationPage() {

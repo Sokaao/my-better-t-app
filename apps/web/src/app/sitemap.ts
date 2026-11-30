@@ -5,13 +5,13 @@ const siteUrl = "https://www.mysynapsis.fr";
 
 // Pages du nouveau site (refonte 2026). Les anciennes pages (/offres, /methode, /deroulement) redirigent vers l'accueil.
 export default function sitemap(): MetadataRoute.Sitemap {
-	const routes = ["", "/diagnostic", "/rendez-vous", "/zone-intervention", "/organismes-de-formation", "/guides", "/mentions-legales", "/politique-confidentialite"];
+	const routes = ["", "/diagnostic", "/rendez-vous", "/zone-intervention", "/guides/organismes-de-formation", "/guides", "/mentions-legales", "/politique-confidentialite"];
 
 	const priorities: Record<string, number> = {
 		"": 1,
 		"/diagnostic": 0.9,
 		"/rendez-vous": 0.9,
-		"/organismes-de-formation": 0.7,
+		"/guides/organismes-de-formation": 0.7,
 		"/zone-intervention": 0.6,
 	};
 

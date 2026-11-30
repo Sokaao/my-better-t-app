@@ -4,6 +4,7 @@ import Shell from "@/components/site2026/Shell";
 import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbLd, graph } from "@/components/seo/schemas";
 import { formatDateFr, getAllGuides } from "@/lib/guides";
+import { FORMATION } from "./organismes-de-formation/content";
 import s from "@/components/site2026/guides/guide.module.css";
 
 const TITLE = "Guides pratiques pour dirigeants de PME | Synapsis";
@@ -36,6 +37,12 @@ export default function GuidesPage() {
 				<div className="wrap">
 					{guides.length === 0 && <p>Le premier guide arrive bientôt.</p>}
 					<ul className={s.cards}>
+						<li className={s.card}>
+							<h2>
+								<Link href="/guides/organismes-de-formation">{FORMATION.h1}</Link>
+							</h2>
+							<p>Guide métier : {FORMATION.description}</p>
+						</li>
 						{guides.map((g) => (
 							<li key={g.slug} className={s.card}>
 								<h2>

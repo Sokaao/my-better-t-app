@@ -94,7 +94,7 @@ export default function ZoneInterventionPage() {
 					</ul>
 					<p className={s.closingLead}>
 						Vous dirigez un organisme de formation ?{" "}
-						<Link href="/organismes-de-formation" className={s.textlink}>Voir comment je centralise le suivi des stagiaires</Link>
+						<Link href="/guides/organismes-de-formation" className={s.textlink}>Voir comment je centralise le suivi des stagiaires</Link>
 					</p>
 				</div>
 			</section>
