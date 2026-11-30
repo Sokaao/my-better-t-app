@@ -53,6 +53,8 @@ html:has(.s26) { overflow-x: clip; scroll-behavior: smooth; }
 .s26 .nav .links a { padding: 8px 12px; border-radius: 999px; color: var(--ink-2); font-size: 14px; font-weight: 600; text-decoration: none; }
 .s26 .nav .links a:hover { background: var(--bg-alt); color: var(--ink); }
 .s26 .nav .cta.pill { margin-left: 4px; }
+.s26 .nav .guides-mobile { display: none; }
+.s26 .nav [aria-current="page"] { color: var(--ink); background: var(--bg-alt); }
 @media (max-width: 760px) {
   .s26 .nav .links { display: none; }
   .s26 .nav .cap { gap: 4px; }
