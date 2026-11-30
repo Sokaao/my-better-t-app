@@ -184,10 +184,22 @@ function checkKeys(file: string, o: Record<string, unknown>, f: string, allowed:
 	for (const k of Object.keys(o)) if (!allowed.includes(k)) fail(file, `« ${f}.${k} » inconnu. Champs autorisés : ${allowed.join(", ")}.`);
 }
 
+// Typographie française des textes affichés dans les maquettes : espace fine insécable avant ? ! : ;
+// et à l'intérieur des guillemets « », espace insécable entre un nombre et son unité (€, %, h, j, jour(s)) ou ses milliers.
+export function typoFr(t: string): string {
+	return t
+		.replace(/[   ]+(?=[?!:;])/g, " ")
+		.replace(/«[   ]*/g, "« ")
+		.replace(/[   ]*»/g, " »")
+		.replace(/(\d) (?=(?:€|%|h|j|jours?)(?![\p{L}\d]))/gu, "$1 ")
+		.replace(/(\d) (?=\d{3}(?!\d))/g, "$1 ");
+}
+
+// Vérifie la longueur sur le texte du guide, puis normalise la typographie.
 function lim(file: string, v: unknown, f: string, max: number): string {
 	const t = str(file, v, f);
 	if (t.length > max) fail(file, `« ${f} » dépasse ${max} caractères (${t.length}).`);
-	return t;
+	return typoFr(t);
 }
 
 function tone(file: string, v: unknown, f: string): Ton {

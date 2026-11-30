@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import { test } from "node:test";
-import { parseGuide } from "../src/lib/guides.ts";
+import { parseGuide, typoFr } from "../src/lib/guides.ts";
 
 const base = JSON.parse(fs.readFileSync(new URL("../content/guides/relance-devis-sans-reponse.json", import.meta.url), "utf8"));
 const FILE = `${base.slug}.json`;
@@ -93,3 +93,21 @@ test("whatsapp : un seul message", () => {
 });
 test("devis : date mal formée", () => assert.throws(() => avec({ ...clone("devis"), date: "2026-11-12" }), /JJ\/MM\/AAAA/));
 test("devis : numéro trop long", () => assert.throws(() => avec({ ...clone("devis"), numero: "1".repeat(13) }), /12/));
+
+test("typographie française : espaces insécables", () => {
+	assert.equal(typoFr("Une question ? Oui !"), "Une question\u202f? Oui\u202f!");
+	assert.equal(typoFr("Note : ok ; fin"), "Note\u202f: ok\u202f; fin");
+	assert.equal(typoFr("Dites « bonjour »."), "Dites «\u202fbonjour\u202f».");
+	assert.equal(typoFr("« bonjour »"), "«\u202fbonjour\u202f»");
+	assert.equal(typoFr("4 280 € à 18 h, 9 jours, 30 %"), "4\u00a0280\u00a0€ à 18\u00a0h, 9\u00a0jours, 30\u00a0%");
+	assert.equal(typoFr("9 j de retard"), "9\u00a0j de retard");
+	assert.equal(typoFr("3 heures"), "3 heures");
+	assert.equal(typoFr("09:12"), "09:12");
+});
+
+test("la normalisation s'applique aux textes de la maquette, pas aux heures", () => {
+	const g = avec({ ...clone("relance"), message: "Avez-vous vu le devis de 4 280 € ?", statut: "Relancé : 9 jours" });
+	const b = g.blocks.at(-1);
+	assert.equal(b.message, "Avez-vous vu le devis de 4\u00a0280\u00a0€\u202f?");
+	assert.equal(b.statut, "Relancé\u202f: 9\u00a0jours");
+});
