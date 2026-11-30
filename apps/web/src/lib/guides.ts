@@ -52,7 +52,7 @@ export type EcranSuivi = {
 	modele: "suivi";
 	titre: string; // 36
 	etiquette: string; // 28
-	lignes: EcranSuiviLigne[]; // 3 à 5 : nom 28, détail 30, montant 12, statut 24
+	lignes: EcranSuiviLigne[]; // 3 à 5 : nom 28, détail 30, montant 12, statut 20
 	pied: { libelle: string; valeur: string }; // 28, 12
 };
 export type EcranWhatsappMessage = { de: "moi" | "client"; texte: string; heure: string };
@@ -266,7 +266,7 @@ function parseEcran(file: string, raw: Record<string, unknown>, f: string): Ecra
 						nom: lim(file, l.nom, `${g}.nom`, 28),
 						detail: lim(file, l.detail, `${g}.detail`, 30),
 						montant: lim(file, l.montant, `${g}.montant`, 12),
-						statut: lim(file, l.statut, `${g}.statut`, 24),
+						statut: lim(file, l.statut, `${g}.statut`, 20),
 						ton: tone(file, l.ton, `${g}.ton`),
 					};
 				}),
