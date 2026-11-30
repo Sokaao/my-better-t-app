@@ -6,7 +6,7 @@ import type { NicheContent } from "@/components/site2026/niche/types";
 // Cas réel volontairement flou : le client n'a pas encore donné son accord pour être reconnaissable.
 // Ne rien ajouter qui le rende identifiable (secteur précis, nombre de villes) avant cet accord.
 export const FORMATION: NicheContent = {
-	slug: "organismes-de-formation",
+	slug: "guides/organismes-de-formation",
 	niche: "formation",
 	breadcrumb: "Organismes de formation",
 	title: "Suivi des stagiaires et preuves Qualiopi | Synapsis",

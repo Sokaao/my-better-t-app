@@ -8,7 +8,7 @@ Ce fichier est lu à chaque exécution par les workflows du Blog (B-01 propose d
 
 - **Cible** : les PME de 5 à 49 salariés, dont les outils (mails, fichier clients, agenda, factures) ne se parlent pas et dont l'équipe recopie les mêmes informations d'un logiciel à l'autre. Le lecteur est le dirigeant.
 - **Lieu** : sur place jusqu'à 2 h de route autour de Nîmes, en visio dans toute la France.
-- **Niche ouverte sur le site** : les organismes de formation (suivi des stagiaires, preuves Qualiopi), page `/organismes-de-formation`.
+- **Niche ouverte sur le site** : les organismes de formation (suivi des stagiaires, preuves Qualiopi), page `/guides/organismes-de-formation`.
 - **Hors cible** : les experts-comptables et leurs cabinets (décision de Fred du 30/11/2026 : on ne les touche plus), les entreprises de plus de 49 salariés, les particuliers, les indépendants seuls.
 
 ## 2. Ce que fait Synapsis
@@ -60,7 +60,7 @@ Ce que Synapsis ne promet pas : pas d'envoi à un client sans validation humaine
 ## 5. Preuve
 
 **Autorisé**
-- Un cas réel, anonymisé si besoin (modèle : le cas réel anonymisé de `/organismes-de-formation`).
+- Un cas réel, anonymisé si besoin (modèle : le cas réel anonymisé de `/guides/organismes-de-formation`).
 - Un chiffre dont la source est vérifiable, citée avec sa date.
 - Un exemple hypothétique, seulement s'il est annoncé comme tel (modèle du guide existant : « Prenons une entreprise de quinze salariés… »).
 - Le mécanisme détaillé : comment ça marche, étape par étape.
@@ -89,7 +89,7 @@ Pages qui existent sur `main` (vérifié dans `apps/web/src/app`) :
 | `/offres` | Offre, prix et déroulement (au pluriel : `/offre` n'existe pas) |
 | `/methode` | Méthode, semaine par semaine |
 | `/zone-intervention` | Pages locales (Nîmes, Montpellier, Sud) |
-| `/organismes-de-formation` | Niche formation |
+| `/guides/organismes-de-formation` | Niche formation |
 | `/guides/<slug>` | Autre guide publié |
 | `/` | Accueil, par exemple pour « relier vos outils sans en changer » |
 

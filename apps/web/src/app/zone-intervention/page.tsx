@@ -43,7 +43,7 @@ export default function ZoneInterventionPage() {
 					<div className="hero-cta">
 						<Link href="/diagnostic" className="cta big">Faire mon diagnostic</Link>
 					</div>
-					<div className={s.villes} aria-label="Villes où j'interviens sur place" role="region">
+					<div className={s.villes} aria-label="Villes où j'interviens sur place" role="region" tabIndex={0}>
 						<div className={s.rail}>
 							<ul>
 								{VILLES.map((v) => (
@@ -94,7 +94,7 @@ export default function ZoneInterventionPage() {
 					</ul>
 					<p className={s.closingLead}>
 						Vous dirigez un organisme de formation ?{" "}
-						<Link href="/organismes-de-formation" className={s.textlink}>Voir comment je centralise le suivi des stagiaires</Link>
+						<Link href="/guides/organismes-de-formation" className={s.textlink}>Voir comment je centralise le suivi des stagiaires</Link>
 					</p>
 				</div>
 			</section>
