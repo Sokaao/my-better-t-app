@@ -30,6 +30,56 @@ export type Photo = {
 	creditUrl?: string; // page de la photo chez la source
 };
 
+// Maquettes d'écran paramétrables : { "type": "ecran", "modele": "relance" | "suivi" | "whatsapp" | "devis", … }.
+// Le guide ne fournit que des textes et des chiffres (fictifs) ; le dessin et la mention « Exemple illustratif »
+// sont dans les composants (components/site2026/guides/ecrans/). Un champ inconnu, trop long ou une ligne en trop fait échouer le build.
+export type Ton = "ok" | "attente" | "alerte" | "neutre";
+export const TONS: readonly Ton[] = ["ok", "attente", "alerte", "neutre"];
+
+export type EcranRelance = {
+	type: "ecran";
+	modele: "relance";
+	canal: "email" | "whatsapp";
+	destinataire: string; // 45
+	objet?: string; // 70, obligatoire pour un email, interdit pour WhatsApp
+	message: string; // 300 caractères, 5 lignes au plus
+	statut: string; // 24
+	bouton?: string; // 24, « Valider et envoyer » par défaut
+};
+export type EcranSuiviLigne = { nom: string; detail: string; montant: string; statut: string; ton: Ton };
+export type EcranSuivi = {
+	type: "ecran";
+	modele: "suivi";
+	titre: string; // 36
+	etiquette: string; // 28
+	lignes: EcranSuiviLigne[]; // 3 à 5 : nom 28, détail 30, montant 12, statut 24
+	pied: { libelle: string; valeur: string }; // 28, 12
+};
+export type EcranWhatsappMessage = { de: "moi" | "client"; texte: string; heure: string };
+export type EcranWhatsapp = {
+	type: "ecran";
+	modele: "whatsapp";
+	contact: string; // 28
+	sous_titre: string; // 40
+	messages: EcranWhatsappMessage[]; // 2 à 5, texte 140, heure HH:MM
+	note?: string; // 60
+};
+export type EcranDevis = {
+	type: "ecran";
+	modele: "devis";
+	document: "devis" | "facture";
+	numero: string; // 12
+	client: string; // 32
+	date: string; // JJ/MM/AAAA
+	echeance_libelle: string; // 24
+	echeance: string; // JJ/MM/AAAA
+	lignes: { libelle: string; montant: string }[]; // 2 à 4 : libellé 44, montant 12
+	total: string; // 12
+	statut: string; // 20
+	ton: Ton;
+};
+export type Ecran = EcranRelance | EcranSuivi | EcranWhatsapp | EcranDevis;
+
 export type Block =
 	| { type: "h2"; text: string; id: string }
 	| { type: "h3"; text: string }
@@ -40,6 +90,7 @@ export type Block =
 	| { type: "note"; text: Inline }
 	| { type: "illus"; name: IllusName } // illustration de la bibliothèque
 	| ({ type: "photo" } & Photo)
+	| Ecran // maquette d'écran paramétrable
 	| { type: "exergue"; text: string }; // phrase en grand, reprise mot pour mot du texte (vérifié au build)
 
 export type Guide = {
@@ -127,6 +178,130 @@ function parsePhoto(file: string, raw: unknown, f: string): Photo {
 	};
 }
 
+// ---------- Maquettes d'écran ----------
+
+function checkKeys(file: string, o: Record<string, unknown>, f: string, allowed: readonly string[]) {
+	for (const k of Object.keys(o)) if (!allowed.includes(k)) fail(file, `« ${f}.${k} » inconnu. Champs autorisés : ${allowed.join(", ")}.`);
+}
+
+function lim(file: string, v: unknown, f: string, max: number): string {
+	const t = str(file, v, f);
+	if (t.length > max) fail(file, `« ${f} » dépasse ${max} caractères (${t.length}).`);
+	return t;
+}
+
+function tone(file: string, v: unknown, f: string): Ton {
+	if (typeof v !== "string" || !(TONS as readonly string[]).includes(v)) fail(file, `« ${f} » doit valoir ${TONS.join(", ")}.`);
+	return v as Ton;
+}
+
+function oneOf<T extends string>(file: string, v: unknown, f: string, values: readonly T[]): T {
+	if (typeof v !== "string" || !(values as readonly string[]).includes(v)) fail(file, `« ${f} » doit valoir ${values.join(" ou ")}.`);
+	return v as T;
+}
+
+function items(file: string, v: unknown, f: string, min: number, max: number): Record<string, unknown>[] {
+	if (!Array.isArray(v) || v.length < min || v.length > max) fail(file, `« ${f} » doit contenir de ${min} à ${max} éléments.`);
+	return v.map((x, i) => {
+		if (!isObject(x)) fail(file, `« ${f}[${i}] » doit être un objet.`);
+		return x;
+	});
+}
+
+const FR_DATE_RE = /^(0[1-9]|[12]\d|3[01])\/(0[1-9]|1[0-2])\/\d{4}$/;
+const HEURE_RE = /^([01]\d|2[0-3]):[0-5]\d$/;
+
+function frDate(file: string, v: unknown, f: string): string {
+	const d = str(file, v, f);
+	if (!FR_DATE_RE.test(d)) fail(file, `« ${f} » doit être au format JJ/MM/AAAA : ${d}.`);
+	return d;
+}
+
+function parseEcran(file: string, raw: Record<string, unknown>, f: string): Ecran {
+	const modele = oneOf(file, raw.modele, `${f}.modele`, ["relance", "suivi", "whatsapp", "devis"] as const);
+	switch (modele) {
+		case "relance": {
+			checkKeys(file, raw, f, ["type", "modele", "canal", "destinataire", "objet", "message", "statut", "bouton"]);
+			const canal = oneOf(file, raw.canal, `${f}.canal`, ["email", "whatsapp"] as const);
+			const message = lim(file, raw.message, `${f}.message`, 300);
+			if (message.split("\n").length > 5) fail(file, `« ${f}.message » dépasse 5 lignes.`);
+			if (canal === "email" && raw.objet === undefined) fail(file, `« ${f}.objet » est obligatoire pour un email.`);
+			if (canal === "whatsapp" && raw.objet !== undefined) fail(file, `« ${f}.objet » n'existe que pour un email.`);
+			return {
+				type: "ecran",
+				modele,
+				canal,
+				destinataire: lim(file, raw.destinataire, `${f}.destinataire`, 45),
+				...(raw.objet === undefined ? {} : { objet: lim(file, raw.objet, `${f}.objet`, 70) }),
+				message,
+				statut: lim(file, raw.statut, `${f}.statut`, 24),
+				...(raw.bouton === undefined ? {} : { bouton: lim(file, raw.bouton, `${f}.bouton`, 24) }),
+			};
+		}
+		case "suivi": {
+			checkKeys(file, raw, f, ["type", "modele", "titre", "etiquette", "lignes", "pied"]);
+			if (!isObject(raw.pied)) fail(file, `« ${f}.pied » doit être un objet.`);
+			checkKeys(file, raw.pied, `${f}.pied`, ["libelle", "valeur"]);
+			return {
+				type: "ecran",
+				modele,
+				titre: lim(file, raw.titre, `${f}.titre`, 36),
+				etiquette: lim(file, raw.etiquette, `${f}.etiquette`, 28),
+				lignes: items(file, raw.lignes, `${f}.lignes`, 3, 5).map((l, i) => {
+					const g = `${f}.lignes[${i}]`;
+					checkKeys(file, l, g, ["nom", "detail", "montant", "statut", "ton"]);
+					return {
+						nom: lim(file, l.nom, `${g}.nom`, 28),
+						detail: lim(file, l.detail, `${g}.detail`, 30),
+						montant: lim(file, l.montant, `${g}.montant`, 12),
+						statut: lim(file, l.statut, `${g}.statut`, 24),
+						ton: tone(file, l.ton, `${g}.ton`),
+					};
+				}),
+				pied: { libelle: lim(file, raw.pied.libelle, `${f}.pied.libelle`, 28), valeur: lim(file, raw.pied.valeur, `${f}.pied.valeur`, 12) },
+			};
+		}
+		case "whatsapp": {
+			checkKeys(file, raw, f, ["type", "modele", "contact", "sous_titre", "messages", "note"]);
+			return {
+				type: "ecran",
+				modele,
+				contact: lim(file, raw.contact, `${f}.contact`, 28),
+				sous_titre: lim(file, raw.sous_titre, `${f}.sous_titre`, 40),
+				messages: items(file, raw.messages, `${f}.messages`, 2, 5).map((m, i) => {
+					const g = `${f}.messages[${i}]`;
+					checkKeys(file, m, g, ["de", "texte", "heure"]);
+					const heure = str(file, m.heure, `${g}.heure`);
+					if (!HEURE_RE.test(heure)) fail(file, `« ${g}.heure » doit être au format HH:MM : ${heure}.`);
+					return { de: oneOf(file, m.de, `${g}.de`, ["moi", "client"] as const), texte: lim(file, m.texte, `${g}.texte`, 140), heure };
+				}),
+				...(raw.note === undefined ? {} : { note: lim(file, raw.note, `${f}.note`, 60) }),
+			};
+		}
+		case "devis": {
+			checkKeys(file, raw, f, ["type", "modele", "document", "numero", "client", "date", "echeance_libelle", "echeance", "lignes", "total", "statut", "ton"]);
+			return {
+				type: "ecran",
+				modele,
+				document: oneOf(file, raw.document, `${f}.document`, ["devis", "facture"] as const),
+				numero: lim(file, raw.numero, `${f}.numero`, 12),
+				client: lim(file, raw.client, `${f}.client`, 32),
+				date: frDate(file, raw.date, `${f}.date`),
+				echeance_libelle: lim(file, raw.echeance_libelle, `${f}.echeance_libelle`, 24),
+				echeance: frDate(file, raw.echeance, `${f}.echeance`),
+				lignes: items(file, raw.lignes, `${f}.lignes`, 2, 4).map((l, i) => {
+					const g = `${f}.lignes[${i}]`;
+					checkKeys(file, l, g, ["libelle", "montant"]);
+					return { libelle: lim(file, l.libelle, `${g}.libelle`, 44), montant: lim(file, l.montant, `${g}.montant`, 12) };
+				}),
+				total: lim(file, raw.total, `${f}.total`, 12),
+				statut: lim(file, raw.statut, `${f}.statut`, 20),
+				ton: tone(file, raw.ton, `${f}.ton`),
+			};
+		}
+	}
+}
+
 function parseBlock(file: string, raw: unknown, i: number): Block {
 	const f = `blocks[${i}]`;
 	if (!isObject(raw)) fail(file, `« ${f} » doit être un objet.`);
@@ -153,6 +328,8 @@ function parseBlock(file: string, raw: unknown, i: number): Block {
 			return { type: "illus", name: parseIllusName(file, raw.name, `${f}.name`) };
 		case "photo":
 			return { type: "photo", ...parsePhoto(file, raw, f) };
+		case "ecran":
+			return parseEcran(file, raw, f);
 		case "exergue":
 			return { type: "exergue", text: str(file, raw.text, `${f}.text`) };
 		default:
@@ -160,7 +337,7 @@ function parseBlock(file: string, raw: unknown, i: number): Block {
 	}
 }
 
-function parseGuide(file: string, raw: unknown): Guide {
+export function parseGuide(file: string, raw: unknown): Guide {
 	if (!isObject(raw)) fail(file, "le JSON doit être un objet.");
 	const slug = str(file, raw.slug, "slug");
 	if (!SLUG_RE.test(slug)) fail(file, `« slug » invalide : ${slug}.`);
