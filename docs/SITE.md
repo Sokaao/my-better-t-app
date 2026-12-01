@@ -209,7 +209,7 @@ Quand il manque un exemple vécu, l'article le laisse à Fred (remarque non bloq
 
 **Maquettes d'écran** : un guide peut monter une maquette fictive par un bloc `{ "type": "ecran", "modele": "relance" | "suivi" | "whatsapp" | "devis" }`. Le guide ne fournit que des textes et des chiffres fictifs ; le dessin et la mention « Exemple illustratif » sont dans les composants (`components/site2026/guides/ecrans/`). Ce n'est pas un cas présenté comme réel : la règle « soit c'est réel, soit ça n'est pas sur le site » vise les cas et les témoignages, pas ces maquettes annoncées comme illustratives.
 
-**Photos** : photos libres (Unsplash, Pexels) ou fournies par Fred, rangées dans `apps/web/public/images/guides/`, avec leur crédit toujours affiché sous la photo (champs `credit`, `creditUrl`). Pas de photo d'en-tête par défaut : un guide n'en a une que s'il en donne une (sinon une illustration d'en-tête ou rien).
+**Photos** : photos libres d'Unsplash uniquement (décision de Fred du 01/12/2026) ou fournies par Fred, rangées dans `apps/web/public/images/guides/`, avec leur crédit toujours affiché sous la photo (champs `credit`, `creditUrl`). Pas de photo d'en-tête par défaut : un guide n'en a une que s'il en donne une (sinon une illustration d'en-tête ou rien).
 
 ### 6.6 Prix
 
