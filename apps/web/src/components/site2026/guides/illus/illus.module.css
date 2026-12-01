@@ -230,6 +230,23 @@
 	.hd2 { margin-left: 14px; }
 	.hd3 { margin-left: 28px; }
 }
+/* Ordinateur : les trois cartes se posent côte à côte dans le grand panneau d'en-tête */
+@media (min-width: 1100px) {
+	.heroDevis { max-width: none; }
+	.hdStack { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: center; gap: 24px; }
+	.hd2, .hd3 { margin-left: 0; }
+	.hd2 { transform: translateY(-14px); }
+	.hd3 { transform: translateY(14px); }
+	.hdCard { padding: 24px 26px; }
+	.hdCard .top b { font-size: 21px; }
+	.hdCard .top span { font-size: 13px; }
+	.hdCard .hdLine { font-size: 16px; margin-top: 4px; }
+	.hdCard .hdQuote { font-size: 18px; margin-top: 10px; }
+	.hdCard .hdKicker { font-size: 15px; }
+	.chipWarn, .chipOk { font-size: 13px; padding: 4px 11px; }
+	.hdCard .when { font-size: 13px; }
+	.hdBtn { font-size: 15px; padding: 10px 16px; margin-top: 16px; }
+}
 @media (prefers-reduced-motion: no-preference) {
 	.hd1, .hd2, .hd3 { animation: hdIn .6s var(--e-out) backwards; }
 	.hd1 { animation-delay: .15s; }

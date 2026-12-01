@@ -80,6 +80,9 @@ export type EcranDevis = {
 };
 export type Ecran = EcranRelance | EcranSuivi | EcranWhatsapp | EcranDevis;
 
+export const ENCADRE_GENRES = ["retenir", "astuce"] as const;
+export type EncadreGenre = (typeof ENCADRE_GENRES)[number];
+
 export type Block =
 	| { type: "h2"; text: string; id: string }
 	| { type: "h3"; text: string }
@@ -88,6 +91,7 @@ export type Block =
 	| { type: "ol"; items: Inline[] }
 	| { type: "message"; label: string; subject?: string; lines: string[] } // modèle de mail à copier
 	| { type: "note"; text: Inline }
+	| { type: "encadre"; genre: EncadreGenre; text: Inline } // encadré « À retenir » ou « Astuce »
 	| { type: "illus"; name: IllusName } // illustration de la bibliothèque
 	| ({ type: "photo" } & Photo)
 	| Ecran // maquette d'écran paramétrable
@@ -99,13 +103,17 @@ export type Guide = {
 	description: string;
 	h1: string;
 	intro: string[];
-	summary?: Inline[]; // encadré « En résumé » de l'en-tête (3 points conseillés)
+	summary?: Inline[]; // carte « En bref » de l'en-tête (3 points conseillés)
+	audience?: string; // à qui s'adresse le guide, en haut de « En bref » (80 caractères) ; défaut : dirigeants de PME
+	promise?: string; // ligne « Ce que vous allez obtenir » de « En bref » (160 caractères)
 	published: string; // YYYY-MM-DD
 	updated: string; // YYYY-MM-DD
 	author: "Frédéric Mallet";
 	readingMinutes: number;
-	hero?: Photo; // photo d'en-tête, à droite du titre sur ordinateur
-	heroIllus?: IllusName; // ou une illustration d'en-tête (ignorée si une photo est donnée)
+	// Visuel d'en-tête, sous le titre : OBLIGATOIRE, exactement un des trois
+	hero?: Photo; // une photo (crédit affiché)
+	heroIllus?: IllusName; // ou une illustration de la bibliothèque
+	heroEcran?: Ecran; // ou une maquette d'écran (mêmes champs qu'un bloc « ecran », sans « type »)
 	blocks: Block[];
 	faq: { q: string; a: string }[];
 	cta: { h2: string; text: Inline; label: string; href: string };
@@ -114,7 +122,10 @@ export type Guide = {
 const DIR_CANDIDATES = [path.join(process.cwd(), "content/guides"), path.join(process.cwd(), "apps/web/content/guides")];
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const ID_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
-const RESERVED_IDS = ["sommaire", "contenu", "questions"];
+const RESERVED_IDS = ["sommaire", "contenu", "questions", "en-bref"];
+export const AUDIENCE_MAX = 80;
+export const AUDIENCE_DEFAUT = "Pour les dirigeants de PME";
+export const PROMISE_MAX = 160;
 const SLUG_RE = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 function guidesDir(): string {
@@ -326,6 +337,9 @@ function parseBlock(file: string, raw: unknown, i: number): Block {
 			return { type: "p", text: str(file, raw.text, `${f}.text`) };
 		case "note":
 			return { type: "note", text: str(file, raw.text, `${f}.text`) };
+		case "encadre":
+			checkKeys(file, raw, f, ["type", "genre", "text"]);
+			return { type: "encadre", genre: oneOf(file, raw.genre, `${f}.genre`, ENCADRE_GENRES), text: str(file, raw.text, `${f}.text`) };
 		case "ul":
 		case "ol":
 			return { type: raw.type, items: strList(file, raw.items, `${f}.items`) };
@@ -380,7 +394,7 @@ export function parseGuide(file: string, raw: unknown): Guide {
 	const corpus = plain(
 		[
 			...intro,
-			...blocks.flatMap((b) => (b.type === "p" || b.type === "note" ? [b.text] : b.type === "ul" || b.type === "ol" ? b.items : [])),
+			...blocks.flatMap((b) => (b.type === "p" || b.type === "note" || b.type === "encadre" ? [b.text] : b.type === "ul" || b.type === "ol" ? b.items : [])),
 		].join(" "),
 	);
 	for (const b of blocks) {
@@ -394,6 +408,22 @@ export function parseGuide(file: string, raw: unknown): Guide {
 		if (RESERVED_IDS.includes(id)) fail(file, `id de h2 réservé : ${id}.`);
 	}
 	if (new Set(ids).size !== ids.length) fail(file, "les « id » des h2 doivent être uniques.");
+	// Un visuel d'en-tête, et un seul.
+	const visuels = (["hero", "heroIllus", "heroEcran"] as const).filter((k) => raw[k] !== undefined);
+	if (visuels.length !== 1) {
+		fail(
+			file,
+			visuels.length === 0
+				? "un visuel d'en-tête est obligatoire : donnez « hero » (photo), « heroIllus » (illustration) ou « heroEcran » (maquette d'écran)."
+				: `un seul visuel d'en-tête est permis, ${visuels.length} donnés (${visuels.join(", ")}).`,
+		);
+	}
+	let heroEcran: Ecran | undefined;
+	if (raw.heroEcran !== undefined) {
+		if (!isObject(raw.heroEcran)) fail(file, "« heroEcran » doit être un objet.");
+		if (raw.heroEcran.type !== undefined) fail(file, "« heroEcran.type » n'existe pas : une maquette d'en-tête n'a pas de « type ».");
+		heroEcran = parseEcran(file, { ...raw.heroEcran, type: "ecran" }, "heroEcran");
+	}
 	return {
 		slug,
 		title: str(file, raw.title, "title"),
@@ -401,12 +431,15 @@ export function parseGuide(file: string, raw: unknown): Guide {
 		h1: str(file, raw.h1, "h1"),
 		intro,
 		...(raw.summary === undefined ? {} : { summary: strList(file, raw.summary, "summary") }),
+		...(raw.audience === undefined ? {} : { audience: lim(file, raw.audience, "audience", AUDIENCE_MAX) }),
+		...(raw.promise === undefined ? {} : { promise: lim(file, raw.promise, "promise", PROMISE_MAX) }),
 		published,
 		updated,
 		author: "Frédéric Mallet",
 		readingMinutes: raw.readingMinutes,
 		...(raw.hero === undefined ? {} : { hero: parsePhoto(file, raw.hero, "hero") }),
 		...(raw.heroIllus === undefined ? {} : { heroIllus: parseIllusName(file, raw.heroIllus, "heroIllus") }),
+		...(heroEcran ? { heroEcran } : {}),
 		blocks,
 		faq: raw.faq.map((item: unknown, i: number) => {
 			if (!isObject(item)) fail(file, `« faq[${i}] » doit être un objet.`);
@@ -447,4 +480,11 @@ export function getGuide(slug: string): Guide | undefined {
 // « 2026-11-18 » devient « 18 novembre 2026 ».
 export function formatDateFr(iso: string): string {
 	return new Intl.DateTimeFormat("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(`${iso}T00:00:00Z`));
+}
+
+// « 2026-11-18 » devient « 18/11/2026 ».
+export function formatDateNumFr(iso: string): string {
+	if (!DATE_RE.test(iso)) throw new Error(`Date invalide (YYYY-MM-DD attendu) : ${iso}.`);
+	const [y, m, d] = iso.split("-");
+	return `${d}/${m}/${y}`;
 }
