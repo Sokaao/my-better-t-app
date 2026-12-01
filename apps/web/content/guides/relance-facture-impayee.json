@@ -8,14 +8,24 @@
 		"Voici le calendrier que je conseille aux dirigeants de PME qui relancent eux-mêmes leurs factures, avec quatre modèles prêts à copier et une façon simple de garder la liste des retards à jour."
 	],
 	"summary": [
-		"**Un calendrier fixé à l'avance** : un rappel avant l'échéance pour les gros montants, une relance aimable quelques jours après, un appel, une relance ferme, puis la mise en demeure.",
-		"**Avant chaque relance, vérifiez votre compte bancaire** et joignez la facture au message, avec son numéro, son montant et sa date d'échéance.",
-		"**Une seule liste à jour** des factures échues, consultée chaque semaine, puis reliée à vos outils pour que les brouillons de relance se préparent seuls."
+		"**Un calendrier compté depuis l'échéance** : relance aimable, appel, relance ferme, puis mise en demeure.",
+		"**Vérifiez votre compte bancaire** avant chaque relance, et joignez toujours la facture.",
+		"**Une seule liste des factures échues**, revue chaque lundi."
 	],
+	"promise": "Un calendrier de relance daté, quatre modèles d'email à copier et une liste de suivi simple pour ne plus laisser une facture en retard sans relance.",
 	"published": "2026-12-03",
 	"updated": "2026-12-03",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 10,
+	"heroEcran": {
+		"modele": "relance",
+		"canal": "email",
+		"destinataire": "Comptabilité, Menuiserie Coste",
+		"objet": "Facture F-2026-124 de 1 180 €, échue le 30/11",
+		"message": "Bonjour Madame Coste,\nSauf erreur de ma part, la facture F-2026-124 de 1 180 €, échue le 30/11, reste à régler.\nJe vous la joins de nouveau.\nPouvez-vous m'indiquer la date de paiement prévue ?\nBien cordialement, Claire Rouvier",
+		"statut": "Brouillon à valider",
+		"bouton": "Valider et envoyer"
+	},
 	"blocks": [
 		{
 			"type": "h2",
@@ -56,7 +66,7 @@
 			"type": "ul",
 			"items": [
 				"**Le paiement n'est pas déjà arrivé.** Regardez votre compte bancaire, y compris les virements groupés ou avec un libellé incomplet.",
-				"**La facture a été reçue par la bonne personne.** Chez beaucoup de clients, c'est la comptabilité qui paie, pas la personne qui a commandé.",
+				"**La facture a été reçue par la bonne personne.** Chez certains clients, c'est la comptabilité qui paie, pas la personne qui a commandé.",
 				"**La facture est complète.** Numéro de bon de commande si le client l'exige, date d'échéance visible, coordonnées bancaires à jour.",
 				"**Aucun litige n'est en cours.** Si le client a signalé un problème sur la prestation, réglez-le avant de parler de paiement."
 			]
@@ -83,6 +93,11 @@
 				"**Vingt jours après l'échéance : une relance ferme.** Le ton reste courtois, mais vous rappelez les pénalités prévues et vous fixez une date.",
 				"**Trente jours après l'échéance : la mise en demeure.** Par lettre recommandée avec accusé de réception. C'est la dernière étape amiable avant une procédure."
 			]
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**Notez la date de la première relance le jour où la facture part.** Le calendrier se compte depuis l'échéance, et une date écrite ne dépend plus de votre mémoire."
 		},
 		{
 			"type": "p",
@@ -185,7 +200,7 @@
 		},
 		{
 			"type": "p",
-			"text": "Les modèles ne servent à rien si vous ne savez pas quelles factures relancer cette semaine. C'est là que la plupart des relances se perdent."
+			"text": "Les modèles ne servent à rien si vous ne savez pas quelles factures relancer cette semaine. C'est souvent là que les relances se perdent."
 		},
 		{
 			"type": "h3",
@@ -243,6 +258,11 @@
 			}
 		},
 		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Demandez sur chaque facture que le numéro figure dans le libellé du virement. Le pointage du lundi se fait alors en quelques minutes, sans deviner qui a payé quoi."
+		},
+		{
 			"type": "p",
 			"text": "La limite arrive vite : il faut recopier chaque facture dans le tableau, puis pointer chaque virement à la main. Une semaine chargée, et la liste n'est plus à jour."
 		},
@@ -261,16 +281,6 @@
 		{
 			"type": "p",
 			"text": "Prenons, à titre d'exemple, une entreprise de douze salariés qui facture depuis son logiciel et reçoit ses paiements sur un compte professionnel. Une fois les outils reliés, voici ce qui se passe : chaque facture émise crée une ligne dans la liste de suivi, et chaque virement reçu la marque comme payée. Le lendemain d'une étape du calendrier, si la facture n'est ni payée ni contestée, un brouillon de relance vous attend, avec le bon numéro, le bon montant et la facture jointe. Vous relisez, vous validez. Si le client répond par email, la relance suivante se met en pause."
-		},
-		{
-			"type": "ecran",
-			"modele": "relance",
-			"canal": "email",
-			"destinataire": "Comptabilité, Menuiserie Coste",
-			"objet": "Facture F-2026-124 de 1 180 €, échue le 30/11",
-			"message": "Bonjour Madame Coste,\nSauf erreur de ma part, la facture F-2026-124 de 1 180 €, échue le 30/11, reste à régler.\nJe vous la joins de nouveau.\nPouvez-vous m'indiquer la date de paiement prévue ?\nBien cordialement, Julien Arnaud",
-			"statut": "Brouillon à valider",
-			"bouton": "Valider et envoyer"
 		},
 		{
 			"type": "illus",
