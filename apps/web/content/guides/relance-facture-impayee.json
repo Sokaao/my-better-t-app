@@ -42,7 +42,7 @@
 				"**Personne n'a la liste à jour.** Pour savoir qui n'a pas payé, il faut comparer les factures émises et les virements reçus, et ce travail se fait quand on a le temps.",
 				"**Relancer un client gêne.** On travaille avec lui, on craint d'abîmer la relation, alors on attend encore une semaine.",
 				"**Il n'y a pas de modèle prêt.** Chaque relance s'écrit à partir de rien, donc elle est repoussée.",
-				"**Chacun pense que l'autre a relancé.** Le dirigeant, l'assistante, le comptable : sans trace commune, la facture reste entre deux chaises."
+				"**Chacun pense que l'autre a relancé.** Le dirigeant, la personne qui tient l'administratif, le service comptable : sans trace commune, la facture reste entre deux chaises."
 			]
 		},
 		{
@@ -177,6 +177,11 @@
 			]
 		},
 		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Enregistrez ces quatre modèles dans votre messagerie, sous forme de modèles ou de brouillons. Le jour de la relance, il ne reste qu'à remplir les crochets et à joindre la facture."
+		},
+		{
 			"type": "p",
 			"text": "Gardez l'accusé de réception de la mise en demeure et une copie de toutes vos relances. Si le client ne paie toujours pas, ces preuves vous serviront pour la suite, par exemple une procédure d'injonction de payer. Pour cette étape, je vous conseille de vous faire accompagner par un avocat ou un commissaire de justice."
 		},
@@ -208,7 +213,7 @@
 		},
 		{
 			"type": "p",
-			"text": "Une ligne par facture échue, avec le client, le numéro, le montant, la date d'échéance, la dernière relance faite et la prochaine étape. Chaque lundi, vous pointez les virements reçus sur votre compte, vous marquez les factures payées, puis vous traitez les relances du jour. Comptez un quart d'heure si le tableau est tenu chaque semaine."
+			"text": "Une ligne par facture échue, avec le client, le numéro, le montant, la date d'échéance, la dernière relance faite et la prochaine étape. Chaque lundi, vous pointez les virements reçus sur votre compte, vous marquez les factures payées, puis vous traitez les relances du jour."
 		},
 		{
 			"type": "ecran",
@@ -356,7 +361,7 @@
 		},
 		{
 			"q": "Faut-il réclamer les pénalités de retard et l'indemnité de 40 € ?",
-			"a": "Entre professionnels, vous pouvez les réclamer, à condition qu'elles figurent sur vos factures et vos conditions générales. Les appliquer ou non dépend de la relation avec le client. Si vous les annoncez dans une relance, soyez prêt à les facturer."
+			"a": "Entre professionnels, l'article L441-10 du Code de commerce les rend exigibles de plein droit dès le lendemain de l'échéance, même si la mention manque sur la facture : cet oubli vous expose seulement à une amende, il ne vous prive pas de votre droit. Les appliquer ou non dépend de la relation avec le client. Si vous les annoncez dans une relance, soyez prêt à les facturer."
 		},
 		{
 			"q": "Que faire si le client conteste la facture ?",
