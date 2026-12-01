@@ -22,12 +22,13 @@ export type IllusName = (typeof ILLUS_NAMES)[number];
 // Photo sous licence libre (Unsplash, Pexels) ou fournie par Fred, rangée dans public/images/guides/.
 // Le crédit est toujours affiché sous la photo.
 export type Photo = {
-	src: string; // /images/guides/xxx.jpg|webp|png
+	src: string; // /images/guides/xxx.jpg|webp|png, ou https://images.unsplash.com/... (photo affichée depuis Unsplash)
 	alt: string;
 	width: number;
 	height: number;
 	credit: string; // ex. « Photo : Nom / Pexels »
-	creditUrl?: string; // page de la photo chez la source
+	creditUrl?: string; // page de la photo chez la source (photo Unsplash : profil du photographe, https://unsplash.com/@...)
+	unsplashUrl?: string; // photo Unsplash seulement : page de la photo, https://unsplash.com/photos/...
 };
 
 // Maquettes d'écran paramétrables : { "type": "ecran", "modele": "relance" | "suivi" | "whatsapp" | "devis", … }.
@@ -167,25 +168,53 @@ function parseIllusName(file: string, raw: unknown, f: string): IllusName {
 
 const PHOTO_SRC_RE = /^\/images\/guides\/[a-z0-9]+(?:-[a-z0-9]+)*\.(?:jpe?g|webp|png)$/;
 
+const UNSPLASH_IMG_RE = /^https:\/\/images\.unsplash\.com\/[^\s?#]+(?:\?[^\s#]*)?$/;
+const UNSPLASH_PROFIL_RE = /^https:\/\/unsplash\.com\/@[A-Za-z0-9._-]+\/?$/;
+const UNSPLASH_PHOTO_RE = /^https:\/\/unsplash\.com\/photos\/[A-Za-z0-9_-]+\/?$/;
+export const CREDIT_MAX = 80;
+
 function parsePhoto(file: string, raw: unknown, f: string): Photo {
 	if (!isObject(raw)) fail(file, `« ${f} » doit être un objet.`);
 	const src = str(file, raw.src, `${f}.src`);
-	if (!PHOTO_SRC_RE.test(src)) fail(file, `« ${f}.src » doit être un fichier de /images/guides/ (kebab-case, jpg/webp/png) : ${src}.`);
-	const candidates = [path.join(process.cwd(), "public", src), path.join(process.cwd(), "apps/web/public", src)];
-	if (!candidates.some((p) => fs.existsSync(p))) fail(file, `« ${f}.src » introuvable dans public/ : ${src}.`);
+	const unsplash = src.startsWith("https://");
+	if (unsplash) {
+		if (!UNSPLASH_IMG_RE.test(src)) {
+			fail(file, `« ${f}.src » : une photo distante doit venir de https://images.unsplash.com/ (aucun autre domaine) : ${src}.`);
+		}
+	} else {
+		if (!PHOTO_SRC_RE.test(src)) {
+			fail(file, `« ${f}.src » doit être un fichier de /images/guides/ (kebab-case, jpg/webp/png) ou une URL https://images.unsplash.com/... : ${src}.`);
+		}
+		const candidates = [path.join(process.cwd(), "public", src), path.join(process.cwd(), "apps/web/public", src)];
+		if (!candidates.some((p) => fs.existsSync(p))) fail(file, `« ${f}.src » introuvable dans public/ : ${src}.`);
+	}
 	for (const k of ["width", "height"] as const) {
 		const v = raw[k];
 		if (typeof v !== "number" || !Number.isInteger(v) || v < 1) fail(file, `« ${f}.${k} » doit être un entier positif.`);
 	}
+	const credit = str(file, raw.credit, `${f}.credit`);
 	const creditUrl = raw.creditUrl === undefined ? undefined : str(file, raw.creditUrl, `${f}.creditUrl`);
 	if (creditUrl && !creditUrl.startsWith("https://")) fail(file, `« ${f}.creditUrl » doit commencer par https://.`);
+	let unsplashUrl: string | undefined;
+	if (unsplash) {
+		if (credit.length > CREDIT_MAX) fail(file, `« ${f}.credit » (nom du photographe) dépasse ${CREDIT_MAX} caractères (${credit.length}).`);
+		if (!creditUrl || !UNSPLASH_PROFIL_RE.test(creditUrl)) {
+			fail(file, `« ${f}.creditUrl » est obligatoire pour une photo Unsplash : le profil du photographe, https://unsplash.com/@nom.`);
+		}
+		if (raw.unsplashUrl === undefined) fail(file, `« ${f}.unsplashUrl » est obligatoire pour une photo Unsplash : la page de la photo, https://unsplash.com/photos/....`);
+		unsplashUrl = str(file, raw.unsplashUrl, `${f}.unsplashUrl`);
+		if (!UNSPLASH_PHOTO_RE.test(unsplashUrl)) fail(file, `« ${f}.unsplashUrl » doit être une page https://unsplash.com/photos/... : ${unsplashUrl}.`);
+	} else if (raw.unsplashUrl !== undefined) {
+		fail(file, `« ${f}.unsplashUrl » ne s'emploie que pour une photo Unsplash (src en https://images.unsplash.com/...).`);
+	}
 	return {
 		src,
 		alt: str(file, raw.alt, `${f}.alt`),
 		width: raw.width as number,
 		height: raw.height as number,
-		credit: str(file, raw.credit, `${f}.credit`),
+		credit,
 		...(creditUrl ? { creditUrl } : {}),
+		...(unsplashUrl ? { unsplashUrl } : {}),
 	};
 }
 
