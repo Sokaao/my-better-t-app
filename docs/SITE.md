@@ -213,7 +213,7 @@ Quand il manque un exemple vécu, l'article le laisse à Fred (remarque non bloq
 
 ### 6.6 Prix
 
-Aucun prix ni tarif de Synapsis dans un guide (décision de Fred du 30/11/2026). Quand c'est utile, renvoyer vers `/offres` (cette adresse redirige aujourd'hui vers `/`, voir section 3). Les prix d'autres logiciels, cités avec leur source et leur date, restent possibles.
+Aucun prix ni tarif de Synapsis dans un guide (décision de Fred du 30/11/2026). Quand la question du prix se pose, renvoyer vers `/diagnostic` (décision de Fred du 01/12/2026 : `/offres` n'existe plus). Les prix d'autres logiciels, cités avec leur source et leur date, restent possibles.
 
 ### 6.7 Liens internes et appel à l'action
 
@@ -222,9 +222,7 @@ Pages utilisables dans un guide (`/methode`, `/deroulement` et les archives redi
 | Chemin | Usage |
 |---|---|
 | `/diagnostic` | Appel à l'action de tout guide (« Faire mon diagnostic », 3 minutes, gratuit, aucun email demandé pour voir le résultat) |
-| `/rendez-vous` | Audit gratuit de 30 minutes en visio, pour qui a fait le diagnostic ou veut parler tout de suite |
-| `/offres` | Renvoi autorisé pour le prix (décision du 30/11) ; l'adresse redirige en 308 vers `/` |
-| `/zone-intervention` | Pages locales (Nîmes, Montpellier, Sud) |
+| `/rendez-vous` | Audit gratuit de 30 minutes en visio, pour qui a fait le diagnostic ou veut parler tout de suite || `/zone-intervention` | Pages locales (Nîmes, Montpellier, Sud) |
 | `/guides/organismes-de-formation` | Niche formation (l'ancienne `/organismes-de-formation` redirige en 308) |
 | `/guides/<slug>` | Autre guide publié |
 | `/` | Accueil, par exemple pour « relier vos outils sans en changer » |
@@ -252,7 +250,7 @@ Pages utilisables dans un guide (`/methode`, `/deroulement` et les archives redi
 | 6.3 Ton | guide `relance-devis-sans-reponse.json`, `docs/plan-site.md` §1 et §2, prompt de V-10g (`n8n/offre-solution.json`, Pilotage), `docs/avatar-expert-comptable.md` §12 |
 | 6.4 Lexique | `docs/avatar-expert-comptable.md` §9 (mots bannis), prompt de V-10g « Style d'écriture (Fred, 05/10/2026) », skill humanizer (motifs 1 à 33), décision de Fred du 30/11/2026 (mot « agence » autorisé), `docs/seo-log.md` (17/11) |
 | 6.5 Preuve | `docs/plan-site.md` §1 règle 2, §4.1, §5, `docs/seo-log.md` (13/11), guide existant, `BLOG.md` §7 |
-| 6.6 Prix | décision de Fred du 30/11/2026, `apps/web/src/app/offres/page.tsx`, `BLOG.md` §6 (étape 4) et §7 |
+| 6.6 Prix | décision de Fred du 30/11/2026, `BLOG.md` §6 (étape 4) et §7 |
 | 6.7 Liens et CTA | arborescence de `apps/web/src/app` sur `main`, `rendez-vous/page.tsx`, `diagnostic/page.tsx`, `apps/web/src/lib/guides.ts` (liens relatifs seulement), `BLOG.md` §6 |
 | 6.8 Types et hors cible | `BLOG.md` §4 (`article_type`) et §7, guide existant, décision de Fred du 30/11/2026 |
 
