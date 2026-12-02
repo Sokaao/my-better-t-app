@@ -1,0 +1,324 @@
+{
+	"slug": "relance-facture-impayee",
+	"title": "Relance facture impayée : calendrier et modèles | Synapsis",
+	"description": "Relance facture impayée : quand relancer, quoi écrire à chaque étape, 3 modèles d'email à copier et une liste simple pour suivre les retards chaque semaine.",
+	"h1": "Relance facture impayée : le calendrier et les modèles pour être payé",
+	"intro": [
+		"Pour une relance facture impayée, le plus difficile est d'y penser à la bonne date, pour chaque client, pendant plusieurs semaines. Le message vient ensuite, et il s'écrit vite avec un modèle sous la main.",
+		"Voici le calendrier que je conseille aux dirigeants de PME qui relancent eux-mêmes leurs factures, trois modèles prêts à copier et une façon simple de garder la liste des retards à jour."
+	],
+	"summary": [
+		"**Un calendrier compté depuis l'échéance** : relance aimable, appel, relance ferme, puis mise en demeure.",
+		"**Vérifiez votre compte bancaire** avant chaque relance, et joignez toujours la facture.",
+		"**Une seule liste des factures échues**, revue chaque lundi."
+	],
+	"promise": "Un calendrier de relance daté, trois modèles d'email à copier et une liste de suivi pour ne plus laisser une facture en retard sans relance.",
+	"published": "2026-12-02",
+	"updated": "2026-12-02",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroEcran": {
+		"modele": "relance",
+		"canal": "email",
+		"destinataire": "Comptabilité, Menuiserie Coste",
+		"objet": "Facture F-2026-124 de 1 180 €, échue le 30/11",
+		"message": "Bonjour Madame Coste,\nSauf erreur de ma part, la facture F-2026-124 de 1 180 €, échue le 30/11, reste à régler.\nJe vous la joins de nouveau.\nPouvez-vous m'indiquer la date de paiement prévue ?\nBien cordialement, Claire Rouvier",
+		"statut": "Brouillon à valider",
+		"bouton": "Valider et envoyer"
+	},
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Pourquoi les factures impayées sont relancées trop tard",
+			"id": "pourquoi-les-factures-impayees-sont-relancees-trop-tard"
+		},
+		{
+			"type": "p",
+			"text": "Dans une PME sans outil relié, la facture part du logiciel de facturation et le paiement arrive sur le compte bancaire. Personne ne fait le lien entre les deux au jour le jour."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Personne n'a la liste à jour.** Il faut comparer les factures émises et les virements reçus, et ce travail se fait quand on a le temps.",
+				"**Il n'y a pas de modèle prêt.** Chaque relance s'écrit à partir de rien, donc elle est repoussée.",
+				"**Chacun pense que l'autre a relancé.** Sans trace commune, la facture reste entre deux chaises."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Relancer une facture n'a rien d'impoli. Vous demandez ce qui vous est dû pour un travail déjà fait. Plus la première relance part tôt, plus elle peut rester aimable."
+		},
+		{
+			"type": "exergue",
+			"text": "Vous demandez ce qui vous est dû pour un travail déjà fait."
+		},
+		{
+			"type": "h2",
+			"text": "Le calendrier de relance d'une facture",
+			"id": "calendrier-de-relance-d-une-facture"
+		},
+		{
+			"type": "p",
+			"text": "Il n'existe pas de calendrier officiel pour les relances amiables. Voici le rythme que je recommande, compté à partir de la date d'échéance, à adapter au montant et à l'historique du client."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Trois jours après l'échéance : une relance aimable par email.** Vous joignez la facture et demandez une date de paiement.",
+				"**Dix jours après : un appel.** En deux minutes, vous savez si la facture est égarée, contestée ou oubliée. Envoyez un email récapitulatif juste après.",
+				"**Vingt jours après : une relance ferme.** Le ton reste courtois, mais vous rappelez les pénalités prévues et fixez une date.",
+				"**Trente jours après : la mise en demeure,** par lettre recommandée avec accusé de réception. C'est la dernière étape amiable."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Avant chaque envoi, vérifiez sur votre compte bancaire que le paiement n'est pas arrivé, y compris dans un virement groupé. Gardez WhatsApp ou le SMS pour un rappel court, et seulement avec un client qui vous écrit déjà par ce canal."
+		},
+		{
+			"type": "p",
+			"text": "Dès que le client répond, le calendrier s'arrête. S'il promet une date, relancez seulement si elle passe. S'il conteste la facture, traitez le désaccord avant de parler de paiement."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**Notez la date de la première relance le jour où la facture part.** Une date écrite ne dépend plus de votre mémoire."
+		},
+		{
+			"type": "note",
+			"text": "Entre professionnels, la facture doit indiquer la date d'échéance, le taux des pénalités de retard et l'indemnité forfaitaire de 40 € pour frais de recouvrement (articles L441-10 et D441-5 du Code de commerce). Vérifiez le texte à jour sur Légifrance ou auprès de votre comptable."
+		},
+		{
+			"type": "h2",
+			"text": "Tenir la liste des factures en retard à jour",
+			"id": "tenir-la-liste-des-factures-en-retard-a-jour"
+		},
+		{
+			"type": "p",
+			"text": "Les modèles ne servent à rien si vous ne savez pas quelles factures relancer cette semaine. Un tableau suffit pour démarrer : une ligne par facture échue, avec le client, le numéro, le montant, l'échéance et la prochaine étape."
+		},
+		{
+			"type": "p",
+			"text": "Chaque lundi, vous pointez les virements reçus, vous marquez les factures payées, puis vous traitez les relances du jour."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Factures à relancer",
+			"etiquette": "Semaine du 7 décembre",
+			"lignes": [
+				{
+					"nom": "Garage Fabre",
+					"detail": "F-2026-109, échue le 05/11",
+					"montant": "3 960 €",
+					"statut": "Mise en demeure",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Atelier Ravel",
+					"detail": "F-2026-118, échue le 20/11",
+					"montant": "2 340 €",
+					"statut": "Relance 2 à faire",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Menuiserie Coste",
+					"detail": "F-2026-124, échue le 30/11",
+					"montant": "1 180 €",
+					"statut": "Relance 1 à faire",
+					"ton": "attente"
+				},
+				{
+					"nom": "Boulangerie Vidal",
+					"detail": "F-2026-127, échue le 01/12",
+					"montant": "640 €",
+					"statut": "Promis le 10/12",
+					"ton": "neutre"
+				},
+				{
+					"nom": "Hôtel Les Pins",
+					"detail": "F-2026-121, payée le 02/12",
+					"montant": "1 520 €",
+					"statut": "Payée",
+					"ton": "ok"
+				}
+			],
+			"pied": {
+				"libelle": "Reste à encaisser",
+				"valeur": "8 120 €"
+			}
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Demandez sur chaque facture que le numéro figure dans le libellé du virement. Le pointage du lundi prend alors quelques minutes."
+		},
+		{
+			"type": "p",
+			"text": "La limite arrive vite : il faut recopier chaque facture et pointer chaque virement à la main. Une semaine chargée, et la liste n'est plus à jour."
+		},
+		{
+			"type": "h2",
+			"text": "Trois modèles de relance prêts à copier",
+			"id": "trois-modeles-de-relance-prets-a-copier"
+		},
+		{
+			"type": "p",
+			"text": "Pour chaque message : le numéro, le montant et l'échéance dans l'objet, la facture en pièce jointe, et une demande précise à la fin. Le client doit pouvoir payer sans rien chercher."
+		},
+		{
+			"type": "message",
+			"label": "Relance 1 : trois jours après l'échéance",
+			"subject": "Facture n° [numéro] de [montant], échue le [date]",
+			"lines": [
+				"Bonjour [Madame / Monsieur] [Nom],",
+				"",
+				"Sauf erreur de ma part, la facture n° [numéro] de [montant], échue le [date], n'a pas encore été réglée. Je vous la joins de nouveau.",
+				"",
+				"Si le paiement est en cours, ne tenez pas compte de ce message. Sinon, pouvez-vous m'indiquer la date de règlement prévue ?",
+				"",
+				"Bien cordialement,",
+				"[Prénom Nom]"
+			]
+		},
+		{
+			"type": "message",
+			"label": "Relance 2 : relance ferme",
+			"subject": "Deuxième relance : facture n° [numéro] en retard",
+			"lines": [
+				"Bonjour [Madame / Monsieur] [Nom],",
+				"",
+				"Malgré ma relance du [date] et notre appel du [date], la facture n° [numéro] de [montant], échue le [date], reste impayée.",
+				"",
+				"Merci de procéder au règlement avant le [date]. À défaut, les pénalités de retard prévues à nos conditions générales et l'indemnité forfaitaire de 40 € seront appliquées.",
+				"",
+				"Bien cordialement,",
+				"[Prénom Nom]"
+			]
+		},
+		{
+			"type": "message",
+			"label": "Mise en demeure : par lettre recommandée avec accusé de réception",
+			"subject": "Mise en demeure de payer : facture n° [numéro]",
+			"lines": [
+				"[Madame / Monsieur] [Nom],",
+				"",
+				"Malgré nos relances des [dates], la facture n° [numéro] du [date], d'un montant de [montant], demeure impayée.",
+				"",
+				"Je vous mets en demeure de régler cette somme sous [huit] jours à compter de la réception de ce courrier, majorée des pénalités de retard et de l'indemnité forfaitaire de 40 €. À défaut, j'engagerai une procédure de recouvrement.",
+				"",
+				"Veuillez agréer, [Madame / Monsieur], mes salutations distinguées.",
+				"[Prénom Nom], [fonction], [entreprise]"
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Enregistrez ces modèles dans votre messagerie, sous forme de modèles ou de brouillons. Le jour de la relance, il ne reste qu'à remplir les crochets et à joindre la facture."
+		},
+		{
+			"type": "p",
+			"text": "Gardez l'accusé de réception et une copie de vos relances : ils serviront si vous engagez ensuite une procédure, par exemple une injonction de payer. Pour cette étape, faites-vous accompagner par un avocat ou un commissaire de justice."
+		},
+		{
+			"type": "h2",
+			"text": "Relier vos outils pour que la relance se prépare seule",
+			"id": "relier-vos-outils-pour-que-la-relance-se-prepare-seule"
+		},
+		{
+			"type": "p",
+			"text": "Certains logiciels de facturation relancent seuls les factures échues : Pennylane l'annonce dans sa documentation (relevé en novembre 2026, voir le [guide sur la relance des devis](/guides/relance-devis-sans-reponse)). Vérifiez dans votre outil. Une relance automatique ne sait pas que votre client vous a appelé pour annoncer un virement."
+		},
+		{
+			"type": "p",
+			"text": "Prenons, à titre d'exemple, une entreprise de douze salariés qui facture depuis son logiciel et reçoit ses paiements sur un compte professionnel. Une fois les outils reliés, chaque facture émise crée une ligne de suivi, et chaque virement reçu la marque comme payée. Le jour d'une étape du calendrier, si la facture n'est ni payée ni contestée, un brouillon de relance vous attend avec le bon numéro, le bon montant et la facture jointe."
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "p",
+			"text": "Votre logiciel de facturation, votre banque et votre messagerie gardent leur rôle. C'est ce que je fais au quotidien : [relier vos outils sans en changer](/)."
+		},
+		{
+			"type": "h2",
+			"text": "Ce que l'assistant prépare, ce que vous validez",
+			"id": "ce-que-l-assistant-prepare-ce-que-vous-validez"
+		},
+		{
+			"type": "p",
+			"text": "Un assistant IA branché sur vos outils fait bien le travail de préparation. Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"rédiger la relance qui correspond à l'étape du calendrier, en tenant compte des échanges précédents ;",
+				"trier les réponses : promesse de paiement, demande de duplicata, contestation, changement d'interlocuteur ;",
+				"vous signaler chaque lundi les factures qui passent à l'étape suivante."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Ce qu'il ne doit jamais faire sans vous :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**envoyer** une relance à un client ;",
+				"**accorder** un échéancier ou un délai ;",
+				"**envoyer une mise en demeure** ;",
+				"**répondre à une contestation**."
+			]
+		},
+		{
+			"type": "p",
+			"text": "C'est la règle que j'applique dans tout ce que je mets en place : l'assistant prépare, vous validez d'un clic. Vous gardez la décision sur chaque client."
+		},
+		{
+			"type": "exergue",
+			"text": "L'assistant prépare, vous validez d'un clic."
+		},
+		{
+			"type": "illus",
+			"name": "ia-prepare"
+		},
+		{
+			"type": "h2",
+			"text": "Les erreurs qui retardent le paiement",
+			"id": "les-erreurs-qui-retardent-le-paiement"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Attendre des semaines avant la première relance.** La facture descend dans la pile du client, et la relance devra être plus ferme.",
+				"**Relancer sans joindre la facture.** Le client doit la retrouver, et le paiement prend encore quelques jours.",
+				"**Écrire à la mauvaise personne.** Demandez dès la première facture qui s'occupe des paiements chez votre client.",
+				"**Annoncer des pénalités sans les appliquer.** Si vous les mentionnez, soyez prêt à les facturer."
+			]
+		}
+	],
+	"faq": [
+		{
+			"q": "Combien de temps attendre avant de relancer une facture impayée ?",
+			"a": "Je conseille une première relance aimable trois jours après l'échéance. Pour un nouveau client ou un gros montant, un rappel courtois quelques jours avant l'échéance évite bien des oublis."
+		},
+		{
+			"q": "Faut-il réclamer les pénalités de retard et l'indemnité de 40 € ?",
+			"a": "Entre professionnels, l'article L441-10 du Code de commerce les rend exigibles dès le lendemain de l'échéance, sans rappel. Les appliquer ou non dépend de la relation avec le client : si vous les annoncez dans une relance, soyez prêt à les facturer."
+		},
+		{
+			"q": "Que faire si le client conteste la facture ?",
+			"a": "Arrêtez les relances et demandez-lui par écrit ce qu'il conteste. Répondez point par point, émettez un avoir si une partie est fondée, puis relancez sur le montant non contesté."
+		},
+		{
+			"q": "Peut-on automatiser la relance des factures impayées ?",
+			"a": "La liste à jour, le rappel et les brouillons, oui. L'envoi, je le déconseille sans relecture : une relance automatique ignore les promesses de paiement faites par téléphone. Gardez toujours la main sur la mise en demeure."
+		}
+	],
+	"cta": {
+		"h2": "Où se perdent vos factures en retard ?",
+		"text": "Si vos factures sont dans un logiciel, vos paiements sur un relevé bancaire et vos relances dans votre mémoire, le problème vient de la façon dont l'information circule entre vos outils. Le [diagnostic gratuit](/diagnostic) prend trois minutes, et vous voyez le résultat sans laisser votre email.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
