@@ -150,7 +150,7 @@ function BlockView({ block, numero }: { block: Block; numero: number }) {
 						sizes="(min-width: 1100px) 704px, 100vw"
 					/>
 					<figcaption>
-						<PhotoCredit credit={block.credit} creditUrl={block.creditUrl} />
+						<PhotoCredit credit={block.credit} creditUrl={block.creditUrl} unsplashUrl={block.unsplashUrl} />
 					</figcaption>
 				</figure>
 			);
@@ -167,10 +167,26 @@ function BlockView({ block, numero }: { block: Block; numero: number }) {
 }
 
 const UNSPLASH_SUFFIX = " / Unsplash";
+const UTM = "?utm_source=synapsis&utm_medium=referral";
 
 // « Photo : Prénom Nom / Unsplash » : seul le mot « Unsplash » est le lien vers la page de la photo (format de la maquette validée).
 // Un autre format de crédit reste entièrement cliquable, comme avant.
-function PhotoCredit({ credit, creditUrl }: { credit: string; creditUrl?: string }) {
+function PhotoCredit({ credit, creditUrl, unsplashUrl }: { credit: string; creditUrl?: string; unsplashUrl?: string }) {
+	// Photo Unsplash : « Photo : <Nom> sur Unsplash », profil et site avec les paramètres de suivi exigés par Unsplash.
+	if (unsplashUrl && creditUrl) {
+		return (
+			<>
+				Photo :{" "}
+				<a href={`${creditUrl}${UTM}`} rel="noopener" target="_blank">
+					{credit}
+				</a>{" "}
+				sur{" "}
+				<a href={`${unsplashUrl}${UTM}`} rel="noopener" target="_blank">
+					Unsplash
+				</a>
+			</>
+		);
+	}
 	if (creditUrl && credit.endsWith(UNSPLASH_SUFFIX)) {
 		return (
 			<>
@@ -238,7 +254,7 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
 								/>
 							</div>
 							<figcaption className={s.credit}>
-								<PhotoCredit credit={hero.credit} creditUrl={hero.creditUrl} />
+								<PhotoCredit credit={hero.credit} creditUrl={hero.creditUrl} unsplashUrl={hero.unsplashUrl} />
 							</figcaption>
 						</figure>
 					)}
