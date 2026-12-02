@@ -4,6 +4,11 @@ const nextConfig: NextConfig = {
 	typedRoutes: true,
 	reactCompiler: true,
 
+	// Photos d'en-tête des guides affichées depuis Unsplash (règle Unsplash : pas de copie). Aucun autre domaine.
+	images: {
+		remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com" }],
+	},
+
 	// 🔧 Fix monorepo / Turborepo warning
 	turbopack: {
 		root: "../../",
