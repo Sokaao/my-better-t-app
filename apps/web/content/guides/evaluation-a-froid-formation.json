@@ -1,0 +1,345 @@
+{
+	"slug": "evaluation-a-froid-formation",
+	"title": "Évaluation à froid formation : délais, questions, relances",
+	"description": "Quand envoyer l'évaluation à froid d'une formation, quelles questions poser, quels mails de relance copier et comment garder la preuve pour Qualiopi.",
+	"h1": "Évaluation à froid formation : l'envoyer à temps et garder la preuve",
+	"intro": [
+		"L'évaluation à froid revient à chaque session, et c'est souvent elle qui manque le jour de l'audit Qualiopi. Le questionnaire est parti en retard, ou pas du tout. Les réponses dorment entre la boîte mail et un tableur.",
+		"Ce guide vous donne le moment où l'envoyer, les questions à poser et trois mails à copier. Il montre ensuite comment relier vos outils pour suivre l'évaluation à froid formation par formation, sans y passer vos soirées."
+	],
+	"summary": [
+		"**Fixez le délai d'envoi** pour chaque formation, et calculez la date le jour de l'inscription du stagiaire.",
+		"**Cinq questions courtes** sur ce que le stagiaire a mis en pratique, puis deux relances au plus, qui s'arrêtent dès qu'il répond.",
+		"**Gardez la trace complète** : envoi, relances, réponses et ce que vous avez changé ensuite."
+	],
+	"audience": "Pour les dirigeants d'organismes de formation de 5 à 49 salariés",
+	"promise": "Un délai d'envoi par formation, cinq questions, trois mails de relance à copier et une façon simple de garder la preuve pour l'audit.",
+	"published": "2026-12-03",
+	"updated": "2026-12-03",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroIllus": "tableau-suivi",
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "À quoi sert l'évaluation à froid",
+			"id": "a-quoi-sert-l-evaluation-a-froid"
+		},
+		{
+			"type": "p",
+			"text": "L'évaluation à chaud se remplit le dernier jour et mesure la satisfaction : le formateur, le rythme, les supports. L'évaluation à froid arrive quelques semaines plus tard. Elle cherche ce que le stagiaire a appliqué dans son travail."
+		},
+		{
+			"type": "p",
+			"text": "Pour un organisme certifié, elle sert aussi de preuve. Le référentiel national qualité demande de recueillir les appréciations des parties prenantes, dont les stagiaires, et de s'en servir pour améliorer les formations. À ma connaissance, il ne fixe pas de délai précis : vérifiez avec votre certificateur ce qu'il attend pour vos actions."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "Une réponse reçue ne suffit pas comme preuve. L'auditeur cherche le circuit entier : l'envoi, les relances, les réponses, puis ce que vous en avez tiré pour la session suivante."
+		},
+		{
+			"type": "p",
+			"text": "Pour une vue plus large du suivi des stagiaires et des preuves Qualiopi, voyez le [guide pour les organismes de formation](/guides/organismes-de-formation). Ici, on reste sur l'évaluation à froid."
+		},
+		{
+			"type": "h2",
+			"text": "Quand envoyer l'évaluation à froid",
+			"id": "quand-envoyer-l-evaluation-a-froid"
+		},
+		{
+			"type": "p",
+			"text": "Le stagiaire doit avoir eu l'occasion de se servir de la formation, sans en avoir oublié le contenu. Je conseille de choisir un délai par formation et de s'y tenir :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Une formation outil ou technique** (un logiciel, une méthode de travail) s'applique vite : quatre à six semaines suffisent en général.",
+				"**Une formation au management, à la vente ou à la relation client** demande plus de temps : deux à trois mois.",
+				"**Un parcours en plusieurs modules** : une seule évaluation à froid, après le dernier module."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Gardez le même délai pour toutes les sessions d'une même formation. Vos réponses restent comparables, et l'auditeur voit une méthode régulière."
+		},
+		{
+			"type": "p",
+			"text": "La date de l'évaluation à froid se calcule le jour de l'inscription du stagiaire. Si elle attend la fin de la session, elle dépend de votre mémoire, et les semaines chargées passent avant."
+		},
+		{
+			"type": "exergue",
+			"text": "La date de l'évaluation à froid se calcule le jour de l'inscription du stagiaire."
+		},
+		{
+			"type": "h2",
+			"text": "Quelles questions poser",
+			"id": "quelles-questions-poser"
+		},
+		{
+			"type": "p",
+			"text": "Un questionnaire trop long reste sans réponse. Cinq questions, trois minutes, dont au moins une réponse libre. Voici une base à adapter à vos formations :"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Depuis la formation, avez-vous utilisé ce que vous avez appris ?** Souvent, parfois, jamais.",
+				"**Donnez un exemple concret** d'une situation où vous l'avez appliqué, en une ou deux lignes.",
+				"**Qu'est-ce qui vous a empêché de l'appliquer davantage ?** Manque de temps, outil absent, contenu éloigné de votre poste, autre.",
+				"**De 1 à 5, quelle est l'utilité de cette formation dans votre travail aujourd'hui ?**",
+				"**Avez-vous besoin d'un complément** sur un point précis ?"
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Quand l'employeur finance la formation, envoyez en même temps trois questions à son responsable : changement observé, compétence à renforcer, intérêt pour une suite."
+		},
+		{
+			"type": "h2",
+			"text": "Trois mails à copier",
+			"id": "trois-mails-a-copier"
+		},
+		{
+			"type": "p",
+			"text": "Le rythme que je conseille : le premier envoi à la date prévue, une relance une semaine plus tard, une dernière dix jours après. Dès que le stagiaire répond, les relances s'arrêtent. C'est la même logique que pour [la relance d'un devis sans réponse](/guides/relance-devis-sans-reponse) : des messages courts et une question à la fin."
+		},
+		{
+			"type": "message",
+			"label": "Premier envoi : le questionnaire à froid",
+			"subject": "[Intitulé de la formation] : votre retour quelques semaines après",
+			"lines": [
+				"Bonjour [Prénom],",
+				"",
+				"Vous avez suivi la formation [intitulé] le [date]. J'aimerais savoir ce que vous en utilisez aujourd'hui dans votre travail.",
+				"",
+				"Le questionnaire compte cinq questions et prend environ trois minutes : [lien].",
+				"",
+				"Merci d'avance,",
+				"[Prénom Nom], [organisme]"
+			]
+		},
+		{
+			"type": "message",
+			"label": "Relance 1, une semaine plus tard",
+			"subject": "[Intitulé de la formation] : trois minutes pour votre retour ?",
+			"lines": [
+				"Bonjour [Prénom],",
+				"",
+				"Je reviens vers vous pour le questionnaire sur la formation [intitulé]. Il reste ouvert jusqu'au [date] : [lien].",
+				"",
+				"Avez-vous pu remettre en pratique ce que vous avez vu ?",
+				"",
+				"Bonne journée,",
+				"[Prénom Nom]"
+			]
+		},
+		{
+			"type": "message",
+			"label": "Dernière relance, dix jours après",
+			"subject": "Dernier rappel : votre avis sur [intitulé de la formation]",
+			"lines": [
+				"Bonjour [Prénom],",
+				"",
+				"C'est mon dernier message à ce sujet. Si le questionnaire vous prend trop de temps, une ligne en réponse à ce mail me suffit :",
+				"",
+				"qu'avez-vous mis en pratique depuis la formation, et qu'est-ce qui vous a manqué ?",
+				"",
+				"Merci pour votre retour,",
+				"[Prénom Nom]"
+			]
+		},
+		{
+			"type": "p",
+			"text": "La réponse en une ligne à la dernière relance compte aussi. Gardez le mail, il sert de trace au même titre que le questionnaire."
+		},
+		{
+			"type": "h2",
+			"text": "Garder la preuve sans courir après les réponses",
+			"id": "garder-la-preuve"
+		},
+		{
+			"type": "p",
+			"text": "Les réponses se perdent quand chaque étape vit dans un outil différent : les stagiaires dans le logiciel de gestion, les envois dans la messagerie, les réponses dans le formulaire. Le jour de l'audit, il faut tout recoller à la main."
+		},
+		{
+			"type": "p",
+			"text": "Un tableau par session règle déjà une bonne partie du problème. Une ligne par stagiaire, avec la date d'envoi, les relances, le statut et la note obtenue."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Évaluations à froid, session 14",
+			"etiquette": "Excel avancé, octobre 2026",
+			"lignes": [
+				{
+					"nom": "Camille Roussel",
+					"detail": "Envoi 25/11, relance prête",
+					"montant": "J+61",
+					"statut": "À valider",
+					"ton": "attente"
+				},
+				{
+					"nom": "Julien Marchetti",
+					"detail": "Réponse reçue le 27/11",
+					"montant": "4/5",
+					"statut": "Répondu",
+					"ton": "ok"
+				},
+				{
+					"nom": "Sophie Delaunay",
+					"detail": "Mail revenu en erreur",
+					"montant": "J+61",
+					"statut": "Adresse à corriger",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Karim Benali",
+					"detail": "Réponse reçue le 26/11",
+					"montant": "5/5",
+					"statut": "Répondu",
+					"ton": "ok"
+				},
+				{
+					"nom": "Élodie Ferrand",
+					"detail": "Absente jusqu'au 15/12",
+					"montant": "J+61",
+					"statut": "Relance le 16/12",
+					"ton": "neutre"
+				}
+			],
+			"pied": {
+				"libelle": "Réponses reçues",
+				"valeur": "2 sur 5"
+			}
+		},
+		{
+			"type": "p",
+			"text": "Pour l'audit, rangez au même endroit, session par session : les envois datés, les relances, les réponses exportées. Ajoutez une courte note sur ce que vous changez dans la formation à la suite des retours, car c'est la pièce qui manque le plus souvent."
+		},
+		{
+			"type": "p",
+			"text": "La limite du tableau arrive vite : il faut le remplir à chaque inscription, et il ne sait pas quand un stagiaire a répondu."
+		},
+		{
+			"type": "h2",
+			"text": "Relier le logiciel des stagiaires et la messagerie",
+			"id": "relier-vos-outils"
+		},
+		{
+			"type": "p",
+			"text": "Regardez d'abord ce que fait votre logiciel de gestion de la formation. Certains envoient des questionnaires et des rappels, d'autres non, et cela change d'un abonnement à l'autre. Vérifiez dans sa documentation à jour."
+		},
+		{
+			"type": "p",
+			"text": "Prenons un organisme de douze salariés, exemple hypothétique, qui inscrit ses stagiaires dans un logiciel de gestion, écrit depuis sa messagerie et recueille les réponses dans un formulaire en ligne. Une fois les outils reliés, voici ce qui se passe :"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**À l'inscription**, la date d'envoi se calcule à partir du délai choisi, et une ligne se crée dans le tableau de la session.",
+				"**Le jour venu**, les mails vous attendent en brouillon, avec le bon prénom et le bon intitulé. Vous relisez et vous validez.",
+				"**Quand un stagiaire répond**, son statut passe à « répondu » et ses relances s'arrêtent.",
+				"**Sans réponse au bout d'une semaine**, une relance est préparée et attend aussi votre validation.",
+				"**Un mail revenu en erreur** est signalé, pour que quelqu'un corrige l'adresse."
+			]
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "p",
+			"text": "Rien n'est remplacé : c'est ce que je fais au quotidien, [relier vos outils sans en changer](/). Le logiciel des stagiaires reste la référence, et la messagerie reste la vôtre."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Camille Roussel, Atelier Verdier",
+			"objet": "Excel avancé : trois minutes pour votre retour ?",
+			"message": "Bonjour Camille,\nJe reviens vers vous pour le questionnaire sur la formation Excel avancé. Il reste ouvert jusqu'au 19/12.\nAvez-vous pu remettre en pratique ce que vous avez vu ?\nBonne journée,\nNadia Fabre",
+			"statut": "Brouillon à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "h2",
+			"text": "Ce que l'assistant prépare, et ce qu'il ne fait pas seul",
+			"id": "ce-que-fait-l-assistant"
+		},
+		{
+			"type": "p",
+			"text": "Un assistant IA branché sur ces outils fait le travail de préparation. Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"rédiger chaque envoi et chaque relance à partir des données du stagiaire ;",
+				"rattacher les réponses reçues par mail à la bonne ligne du tableau ;",
+				"regrouper les réponses libres d'une session pour la note d'amélioration."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Ce qu'il ne fait jamais sans vous :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**envoyer** un message à un stagiaire ou à un employeur ;",
+				"**décider** de ce qui change dans la formation ;",
+				"**relancer** quelqu'un qui a déjà répondu ou demandé à ne plus être sollicité."
+			]
+		},
+		{
+			"type": "p",
+			"text": "C'est la règle que j'applique dans tout ce que je mets en place : l'assistant prépare, vous validez d'un clic."
+		},
+		{
+			"type": "exergue",
+			"text": "L'assistant prépare, vous validez d'un clic."
+		},
+		{
+			"type": "illus",
+			"name": "ia-prepare"
+		},
+		{
+			"type": "h2",
+			"text": "Les erreurs qui coûtent la preuve",
+			"id": "les-erreurs-a-eviter"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Attendre la fin de la session pour fixer la date d'envoi.** Elle glisse derrière les urgences.",
+				"**Envoyer quinze questions.** Le questionnaire reste ouvert dans un onglet et n'est jamais rempli.",
+				"**Programmer des relances sans lien avec les réponses.** Le stagiaire qui a répondu la veille reçoit un rappel.",
+				"**Garder les réponses sans en rien tirer.** L'auditeur attend aussi ce que vous avez changé ensuite."
+			]
+		}
+	],
+	"faq": [
+		{
+			"q": "Quelle est la différence entre évaluation à chaud et évaluation à froid ?",
+			"a": "L'évaluation à chaud se fait le dernier jour et mesure la satisfaction. L'évaluation à froid arrive quelques semaines plus tard et mesure ce que le stagiaire a appliqué dans son travail."
+		},
+		{
+			"q": "L'évaluation à froid est-elle obligatoire pour Qualiopi ?",
+			"a": "Le référentiel demande de recueillir les appréciations des stagiaires et des autres parties prenantes, puis de s'en servir pour améliorer les formations. L'évaluation à froid est une façon courante d'y répondre. Vérifiez avec votre certificateur ce qu'il attend."
+		},
+		{
+			"q": "Que faire si un stagiaire ne répond jamais ?",
+			"a": "Après deux relances, arrêtez. Notez les dates d'envoi et de relance dans votre tableau : elles montrent que vous avez fait la démarche."
+		},
+		{
+			"q": "Peut-on envoyer les évaluations à froid automatiquement ?",
+			"a": "Le calcul des dates, la préparation des mails et le classement des réponses, oui. L'envoi, je conseille de le valider vous-même, pour éviter une relance à quelqu'un qui a déjà répondu."
+		}
+	],
+	"cta": {
+		"h2": "Où se perdent vos évaluations à froid ?",
+		"text": "Si vos questionnaires partent en retard et que les réponses dorment entre la messagerie et un tableur, la cause tient souvent à la façon dont l'information circule entre vos outils. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils et votre façon de travailler, puis on en parle trente minutes en visio. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
