@@ -1,0 +1,261 @@
+{
+	"slug": "suivi-de-stage-formation",
+	"title": "Suivi de stage en organisme de formation | Synapsis",
+	"description": "Suivi de stage en organisme de formation : les étapes, les pièces à garder pour Qualiopi, des modèles de relance et des outils reliés sans en changer.",
+	"h1": "Suivi de stage en organisme de formation : ne plus courir après les pièces",
+	"intro": [
+		"Dans un organisme de formation, le suivi de stage passe souvent par quatre ou cinq outils : l'agenda des sessions, le tableur des inscrits, la messagerie, l'application d'émargement, parfois l'espace en ligne d'un financeur. Chaque information est recopiée de l'un à l'autre, et c'est au moment de l'audit Qualiopi qu'on découvre la feuille d'émargement qui manque.",
+		"Ce guide parle du suivi des stagiaires en formation professionnelle continue. Il ne traite pas du stage étudiant en entreprise (convention de stage, tuteur, rapport de stage).",
+		"Vous y trouverez les étapes, les pièces à garder pour chaque stagiaire, deux modèles de relance et la façon dont je relie les outils que vous avez déjà."
+	],
+	"summary": [
+		"**Une liste par stagiaire** : les mêmes pièces, de la convocation à l'évaluation à froid, cochées au fil de la session.",
+		"**Une relance prête le jour même** où une pièce manque, plutôt que la veille de l'audit.",
+		"**Vos outils reliés entre eux**, sans en changer, pour ne plus recopier les inscrits d'un tableur à l'autre."
+	],
+	"audience": "Pour les organismes de formation de 5 à 49 salariés",
+	"promise": "Une liste des pièces à garder par stagiaire, deux modèles de relance et une méthode pour relier vos outils sans tout recopier.",
+	"published": "2026-12-03",
+	"updated": "2026-12-03",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroEcran": {
+		"modele": "suivi",
+		"titre": "Session Excel avancé",
+		"etiquette": "4 stagiaires",
+		"lignes": [
+			{
+				"nom": "Claire Dumont",
+				"detail": "Émargements, évaluation",
+				"montant": "4/4 pièces",
+				"statut": "Dossier complet",
+				"ton": "ok"
+			},
+			{
+				"nom": "Karim Haddad",
+				"detail": "Questionnaire manquant",
+				"montant": "3/4 pièces",
+				"statut": "Relance prête",
+				"ton": "attente"
+			},
+			{
+				"nom": "Léa Vidal",
+				"detail": "Émargement du jour 2 absent",
+				"montant": "2/4 pièces",
+				"statut": "À vérifier",
+				"ton": "alerte"
+			},
+			{
+				"nom": "Thomas Ribeiro",
+				"detail": "Évaluation à froid en attente",
+				"montant": "3/4 pièces",
+				"statut": "Prévue le 12/05",
+				"ton": "neutre"
+			}
+		],
+		"pied": {
+			"libelle": "Dossiers complets",
+			"valeur": "1 sur 4"
+		}
+	},
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Ce que recouvre le suivi de stage",
+			"id": "ce-que-recouvre-le-suivi-de-stage"
+		},
+		{
+			"type": "p",
+			"text": "Pour un organisme de formation, suivre un stagiaire veut dire garder la trace de chaque étape : son inscription, sa présence, ce qu'il a appris et ce qu'il en a pensé. Ces traces servent au stagiaire, au client ou au financeur qui paie, et à l'auditeur Qualiopi qui vérifie que vous faites ce que vous annoncez."
+		},
+		{
+			"type": "p",
+			"text": "Le travail est presque toujours fait. Les émargements existent, les questionnaires partent. Ils sont simplement rangés dans des outils différents, et personne n'a sous les yeux la liste complète d'un même stagiaire."
+		},
+		{
+			"type": "p",
+			"text": "C'est le problème que je décris sur la page dédiée aux [organismes de formation](/guides/organismes-de-formation). Ici, je détaille la méthode pas à pas."
+		},
+		{
+			"type": "h2",
+			"text": "Les étapes, de l'inscription à l'évaluation à froid",
+			"id": "les-etapes-de-l-inscription-a-l-evaluation"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Avant la session** : inscription, recueil des besoins ou test de positionnement, convention ou contrat signé, convocation avec le programme.",
+				"**Pendant la session** : émargement, en général par demi-journée, signé par le stagiaire et le formateur, et évaluations prévues au programme.",
+				"**À la fin** : évaluation des acquis, questionnaire de satisfaction, attestation de fin de formation, facture au client ou au financeur.",
+				"**Quelques semaines après** : évaluation à froid, si vous l'avez prévue, auprès du stagiaire ou de son employeur."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Chaque étape produit une pièce. Le suivi de stage consiste à savoir, pour chaque stagiaire, quelles pièces sont là et lesquelles manquent."
+		},
+		{
+			"type": "illus",
+			"name": "tableau-suivi"
+		},
+		{
+			"type": "h2",
+			"text": "Les pièces à conserver pour chaque stagiaire",
+			"id": "les-pieces-a-conserver"
+		},
+		{
+			"type": "p",
+			"text": "Voici la liste que je conseille de tenir pour chaque stagiaire. Adaptez-la à votre propre déroulé et à ce que votre auditeur vous demande."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"la convention ou le contrat de formation signé ;",
+				"la convocation et le programme envoyés ;",
+				"le recueil des besoins ou le test de positionnement ;",
+				"les feuilles d'émargement, complètes et signées ;",
+				"les évaluations des acquis ;",
+				"le questionnaire de satisfaction ;",
+				"l'attestation de fin de formation ;",
+				"l'évaluation à froid, si elle est prévue."
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "Une pièce manquante se rattrape facilement la semaine de la session. Six mois plus tard, le formateur ne se souvient plus et le stagiaire ne répond plus."
+		},
+		{
+			"type": "exergue",
+			"text": "Une pièce manquante se rattrape facilement la semaine de la session."
+		},
+		{
+			"type": "p",
+			"text": "Un tableur suffit pour démarrer : une ligne par stagiaire, une colonne par pièce, une date de relance. La limite arrive quand il faut le remplir à la main depuis trois autres outils."
+		},
+		{
+			"type": "h2",
+			"text": "Deux modèles de relance prêts à copier",
+			"id": "deux-modeles-de-relance"
+		},
+		{
+			"type": "p",
+			"text": "Deux relances reviennent sans cesse : l'émargement que le formateur n'a pas transmis et le questionnaire que le stagiaire n'a pas rempli. Gardez-les courtes, avec une seule demande et une date."
+		},
+		{
+			"type": "message",
+			"label": "Relance au formateur : émargement manquant",
+			"subject": "Émargement de la session [intitulé] du [date]",
+			"lines": [
+				"Bonjour [Prénom],",
+				"",
+				"Il me manque la feuille d'émargement de [demi-journée] pour la session [intitulé] du [date].",
+				"",
+				"Pouvez-vous me l'envoyer d'ici le [date] ? Si l'original est encore chez vous, dites-moi quand je peux le récupérer.",
+				"",
+				"Merci,",
+				"[Prénom Nom]"
+			]
+		},
+		{
+			"type": "message",
+			"label": "Relance au stagiaire : questionnaire non rempli",
+			"subject": "Votre avis sur la formation [intitulé]",
+			"lines": [
+				"Bonjour [Prénom],",
+				"",
+				"Vous avez suivi la formation [intitulé] le [date]. Votre avis nous sert à l'améliorer pour les prochains participants.",
+				"",
+				"Le questionnaire prend quelques minutes : [lien]. Pouvez-vous le remplir avant le [date] ?",
+				"",
+				"Merci d'avance,",
+				"[Prénom Nom]"
+			]
+		},
+		{
+			"type": "p",
+			"text": "La logique est la même que pour [relancer un devis sans réponse](/guides/relance-devis-sans-reponse) : une relance, une seconde une semaine plus tard, puis vous notez l'absence de réponse dans le dossier."
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "**Notez la date de chaque relance** dans le dossier du stagiaire. À l'audit, une relance datée montre que vous avez cherché la pièce, même si elle n'est jamais revenue."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Karim Haddad",
+			"objet": "Votre avis sur la formation Excel avancé du 3 mars",
+			"message": "Bonjour Karim,\nVous avez suivi la formation Excel avancé le 3 mars. Votre avis nous aide à l'améliorer.\nLe questionnaire prend cinq minutes : [lien]\nMerci d'avance,\nSophie Marin, Atelier Compétences",
+			"statut": "Brouillon à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "h2",
+			"text": "Relier vos outils sans en changer",
+			"id": "relier-vos-outils-sans-en-changer"
+		},
+		{
+			"type": "p",
+			"text": "Le temps perdu vient des recopies : l'inscrit saisi dans le tableur, puis dans l'outil d'émargement, puis dans le logiciel de facturation. À chaque recopie, un nom mal orthographié ou une session oubliée peut se glisser."
+		},
+		{
+			"type": "p",
+			"text": "Prenons un organisme hypothétique de huit salariés qui inscrit dans un tableur, fait émarger sur une application et envoie ses questionnaires par un formulaire en ligne. Une fois ces outils reliés, l'inscription crée la fiche du stagiaire avec la liste de ses pièces. Chaque émargement signé ou questionnaire rempli coche la bonne case, et une pièce absente à la date prévue fait apparaître une relance à valider."
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "p",
+			"text": "Vous gardez votre tableur, votre application et votre formulaire : c'est ce que je fais au quotidien, [relier vos outils sans en changer](/). Je vérifie d'abord ce que chaque outil sait exporter ou partager, parce que tous ne le font pas de la même façon."
+		},
+		{
+			"type": "h2",
+			"text": "Ce que l'assistant prépare, et ce que vous gardez",
+			"id": "ce-que-l-assistant-prepare"
+		},
+		{
+			"type": "p",
+			"text": "Un assistant IA branché sur ces outils fait bien le travail de préparation. Il repère les dossiers incomplets, rédige la relance avec le bon nom et la bonne session, et trie les réponses reçues."
+		},
+		{
+			"type": "p",
+			"text": "Il ne signe aucune attestation et n'envoie rien à un stagiaire ou à un financeur sans votre accord. Il ne remplace pas votre responsable pédagogique : il relance, il classe, il prépare. Vous décidez, vous validez, vous signez."
+		},
+		{
+			"type": "p",
+			"text": "Avant un audit, vous ouvrez la liste des dossiers incomplets au lieu de fouiller des dossiers partagés. Pour savoir où se perdent vos pièces aujourd'hui, le [diagnostic](/diagnostic) décrit vos outils en trois minutes."
+		}
+	],
+	"faq": [
+		{
+			"q": "Qu'est-ce que le suivi de stage dans un organisme de formation ?",
+			"a": "C'est le fait de garder, pour chaque stagiaire, la trace de chaque étape de sa formation : inscription, présence, évaluations, satisfaction et attestation. Ces pièces servent au client, au financeur et à l'audit Qualiopi."
+		},
+		{
+			"q": "Quelles pièces garder pour l'audit Qualiopi ?",
+			"a": "Au minimum la convention, la convocation et le programme, les émargements, les évaluations, le questionnaire de satisfaction et l'attestation de fin de formation. Le référentiel national qualité décrit ce qui est attendu, et votre auditeur précise ce qu'il vérifiera chez vous."
+		},
+		{
+			"q": "Faut-il changer de logiciel de gestion de formation pour mieux suivre ses stagiaires ?",
+			"a": "Pas forcément. Si vos outils actuels font leur travail, les relier entre eux supprime les recopies sans imposer un nouvel apprentissage à votre équipe."
+		},
+		{
+			"q": "Combien de temps faut-il pour relier ses outils ?",
+			"a": "Comptez un mois environ pour la mise en place, après un audit qui établit ce qu'on relie en premier."
+		},
+		{
+			"q": "Ce guide concerne-t-il le stage étudiant en entreprise ?",
+			"a": "Non. Il traite du suivi des stagiaires en formation professionnelle continue, dans un organisme de formation."
+		}
+	],
+	"cta": {
+		"h2": "Où se perdent les pièces de vos stagiaires ?",
+		"text": "Si vos émargements, vos questionnaires et vos inscrits vivent dans des outils qui ne se parlent pas, le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils et votre façon de travailler, puis on en parle trente minutes en visio. Vous repartez avec un plan clair de ce qu'il faut relier en premier, que vous travailliez avec moi ou non.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
