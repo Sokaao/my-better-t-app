@@ -17,7 +17,6 @@
 	"updated": "2026-12-05",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 5,
-	"heroIllus": "outils-relies",
 	"blocks": [
 		{
 			"type": "h2",
@@ -229,6 +228,10 @@
 			"text": "C'est ce que je fais au quotidien : [relier vos outils sans en changer](/). Gmail ou Outlook restent en place, le tableur aussi, et ils partagent la même information."
 		},
 		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
 			"type": "p",
 			"text": "Un assistant IA peut ensuite trier les mails par type et préparer un brouillon de réponse qui tient compte de la fiche. Il ne l'envoie pas : la personne attribuée relit, corrige et valide."
 		},
@@ -269,7 +272,7 @@
 		},
 		{
 			"q": "Combien de personnes peuvent travailler sur la même boîte ?",
-			"a": "Techiquement, plusieurs, selon votre abonnement. La limite vient surtout de l'organisation : dès que plus de deux personnes répondent, une règle d'attribution et une personne qui trie deviennent nécessaires."
+			"a": "Techniquement, plusieurs, selon votre abonnement. La limite vient surtout de l'organisation : dès que plus de deux personnes répondent, une règle d'attribution et une personne qui trie deviennent nécessaires."
 		},
 		{
 			"q": "Faut-il un logiciel de support client ?",
@@ -285,5 +288,14 @@
 		"text": "Si vos demandes arrivent dans une boîte commune que rien ne relie à votre fichier clients, le [diagnostic gratuit](/diagnostic) prend trois minutes. Vous décrivez vos outils et voyez tout de suite où l'information se perd, puis on peut en parler trente minutes en visio. Vous repartez avec un plan de ce qu'il faut relier en premier.",
 		"label": "Faire mon diagnostic",
 		"href": "/diagnostic"
+	},
+	"hero": {
+		"src": "https://images.unsplash.com/photo-1708961462805-9949475ea462?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8MXx8Ym8lQzMlQUV0ZSUyMG1haWwlMjBwYXJ0YWclQzMlQTllfGZyfDF8MHx8fDE3OTY0MDM3ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+		"alt": "a row of colorful mail boxes sitting next to a bush",
+		"width": 4600,
+		"height": 3067,
+		"credit": "Philippe Murray-Pietsch",
+		"creditUrl": "https://unsplash.com/@pmpietsch",
+		"unsplashUrl": "https://unsplash.com/photos/a-row-of-colorful-mail-boxes-sitting-next-to-a-bush-xiqCrk6LvTg"
 	}
 }
