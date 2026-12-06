@@ -4,7 +4,7 @@
 	"description": "Un modèle d'attestation de fin de formation prêt à copier, les 4 mentions légales à vérifier et la façon de la générer depuis la fiche stagiaire.",
 	"h1": "Attestation de fin de formation modèle : le document prêt à copier et ses mentions",
 	"intro": [
-		"Vous cherchez une attestation de fin de formation modèle à reprendre pour chaque session ? Le modèle est la partie facile. Le temps se perd ailleurs : votre équipe recopie les noms, les dates et les durées depuis le tableur, la messagerie et les feuilles d'émargement.",
+		"Trouver une attestation de fin de formation modèle à reprendre pour chaque session prend quelques minutes. Le temps se perd ailleurs : votre équipe recopie les noms, les dates et les durées depuis le tableur, la messagerie et les feuilles d'émargement.",
 		"Ce guide vous donne un modèle à copier, les mentions à vérifier et une méthode pour produire l'attestation depuis la fiche stagiaire, avec une relecture humaine avant chaque envoi."
 	],
 	"summary": [
@@ -18,7 +18,6 @@
 	"updated": "2026-12-08",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 6,
-	"heroIllus": "tableau-suivi",
 	"blocks": [
 		{
 			"type": "h2",
@@ -279,5 +278,14 @@
 		"text": "Si chaque attestation demande d'ouvrir le tableur, la messagerie et les feuilles d'émargement, le problème vient de la façon dont l'information circule entre vos outils. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, puis on en parle trente minutes en visio. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.",
 		"label": "Faire mon diagnostic",
 		"href": "/diagnostic"
+	},
+	"hero": {
+		"src": "https://images.unsplash.com/photo-1745970649913-2edb9dca4f74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8MXx8YXR0ZXN0YXRpb24lMjBkZSUyMGZpbiUyMGRlJTIwZm9ybWF0aW9uJTIwbW9kJUMzJUE4bGV8ZnJ8MXwwfHx8MTc5NjU5MzkwMnww&ixlib=rb-4.1.0&q=80&w=1080",
+		"alt": "A bowl and paper exhibit \"the power of true north.\"",
+		"width": 7952,
+		"height": 5304,
+		"credit": "Deliberate Directions",
+		"creditUrl": "https://unsplash.com/@deliberatedirections",
+		"unsplashUrl": "https://unsplash.com/photos/a-bowl-and-paper-exhibit-the-power-of-true-north-UG_QMejF4LA"
 	}
 }
