@@ -1,0 +1,283 @@
+{
+	"slug": "attestation-fin-formation-modele",
+	"title": "Attestation de fin de formation modèle : prêt à copier",
+	"description": "Un modèle d'attestation de fin de formation prêt à copier, les 4 mentions légales à vérifier et la façon de la générer depuis la fiche stagiaire.",
+	"h1": "Attestation de fin de formation modèle : le document prêt à copier et ses mentions",
+	"intro": [
+		"Vous cherchez une attestation de fin de formation modèle à reprendre pour chaque session ? Le modèle est la partie facile. Le temps se perd ailleurs : votre équipe recopie les noms, les dates et les durées depuis le tableur, la messagerie et les feuilles d'émargement.",
+		"Ce guide vous donne un modèle à copier, les mentions à vérifier et une méthode pour produire l'attestation depuis la fiche stagiaire, avec une relecture humaine avant chaque envoi."
+	],
+	"summary": [
+		"**Quatre mentions légales** : les objectifs, la nature, la durée de l'action et les résultats de l'évaluation des acquis.",
+		"**Un modèle à copier** avec des champs entre crochets, à remplir depuis la fiche stagiaire.",
+		"**Moins de recopie, moins d'erreurs** : l'assistant prépare chaque attestation, le responsable la valide avant l'envoi."
+	],
+	"audience": "Pour les dirigeants d'organismes de formation",
+	"promise": "Un modèle d'attestation à copier, la liste des mentions à vérifier et une méthode pour la produire sans rien recopier à la main.",
+	"published": "2026-12-08",
+	"updated": "2026-12-08",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroIllus": "tableau-suivi",
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Ce que doit contenir l'attestation",
+			"id": "ce-que-doit-contenir-l-attestation"
+		},
+		{
+			"type": "p",
+			"text": "Le Code du travail (article L6353-1) prévoit qu'à l'issue de la formation, l'organisme remet au stagiaire une attestation. Elle mentionne quatre éléments. Vérifiez la version en vigueur sur Légifrance avant de figer votre modèle."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Les objectifs** de la formation, repris du programme.",
+				"**La nature** de l'action : action de formation, bilan de compétences, validation des acquis de l'expérience ou apprentissage.",
+				"**La durée** de l'action, en heures.",
+				"**Les résultats de l'évaluation des acquis** de la formation."
+			]
+		},
+		{
+			"type": "p",
+			"text": "À ces quatre mentions, j'ajoute ce qui permet de retrouver le document sans hésiter lors d'un audit Qualiopi :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"la raison sociale de l'organisme, son adresse et son numéro de déclaration d'activité ;",
+				"le nom du stagiaire et celui de son entreprise ;",
+				"l'intitulé de la session, ses dates, son lieu ou sa modalité (présentiel, distanciel, mixte) ;",
+				"la date, le nom et la signature du responsable."
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**Une attestation doit concorder avec la feuille d'émargement et l'évaluation.** Si un stagiaire a manqué une demi-journée, la durée inscrite doit pouvoir s'expliquer par ces deux documents."
+		},
+		{
+			"type": "h2",
+			"text": "Le modèle prêt à copier",
+			"id": "le-modele-pret-a-copier"
+		},
+		{
+			"type": "p",
+			"text": "Copiez ce texte dans votre traitement de texte, ajoutez votre en-tête et gardez les crochets. Chaque crochet correspond à une information qui existe déjà quelque part dans vos outils."
+		},
+		{
+			"type": "message",
+			"label": "Modèle d'attestation de fin de formation",
+			"lines": [
+				"Attestation de fin de formation",
+				"",
+				"[Raison sociale de l'organisme], [adresse], numéro de déclaration d'activité [numéro], atteste que :",
+				"",
+				"[Prénom Nom du stagiaire], [fonction], salarié de [entreprise],",
+				"a suivi l'action « [intitulé de la formation] », de nature : [action de formation / bilan de compétences / VAE / apprentissage],",
+				"du [date de début] au [date de fin], pour une durée de [nombre] heures, en [présentiel / distanciel / mixte], à [lieu].",
+				"",
+				"Objectifs de la formation : [objectifs repris du programme].",
+				"Résultats de l'évaluation des acquis : [objectifs atteints, partiellement atteints ou non atteints, ou compétences validées].",
+				"",
+				"Fait à [ville], le [date].",
+				"[Nom et fonction du responsable]",
+				"[Signature]"
+			]
+		},
+		{
+			"type": "p",
+			"text": "Ne confondez pas ce document avec le certificat de réalisation que demandent les financeurs. Les deux se remplissent avec les mêmes données, ce qui est une raison de plus pour ne les saisir qu'une fois."
+		},
+		{
+			"type": "h2",
+			"text": "Les erreurs qui fragilisent vos preuves Qualiopi",
+			"id": "les-erreurs-qui-fragilisent-vos-preuves-qualiopi"
+		},
+		{
+			"type": "p",
+			"text": "Les erreurs viennent rarement du modèle. Elles viennent de la recopie, session après session. Chaque recopie est une occasion de se tromper."
+		},
+		{
+			"type": "exergue",
+			"text": "Chaque recopie est une occasion de se tromper."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Repartir de l'attestation de la session précédente** et oublier de changer une date ou un intitulé.",
+				"**Inscrire la durée du programme** alors que le stagiaire est parti plus tôt.",
+				"**Écrire « objectifs atteints » pour tout le monde**, sans lien avec l'évaluation réellement passée.",
+				"**Recopier un nom depuis un mail** et laisser une faute, dans le nom du stagiaire ou de son entreprise.",
+				"**Produire l'attestation sans l'envoyer**, ou l'envoyer sans garder de trace."
+			]
+		},
+		{
+			"type": "p",
+			"text": "L'attestation ferme la session, entre la convocation envoyée avant et l'évaluation à froid quelques semaines après. Si elle contredit l'émargement, c'est toute la chaîne de preuves qui devient fragile."
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "h2",
+			"text": "Générer l'attestation depuis la fiche stagiaire",
+			"id": "generer-l-attestation-depuis-la-fiche-stagiaire"
+		},
+		{
+			"type": "p",
+			"text": "La fiche stagiaire réunit ce que l'attestation demande : identité, entreprise, session, heures émargées, résultat de l'évaluation. Si ces informations vivent à un seul endroit, l'attestation se remplit depuis la fiche au lieu d'être recopiée."
+		},
+		{
+			"type": "h3",
+			"text": "Avec un tableur et le publipostage"
+		},
+		{
+			"type": "p",
+			"text": "Une ligne par stagiaire, une colonne par crochet du modèle. Le publipostage de Word fusionne ensuite le tableau et le modèle pour sortir une attestation par ligne."
+		},
+		{
+			"type": "p",
+			"text": "La limite est connue : quelqu'un doit remplir le tableur à la main. Les heures émargées et les résultats d'évaluation n'y arrivent pas seuls, donc la recopie revient par une autre porte."
+		},
+		{
+			"type": "h3",
+			"text": "Avec des outils reliés"
+		},
+		{
+			"type": "p",
+			"text": "Prenons un organisme de douze salariés, à titre d'exemple. L'inscription crée la fiche stagiaire, l'émargement met à jour les heures et l'évaluation ajoute son résultat. En fin de session, une attestation par stagiaire est préparée, et les fiches incomplètes sont signalées."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Session Management d'équipe, mars",
+			"etiquette": "Attestations à préparer",
+			"lignes": [
+				{
+					"nom": "Camille Vasseur",
+					"detail": "Présente 14 h sur 14 h",
+					"montant": "14 h",
+					"statut": "Attestation prête",
+					"ton": "ok"
+				},
+				{
+					"nom": "Hugo Ferrand",
+					"detail": "Évaluation des acquis faite",
+					"montant": "14 h",
+					"statut": "Attestation prête",
+					"ton": "ok"
+				},
+				{
+					"nom": "Léa Moreau",
+					"detail": "Absente le 2e après-midi",
+					"montant": "10,5 h",
+					"statut": "Durée à vérifier",
+					"ton": "attente"
+				},
+				{
+					"nom": "Yanis Brahimi",
+					"detail": "Évaluation non saisie",
+					"montant": "14 h",
+					"statut": "Évaluation manquante",
+					"ton": "alerte"
+				}
+			],
+			"pied": {
+				"libelle": "Prêtes à valider",
+				"valeur": "2 sur 4"
+			}
+		},
+		{
+			"type": "p",
+			"text": "Vous gardez votre tableur, votre messagerie et votre traitement de texte. C'est ce que je fais au quotidien : [relier vos outils sans en changer](/), pour qu'ils partagent la même information."
+		},
+		{
+			"type": "h2",
+			"text": "L'assistant prépare, le responsable valide",
+			"id": "l-assistant-prepare-le-responsable-valide"
+		},
+		{
+			"type": "p",
+			"text": "Un assistant IA branché sur vos outils remplit le modèle, compare la durée avec l'émargement et prépare le mail d'envoi. Le responsable relit, corrige si besoin, puis valide."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Camille Vasseur, Atelier Corvel",
+			"objet": "Votre attestation de fin de formation : Management d'équipe",
+			"message": "Bonjour Camille,\nVoici votre attestation de fin de formation pour la session Management d'équipe des 4 et 5 mars (14 heures).\nBonne continuation,\nSophie Arnaud, responsable pédagogique",
+			"statut": "Prête, à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "p",
+			"text": "Ce que l'assistant ne fait jamais seul :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**signer** une attestation ;",
+				"**envoyer** un document à un stagiaire ou à son entreprise ;",
+				"**modifier** une durée ou un résultat d'évaluation ;",
+				"**inventer** un résultat quand l'évaluation n'a pas été saisie."
+			]
+		},
+		{
+			"type": "p",
+			"text": "La règle tient en une phrase : « Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez. »"
+		},
+		{
+			"type": "illus",
+			"name": "ia-prepare"
+		},
+		{
+			"type": "h2",
+			"text": "Par où commencer",
+			"id": "par-ou-commencer"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"Copiez le modèle et adaptez l'en-tête à votre organisme.",
+				"Listez, pour chaque crochet, l'outil où l'information se trouve aujourd'hui.",
+				"Repérez les informations saisies deux fois ou plus."
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Testez votre modèle sur la dernière session terminée : comparez chaque attestation à la feuille d'émargement et à l'évaluation. Les écarts montrent quelle information est recopiée à la main."
+		},
+		{
+			"type": "p",
+			"text": "Pour le suivi des stagiaires et des preuves Qualiopi dans son ensemble, voyez la page [organismes de formation](/guides/organismes-de-formation). Le [diagnostic](/diagnostic) en ligne vous montre ensuite comment vos outils se parlent, ou pas."
+		}
+	],
+	"faq": [
+		{
+			"q": "L'attestation de fin de formation est-elle obligatoire ?",
+			"a": "Oui. L'article L6353-1 du Code du travail prévoit que l'organisme la remet au stagiaire à l'issue de la formation, avec les objectifs, la nature, la durée de l'action et les résultats de l'évaluation des acquis. Vérifiez la version en vigueur sur Légifrance."
+		},
+		{
+			"q": "Quelle différence avec le certificat de réalisation ?",
+			"a": "L'attestation est remise au stagiaire. Le certificat de réalisation est demandé par les financeurs pour justifier l'action. Les deux reprennent les mêmes données, d'où l'intérêt de les remplir depuis une seule fiche stagiaire."
+		},
+		{
+			"q": "Le stagiaire doit-il signer l'attestation ?",
+			"a": "Le texte cité vise le document délivré par l'organisme, signé par son responsable. La présence du stagiaire se prouve par la feuille d'émargement, qui doit concorder avec la durée inscrite."
+		},
+		{
+			"q": "Peut-on envoyer l'attestation par e-mail ?",
+			"a": "Le texte cité n'impose pas de support papier. Si vous l'envoyez par e-mail, gardez la trace de l'envoi dans la fiche stagiaire, pour la retrouver lors d'un audit."
+		}
+	],
+	"cta": {
+		"h2": "Où vos attestations se recopient-elles ?",
+		"text": "Si chaque attestation demande d'ouvrir le tableur, la messagerie et les feuilles d'émargement, le problème vient de la façon dont l'information circule entre vos outils. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, puis on en parle trente minutes en visio. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
