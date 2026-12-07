@@ -1,0 +1,272 @@
+{
+	"slug": "crm-pme",
+	"title": "CRM pour PME : 4 questions à vous poser avant d'acheter",
+	"description": "CRM pour PME : comparez les trois familles de logiciels et l'option qui garde vos outils en les reliant, avec 4 questions à poser avant d'acheter.",
+	"h1": "CRM pour PME : acheter un logiciel ou relier les outils que vous avez déjà",
+	"intro": [
+		"Vous cherchez un CRM pour votre PME parce que vos clients sont éparpillés entre la messagerie, un tableur, le logiciel de devis et le téléphone de chacun. Avant d'acheter, posez-vous une question simple : vous faut-il un outil de plus, ou des outils qui se parlent ?",
+		"Ce guide compare les deux voies, avec leurs limites. Je relie les outils des PME au quotidien, et je vous dis aussi dans quels cas un CRM est le bon choix."
+	],
+	"summary": [
+		"**Un CRM ne sert que s'il est rempli** : posez la question de la saisie avant celle des fonctions.",
+		"**Trois familles d'outils** : CRM commerciaux, suites de gestion avec facturation, CRM complets à paramétrer.",
+		"**Une autre voie existe** : garder vos outils et les relier autour d'une fiche client à jour."
+	],
+	"promise": "Une comparaison honnête entre acheter un CRM et relier vos outils actuels, avec 4 questions pour choisir en connaissance de cause.",
+	"published": "2026-12-08",
+	"updated": "2026-12-08",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroIllus": "outils-relies",
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Ce que vous attendez d'un CRM",
+			"id": "ce-que-vous-attendez-d-un-crm"
+		},
+		{
+			"type": "p",
+			"text": "Un CRM (logiciel de gestion de la relation client) range au même endroit les contacts, les échanges, les devis et les prochaines actions. Pour un dirigeant de PME, l'attente est souvent plus simple : savoir où en est chaque client sans demander à trois personnes."
+		},
+		{
+			"type": "p",
+			"text": "Dressez la liste de ce qui vous manque aujourd'hui, en partant de situations concrètes :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"un devis parti sans que personne ne pense à le relancer ;",
+				"une facture en retard que le commercial ignore quand il rappelle le client ;",
+				"une demande arrivée par WhatsApp sur le téléphone d'un salarié en congé ;",
+				"un client qui appelle et qu'il faut chercher dans plusieurs outils."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Si votre liste ressemble à celle-ci, le problème vient de l'information qui ne circule pas. Un CRM peut le régler, à condition que vos autres outils l'alimentent."
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Gardez cette liste pendant les démonstrations : demandez au vendeur de traiter chacune de ces situations dans son outil, avec vos vrais cas."
+		},
+		{
+			"type": "h2",
+			"text": "Les 3 familles de CRM pour PME",
+			"id": "trois-familles-de-crm-pour-pme"
+		},
+		{
+			"type": "p",
+			"text": "Les CRM vendus aux petites entreprises se rangent en trois grandes familles. Les noms cités sont des exemples connus, pas une recommandation."
+		},
+		{
+			"type": "h3",
+			"text": "Les CRM commerciaux, centrés sur les ventes"
+		},
+		{
+			"type": "p",
+			"text": "Pipedrive ou HubSpot organisent les affaires en étapes, de la première demande à la signature. Ils conviennent à une équipe qui suit beaucoup d'affaires en parallèle. HubSpot propose une version gratuite limitée, les fonctions avancées sont payantes."
+		},
+		{
+			"type": "p",
+			"text": "Leur limite : ils ne font pas vos factures. Il faut les relier à votre logiciel de facturation, sinon l'équipe recopie les montants à la main."
+		},
+		{
+			"type": "h3",
+			"text": "Les suites de gestion qui incluent un CRM"
+		},
+		{
+			"type": "p",
+			"text": "Axonaut ou Sellsy réunissent dans un même logiciel les contacts, les devis et les factures. Vous n'avez qu'un outil à apprendre, et chaque information n'est saisie qu'une fois."
+		},
+		{
+			"type": "p",
+			"text": "Leur limite : il faut quitter votre logiciel de facturation actuel et y reprendre vos clients, vos articles et vos documents en cours. C'est le scénario où l'on change tout, avec la reprise des données et la formation de l'équipe."
+		},
+		{
+			"type": "h3",
+			"text": "Les CRM complets et paramétrables"
+		},
+		{
+			"type": "p",
+			"text": "Salesforce ou Microsoft Dynamics 365 se règlent dans le moindre détail. Ils demandent du paramétrage et, le plus souvent, quelqu'un pour les administrer. Pour une PME d'une dizaine de salariés, c'est rarement proportionné."
+		},
+		{
+			"type": "note",
+			"text": "Je ne recopie pas les tarifs ici : ils changent souvent et dépendent du nombre d'utilisateurs, de l'offre et des modules ajoutés. Relevez-les sur la page tarifs de chaque éditeur le jour où vous comparez, notez la date, et calculez le coût annuel pour toute l'équipe."
+		},
+		{
+			"type": "illus",
+			"name": "tableau-suivi"
+		},
+		{
+			"type": "h2",
+			"text": "Pourquoi un CRM finit vide",
+			"id": "pourquoi-un-crm-finit-vide"
+		},
+		{
+			"type": "p",
+			"text": "Le risque que vous redoutez existe : un logiciel acheté, présenté à l'équipe, puis délaissé. Le mécanisme est simple : si le CRM demande une saisie en plus, il passe après le travail du jour."
+		},
+		{
+			"type": "p",
+			"text": "Votre assistante crée déjà le devis dans le logiciel de facturation. Votre technicien échange déjà avec le client sur WhatsApp. Si on leur demande de tout reporter en plus dans le CRM, ils le feront les premières semaines, puis de moins en moins."
+		},
+		{
+			"type": "p",
+			"text": "Un CRM que personne ne remplit montre une image fausse de vos clients. C'est pire qu'un tableur incomplet, parce que vous lui faites confiance."
+		},
+		{
+			"type": "exergue",
+			"text": "Un CRM que personne ne remplit montre une image fausse de vos clients."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "Un CRM est utile s'il se remplit à partir des outils que l'équipe utilise déjà. Demandez à chaque éditeur **quelles informations arrivent sans saisie**."
+		},
+		{
+			"type": "h2",
+			"text": "L'autre voie : relier vos outils autour d'une fiche client",
+			"id": "relier-vos-outils-autour-d-une-fiche-client"
+		},
+		{
+			"type": "p",
+			"text": "Vous n'êtes pas obligé de tout changer pour avoir un suivi client centralisé. L'autre voie consiste à garder vos outils actuels et à les relier autour d'une fiche par client, qui se met à jour seule."
+		},
+		{
+			"type": "p",
+			"text": "Le devis créé dans votre logiciel de facturation apparaît sur la fiche du client. La facture payée change son statut, le message reçu s'y rattache. Vous voyez d'un coup d'œil ce qui attend une action."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Fiche client : suivi des affaires",
+			"etiquette": "Données de vos outils",
+			"lignes": [
+				{
+					"nom": "Cabinet Roche Paysage",
+					"detail": "Devis D-1187 envoyé le 02/12",
+					"montant": "3 650 €",
+					"statut": "Relance prête",
+					"ton": "attente"
+				},
+				{
+					"nom": "Laure Fontaine",
+					"detail": "Facture F-0934 échue le 28/11",
+					"montant": "1 120 €",
+					"statut": "En retard",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Menuiserie Vidal",
+					"detail": "Devis signé le 04/12",
+					"montant": "5 900 €",
+					"statut": "Signé",
+					"ton": "ok"
+				},
+				{
+					"nom": "Hugo Marchand",
+					"detail": "Demande reçue par WhatsApp",
+					"montant": "À chiffrer",
+					"statut": "Nouveau",
+					"ton": "neutre"
+				}
+			],
+			"pied": {
+				"libelle": "Devis en attente",
+				"valeur": "3 650 €"
+			}
+		},
+		{
+			"type": "p",
+			"text": "Un assistant prépare ensuite le travail répétitif : un brouillon de relance pour le devis qui dort, le tri des réponses. Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez."
+		},
+		{
+			"type": "illus",
+			"name": "ia-prepare"
+		},
+		{
+			"type": "p",
+			"text": "Rien ne part chez un client sans votre accord. La méthode pour les devis est détaillée dans le guide [relance de devis sans réponse](/guides/relance-devis-sans-reponse)."
+		},
+		{
+			"type": "p",
+			"text": "Cette voie a aussi ses limites. Si vos outils ne permettent pas d'en extraire les données, ou si vous travaillez encore sur papier, il faut d'abord choisir un outil. Et si votre tableur est lui-même le problème, un CRM bien choisi peut le remplacer."
+		},
+		{
+			"type": "h2",
+			"text": "Comparer les deux voies",
+			"id": "comparer-les-deux-voies"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Pour l'équipe** : un CRM est un nouvel outil à apprendre. Avec la liaison, chacun garde son logiciel et ses habitudes.",
+				"**Pour les données** : le CRM demande d'importer contacts et historiques. Avec la liaison, les données restent là où elles sont.",
+				"**Pour les devis et factures** : à relier au CRM commercial, inclus dans une suite de gestion, déjà en place si vous reliez vos outils.",
+				"**Pour le coût** : un CRM s'ajoute à vos abonnements ou en remplace une partie. La liaison garde vos abonnements actuels et demande une mise en place, dont le prix se discute après le [diagnostic](/diagnostic).",
+				"**Le bon choix** : un CRM si votre équipe prospecte beaucoup ou n'a aucun outil de suivi ; la liaison si vos outils marchent mais ne se parlent pas."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Les deux voies se combinent aussi : un CRM commercial relié à votre facturation et à votre messagerie évite la double saisie. Le critère reste le même, aucune information tapée deux fois."
+		},
+		{
+			"type": "h2",
+			"text": "4 questions à vous poser avant d'acheter",
+			"id": "quatre-questions-avant-d-acheter"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Vos outils actuels font-ils leur travail ?** Si la facturation, l'agenda et la messagerie vous conviennent, gardez-les et cherchez d'abord à les relier.",
+				"**Qui remplira le CRM, et quand ?** Nommez la personne et le moment de la journée. Sans réponse claire, les informations doivent arriver sans saisie.",
+				"**Quelles informations arrivent sans saisie ?** Demandez quelles liaisons existent avec votre facturation et votre messagerie, puis testez-les pendant l'essai.",
+				"**Que deviennent vos données si vous arrêtez ?** Vérifiez que vous pouvez exporter contacts et historique dans un format lisible, comme un fichier tableur."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Si vos réponses restent floues, le [diagnostic en ligne](/diagnostic) vous aide à faire le point : vous décrivez vos outils et vous voyez comment ils sont reliés aujourd'hui."
+		},
+		{
+			"type": "h2",
+			"text": "Les erreurs qui coûtent cher",
+			"id": "les-erreurs-qui-coutent-cher"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Changer tous vos outils d'un coup.** L'équipe perd ses repères, la reprise des données prend du temps, et les affaires en cours en pâtissent.",
+				"**Choisir sur la démonstration.** Une démonstration montre des données propres. Testez avec vos vrais clients et vos vrais devis.",
+				"**Équiper toute l'équipe avant d'avoir testé.** Commencez avec deux ou trois personnes pendant la période d'essai, puis élargissez."
+			]
+		}
+	],
+	"faq": [
+		{
+			"q": "Quel CRM choisir pour une PME de 10 salariés ?",
+			"a": "Celui que votre équipe remplira, ou qui se remplit à partir de vos outils actuels. Partez de vos situations concrètes (devis, factures, demandes), testez-les pendant l'essai et vérifiez les liaisons avec votre logiciel de facturation."
+		},
+		{
+			"q": "Un tableur peut-il remplacer un CRM ?",
+			"a": "Pour démarrer, oui : une ligne par client ou par affaire, avec la prochaine action et sa date. Il atteint sa limite quand il faut le remplir à la main à chaque devis et qu'il ignore les réponses des clients."
+		},
+		{
+			"q": "Faut-il changer de logiciel de facturation pour avoir un CRM ?",
+			"a": "Seulement si vous choisissez une suite de gestion qui fait les deux. Un CRM commercial ou une fiche client reliée peut lire vos devis et factures dans votre logiciel actuel, si celui-ci permet d'en extraire les données."
+		},
+		{
+			"q": "Combien coûte un CRM pour une PME ?",
+			"a": "Les éditeurs facturent le plus souvent par utilisateur et par mois, avec des paliers selon les fonctions. Relevez les tarifs publics le jour de votre comparaison et calculez le coût annuel pour toute l'équipe, modules compris."
+		}
+	],
+	"cta": {
+		"h2": "Vos outils peuvent-ils déjà faire le travail ?",
+		"text": "Avant d'acheter un logiciel, regardez ce que vos outils actuels savent faire et ce qui manque pour qu'ils se parlent. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, vous voyez votre indice de connexion, puis on en parle trente minutes en visio si vous le souhaitez.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
