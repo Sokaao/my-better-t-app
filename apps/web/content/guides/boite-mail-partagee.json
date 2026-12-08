@@ -13,8 +13,8 @@
 		"**Reliée au fichier clients**, la boîte montre les demandes sans réponse, sans changer d'outil."
 	],
 	"promise": "Une boîte mail partagée où chaque demande a un responsable, un statut et une réponse, avec les réglages utiles de Gmail et d'Outlook.",
-	"published": "2026-12-05",
-	"updated": "2026-12-05",
+	"published": "2026-12-08",
+	"updated": "2026-12-08",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 5,
 	"blocks": [
