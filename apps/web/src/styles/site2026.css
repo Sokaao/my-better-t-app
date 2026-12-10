@@ -1,7 +1,7 @@
 /*
   Nouveau site (refonte 2026) : styles portés depuis la maquette validée le 02/11/2026.
   Tout est rattaché à .s26 pour ne pas toucher les pages qui gardent l'ancien habillage
-  (admin, onboarding, merci-signature, pages légales du tracker).
+  (admin, onboarding, pages légales du tracker).
   Les classes d'état .js, .pin et .pinx sont posées sur <html> (voir Shell.tsx et home-effects.js).
 */
 @import "@synapsis/brand/synapsis-2026.css";
@@ -54,6 +54,8 @@ html:has(.s26) { overflow-x: clip; scroll-behavior: smooth; }
 .s26 .nav .links a:hover { background: var(--bg-alt); color: var(--ink); }
 .s26 .nav .cta.pill { margin-left: 4px; }
 .s26 .nav .guides-mobile { display: none; }
+/* Sans bouton (Shell hideCta) : on rend l'espace de droite à la pilule. */
+.s26 .nav .cap.no-cta { padding-right: 12px; }
 .s26 .nav [aria-current="page"] { color: var(--ink); background: var(--bg-alt); }
 @media (max-width: 760px) {
   .s26 .nav .links { display: none; }

@@ -56,7 +56,7 @@ Ce document fait foi. Toute nouvelle décision y est reportée à sa place (on r
 
 ## 3. Pages du site
 
-Nouvel habillage = composant `Shell` (`components/site2026/Shell.tsx`), en-tête : logo, entrée de menu « Guides » (lien mobile masqué sur ordinateur, page courante signalée), bouton unique ; puis pied de page.
+Nouvel habillage = composant `Shell` (`components/site2026/Shell.tsx`), en-tête : logo, entrée de menu « Guides » (lien mobile masqué sur ordinateur, page courante signalée), bouton unique ; puis pied de page. `Shell` accepte `hideCta` (défaut `false`), transmis à `Header`, qui masque alors le bouton : utilisé par `/merci-signature`, où le client vient de signer.
 
 | Route | Rôle | État |
 |---|---|---|
@@ -68,7 +68,7 @@ Nouvel habillage = composant `Shell` (`components/site2026/Shell.tsx`), en-tête
 | `/guides/organismes-de-formation` | Page métier (gabarit `components/site2026/niche/NichePage.tsx`), avec un cas réel volontairement flou en attendant l'accord du client ; fil d'Ariane vers `/guides` | Nouvel habillage |
 | Page 404 | `app/not-found.tsx` | Nouvel habillage |
 | `/mentions-legales`, `/politique-confidentialite` | Pages légales | Ancien habillage (`components/site-nav`, `site-footer`) |
-| `/merci-signature` | Page après signature d'un devis, hors index et hors sitemap | Ancien habillage (`components/site/SiteNavV2`, `SiteFooter`, `styles/site.module.css`) |
+| `/merci-signature` | Page après signature d'un devis, hors index et hors sitemap | Nouvel habillage (`<Shell hideCta>`, CSS module `merci-signature.module.css`) |
 | `/carte` | Carte de contact statique (`public/carte`) et vCard | À garder tel quel |
 | `/privacy-policy-tracker-app`, `/terms-of-service-tracker` | Pages légales d'une application tierce | Habillage minimal, à garder tel quel |
 | `/admin/**`, `/onboarding/**`, `/onboarding-celofat` | Anciens outils de travail | Redirection temporaire vers `/` depuis le 05/11/2026 ; code encore présent |
@@ -259,6 +259,6 @@ Pages utilisables dans un guide (`/methode`, `/deroulement` et les archives redi
 - **Mascotte** : en attente. Aucune mascotte dans le code.
 - **Voix de la vidéo** : la phrase « Moi, c'est Frédéric » est dite par une voix de synthèse. À remplacer par la voix de Fred ou à reformuler.
 - **Icône d'onglet** (`app/icon.png`, `app/favicon.ico`) : encore l'ancien symbole fin sur carré gris. À refaire avec le logo épaissi.
-- **Pages légales et `/merci-signature`** : à passer sur le nouvel habillage. Ensuite, supprimer `components/site/SiteNavV2`, `SiteFooter` et `styles/site.module.css` s'ils ne servent plus.
+- **Pages légales** : à passer sur le nouvel habillage (`/merci-signature` l'est depuis le 10/12/2026). Ensuite, supprimer `components/site/SiteNavV2`, `SiteFooter` et `styles/site.module.css` s'ils ne servent plus.
 - **Code de l'ancien site** : les pages redirigées (`/methode`, `/offres`, `/deroulement`, `/archive-accueil*`) et l'ancien formulaire de diagnostic (`components/diagnostic/diagnostic-form.tsx`, `app/diagnostic/actions.ts`, `lib/leads.ts`) sont encore présents.
 - **Code de `/admin` et `/onboarding`** : sa suppression reste à décider.
