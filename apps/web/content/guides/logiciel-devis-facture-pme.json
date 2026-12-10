@@ -1,0 +1,256 @@
+{
+	"slug": "logiciel-devis-facture-pme",
+	"title": "Logiciel de devis et factures pour PME : 5 questions à poser",
+	"description": "Logiciel de devis et factures pour PME : trois familles d'outils comparées et 5 questions pour vérifier qu'il se relie à votre fichier clients.",
+	"h1": "Logiciel de devis et factures pour PME : comparer les liens avec vos autres outils",
+	"intro": [
+		"Quand une PME choisit un logiciel de devis et factures, elle compare d'abord les modèles de documents, le prix et la prise en main. La question qui coûte cher arrive plus tard : comment ce logiciel va-t-il échanger avec votre fichier clients et votre messagerie ?",
+		"Dans ce guide, je compare trois familles d'outils courants sur ce critère. Puis je vous donne les 5 questions que je pose avant tout changement de logiciel."
+	],
+	"summary": [
+		"**Trois familles d'outils** : facturation seule, gestion commerciale avec fichier clients, comptabilité avec facturation.",
+		"**Le critère qui départage** : la capacité du logiciel à échanger avec votre fichier clients et votre messagerie.",
+		"**L'erreur à éviter** : changer d'outil avant d'avoir regardé comment il se relie au reste."
+	],
+	"promise": "Une grille de 5 questions pour choisir un logiciel de devis et factures qui se relie à votre fichier clients et à votre messagerie.",
+	"published": "2026-12-08",
+	"updated": "2026-12-08",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"hero": {
+		"src": "https://images.unsplash.com/photo-1753955900083-b62ee8d97805?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8Mnx8bG9naWNpZWwlMjBkZXZpcyUyMGZhY3R1cmUlMjBwbWV8ZnJ8MXwwfHx8MTc5NjY2Mjk4Mnww&ixlib=rb-4.1.0&q=80&w=1080",
+		"alt": "Bills, calculator, and a laptop: financial tasks underway",
+		"width": 6000,
+		"height": 4000,
+		"credit": "Giorgio Tomassetti",
+		"creditUrl": "https://unsplash.com/@gtomassetti",
+		"unsplashUrl": "https://unsplash.com/photos/bills-calculator-and-a-laptop-financial-tasks-underway-LtU_A0NHHtU"
+	},
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Ce que coûte un logiciel de devis isolé",
+			"id": "ce-que-coute-un-logiciel-isole"
+		},
+		{
+			"type": "p",
+			"text": "Le devis part du logiciel de facturation. Le client, lui, vit dans un tableur ou dans le carnet d'adresses de la messagerie. Les échanges sont dans les mails de plusieurs personnes de l'équipe."
+		},
+		{
+			"type": "p",
+			"text": "Chaque nouveau client est donc saisi deux fois, parfois trois. Quand une facture est payée, quelqu'un doit aller cocher la case dans le fichier clients, ou prévenir le collègue qui s'apprêtait à relancer."
+		},
+		{
+			"type": "p",
+			"text": "Le temps perdu se voit peu, parce qu'il est découpé en petites tâches. Les erreurs se voient davantage : une adresse corrigée d'un côté et pas de l'autre, une relance envoyée à un client qui a déjà payé."
+		},
+		{
+			"type": "exergue",
+			"text": "Le temps perdu se voit peu, parce qu'il est découpé en petites tâches."
+		},
+		{
+			"type": "h2",
+			"text": "Trois familles de logiciels comparées",
+			"id": "trois-familles-de-logiciels-comparees"
+		},
+		{
+			"type": "p",
+			"text": "Je classe les logiciels de devis et factures en trois familles. Les noms cités sont des exemples courants, pas une liste complète ni une recommandation."
+		},
+		{
+			"type": "h3",
+			"text": "Le logiciel de facturation seul"
+		},
+		{
+			"type": "p",
+			"text": "Il fait des devis, les transforme en factures et suit les paiements. Il se prend en main vite et se trouve souvent en entrée de gamme."
+		},
+		{
+			"type": "p",
+			"text": "Sa limite : il garde ses clients pour lui. S'il n'offre ni export automatique, ni API, ni connecteur, votre équipe recopiera chaque fiche dans le fichier clients."
+		},
+		{
+			"type": "h3",
+			"text": "La gestion commerciale avec fichier clients intégré"
+		},
+		{
+			"type": "p",
+			"text": "Axonaut ou Sellsy réunissent dans le même outil le fichier clients, les devis et les factures. La fiche client et le devis sont au même endroit, ce qui supprime une ressaisie."
+		},
+		{
+			"type": "p",
+			"text": "Restent la messagerie et les autres outils. Axonaut annonce une relance automatique des devis (relevé sur sa documentation en novembre 2026). Vérifiez quand même ce que l'outil sait lire de vos mails, et ce qui restera à faire à la main."
+		},
+		{
+			"type": "h3",
+			"text": "La comptabilité avec module de facturation"
+		},
+		{
+			"type": "p",
+			"text": "Pennylane part de la comptabilité et ajoute les devis et les factures. L'état des paiements y est fiable, parce que les factures sont rapprochées des mouvements du compte bancaire."
+		},
+		{
+			"type": "p",
+			"text": "Son aide, relevée en novembre 2026, précise que les relances automatiques portent sur les factures, pas sur les devis. Le suivi commercial (prospects, échanges, relances de devis) reste en général dans un autre outil, qu'il faudra relier."
+		},
+		{
+			"type": "note",
+			"text": "Je ne recopie pas les prix de ces logiciels ici : ils changent souvent et dépendent du nombre d'utilisateurs et des options. Relevez-les sur leur page tarifs le jour où vous comparez, avec la date, et regardez dans quelle formule l'API ou les connecteurs sont inclus."
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "h2",
+			"text": "Les 5 questions à poser avant de choisir",
+			"id": "les-5-questions-a-poser-avant-de-choisir"
+		},
+		{
+			"type": "p",
+			"text": "Ces questions se posent au vendeur ou se vérifient dans la documentation, pendant l'essai si l'outil en propose un. Notez les réponses dans un tableau, une colonne par logiciel."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Le logiciel a-t-il une API documentée ?** C'est la porte par laquelle vos autres outils lisent et écrivent ses données. Demandez dans quelle formule elle est incluse.",
+				"**Quels connecteurs propose-t-il ?** Une intégration prête avec votre messagerie, votre agenda ou des outils comme Zapier ou Make évite un développement sur mesure.",
+				"**Le statut d'un devis peut-il sortir de l'outil ?** Envoyé, signé, refusé, payé : ces changements doivent pouvoir mettre à jour votre fichier clients sans copier-coller.",
+				"**Quel outil fait foi pour la fiche client ?** Décidez où vivent le nom, l'adresse et le contact, puis vérifiez que le logiciel accepte de recevoir ces informations au lieu de les faire saisir.",
+				"**Que récupérez-vous si vous partez ?** Un export complet des clients, des devis et des factures, dans un format lisible, vous laisse libre de changer plus tard."
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Pendant l'essai, créez un client fictif, envoyez-lui un devis et marquez-le payé. Regardez ensuite où cette information apparaît en dehors du logiciel : c'est le test le plus simple de ses liens."
+		},
+		{
+			"type": "p",
+			"text": "Voici ce que donne un fichier clients relié à la facturation. Chaque devis et chaque facture y remonte avec son statut, sans que personne ne le recopie."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Devis et factures, fichier clients",
+			"etiquette": "Vue du lundi",
+			"lignes": [
+				{
+					"nom": "Garnier SARL",
+					"detail": "Facture F-1187, échue le 02/12",
+					"montant": "1 960 €",
+					"statut": "En retard",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Nadia Benali",
+					"detail": "Devis D-0431, envoyé le 27/11",
+					"montant": "4 180 €",
+					"statut": "Relance prête",
+					"ton": "attente"
+				},
+				{
+					"nom": "Paul Roussel",
+					"detail": "Devis D-0428 signé",
+					"montant": "3 050 €",
+					"statut": "Signé",
+					"ton": "ok"
+				},
+				{
+					"nom": "Atelier Morin",
+					"detail": "Facture F-1190 payée",
+					"montant": "870 €",
+					"statut": "Payée",
+					"ton": "ok"
+				}
+			],
+			"pied": {
+				"libelle": "Factures en attente",
+				"valeur": "1 960 €"
+			}
+		},
+		{
+			"type": "h2",
+			"text": "L'erreur à éviter : changer d'outil trop vite",
+			"id": "l-erreur-a-eviter"
+		},
+		{
+			"type": "p",
+			"text": "Quand les ressaisies deviennent pénibles, le réflexe est de changer de logiciel. Le nouveau fait souvent de plus beaux devis. S'il ne se relie pas mieux au reste, la ressaisie reprend au bout de quelques semaines."
+		},
+		{
+			"type": "p",
+			"text": "Avant de changer, regardez si votre logiciel actuel ne sait pas déjà échanger avec le reste. Beaucoup d'outils ont une API ou des connecteurs que personne n'a branchés."
+		},
+		{
+			"type": "exergue",
+			"text": "Avant de changer, regardez si votre logiciel actuel ne sait pas déjà échanger avec le reste."
+		},
+		{
+			"type": "p",
+			"text": "Changer d'outil a aussi un coût : reprise des données, formation de l'équipe, modèles de documents à refaire. Il se justifie quand l'outil actuel ne peut pas se relier, ou ne fait pas ce dont vous avez besoin."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**Un logiciel de devis se juge aussi à ce qu'il partage** avec votre fichier clients et votre messagerie. Relier l'outil que vous avez demande souvent moins d'effort que d'en changer."
+		},
+		{
+			"type": "p",
+			"text": "C'est ce que je fais au quotidien : [relier vos outils sans en changer](/). Le [diagnostic](/diagnostic) vous montre en trois minutes lesquels de vos outils échangent déjà leurs informations."
+		},
+		{
+			"type": "illus",
+			"name": "tableau-suivi"
+		},
+		{
+			"type": "h2",
+			"text": "Ce que l'assistant prépare une fois les outils reliés",
+			"id": "ce-que-l-assistant-prepare"
+		},
+		{
+			"type": "p",
+			"text": "Quand le logiciel de devis et factures partage ses données, un assistant IA peut préparer le travail répétitif. Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"préparer le brouillon de relance d'un devis resté sans réponse, avec le bon nom et le bon montant ;",
+				"signaler une facture échue sur la fiche client, avant qu'un collègue n'appelle ce client pour autre chose ;",
+				"passer le client au statut payé quand le paiement est enregistré."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Rien ne part chez un client sans votre validation. Pour le contenu des messages, voyez les guides sur la [relance de devis sans réponse](/guides/relance-devis-sans-reponse) et la [relance de facture impayée](/guides/relance-facture-impayee)."
+		},
+		{
+			"type": "illus",
+			"name": "ia-prepare"
+		}
+	],
+	"faq": [
+		{
+			"q": "Un logiciel tout-en-un suffit-il pour une PME ?",
+			"a": "Il supprime la ressaisie entre le fichier clients et les devis, ce qui est un vrai gain. Il reste à le relier à la messagerie, à l'agenda et à la comptabilité si elle est tenue ailleurs. Vérifiez ces liens avant de signer."
+		},
+		{
+			"q": "Faut-il un développeur pour relier son logiciel de devis ?",
+			"a": "Pas toujours. Les connecteurs prêts à l'emploi couvrent les cas simples. Une API permet d'aller plus loin, mais demande quelqu'un pour l'installer et la surveiller dans la durée."
+		},
+		{
+			"q": "Mon logiciel de facturation doit-il être prêt pour la facturation électronique ?",
+			"a": "La facturation électronique entre entreprises devient obligatoire en France selon un calendrier publié par l'administration fiscale. Demandez au vendeur comment son logiciel s'y prépare et vérifiez les dates sur impots.gouv.fr."
+		},
+		{
+			"q": "Combien coûte la mise en relation de mes outils ?",
+			"a": "Cela dépend des outils déjà en place et de ce qu'ils savent faire. Le diagnostic en ligne donne une première carte de vos outils, et le prix se discute ensuite en appel."
+		}
+	],
+	"cta": {
+		"h2": "Vos outils se parlent-ils déjà ?",
+		"text": "Avant de comparer les logiciels, regardez ce que font déjà les vôtres. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, vous voyez lesquels échangent leurs informations, puis on en parle trente minutes en visio si vous le souhaitez.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
