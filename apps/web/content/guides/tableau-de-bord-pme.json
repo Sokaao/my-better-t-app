@@ -1,0 +1,276 @@
+{
+	"slug": "tableau-de-bord-pme",
+	"title": "Tableau de bord d'une PME : 6 indicateurs à suivre",
+	"description": "Tableau de bord de PME : les 6 indicateurs utiles (devis, factures, relances), d'où vient chaque chiffre et comment l'alimenter sans tableur recopié.",
+	"h1": "Tableau de bord de PME : les 6 indicateurs à suivre et d'où vient chaque chiffre",
+	"intro": [
+		"Un devis attend une réponse depuis dix jours, une facture a dépassé son échéance, un client a écrit vendredi et personne ne lui a répondu. Chaque information existe, mais dans un outil différent : le logiciel de devis, la banque, la messagerie. Le dirigeant l'apprend souvent quand le client appelle.",
+		"Un tableau de bord de PME regroupe ces signaux sur un seul écran. Voici les six indicateurs que je conseille, d'où vient chaque chiffre et comment alimenter le tableau depuis vos outils plutôt qu'en recopiant dans un tableur."
+	],
+	"summary": [
+		"**Six indicateurs suffisent** pour voir les devis qui dorment et les factures en retard.",
+		"**Chaque chiffre a une source** : le logiciel de facturation, la banque ou la messagerie.",
+		"**Relier les outils** évite de recopier les chiffres dans un tableur chaque semaine."
+	],
+	"promise": "Une liste de 6 indicateurs pour votre tableau de bord, la source de chacun et une façon de l'alimenter depuis vos outils, sans rien recopier.",
+	"published": "2026-12-10",
+	"updated": "2026-12-10",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"hero": {
+		"src": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8MXx8dGFibGVhdSUyMGRlJTIwYm9yZCUyMHBtZXxmcnwxfDB8fHwxNzk2ODM1Nzc0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+		"alt": "graphs of performance analytics on a laptop screen",
+		"width": 4810,
+		"height": 3207,
+		"credit": "Luke Chesser",
+		"creditUrl": "https://unsplash.com/@lukechesser",
+		"unsplashUrl": "https://unsplash.com/photos/graphs-of-performance-analytics-on-a-laptop-screen-JKUTrJ4vK00"
+	},
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Pourquoi les chiffres d'une PME restent dispersés",
+			"id": "chiffres-disperses"
+		},
+		{
+			"type": "p",
+			"text": "Dans une PME de service, les chiffres du quotidien naissent à des endroits différents. Le devis sort du logiciel de facturation, le paiement arrive sur le compte bancaire, la relance part de la messagerie de celui qui suit le client."
+		},
+		{
+			"type": "p",
+			"text": "Aucun de ces outils ne voit les autres. Le logiciel de facturation sait qu'une facture est émise, il ignore que le client a répondu par mail pour la contester. La banque voit un virement, sans toujours savoir à quelle facture il correspond."
+		},
+		{
+			"type": "p",
+			"text": "Pour savoir où en est un client, il faut donc ouvrir trois écrans. Ce tour se fait rarement chaque semaine, et les retards se découvrent tard."
+		},
+		{
+			"type": "h2",
+			"text": "Les 6 indicateurs à suivre",
+			"id": "six-indicateurs"
+		},
+		{
+			"type": "p",
+			"text": "Un tableau de bord utile tient sur un écran. Au-delà de huit indicateurs, on ne le lit plus. Pour une PME de service, je pars de ces six :"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Les devis en attente**, en nombre et en montant, avec le nombre de jours depuis l'envoi.",
+				"**Les devis signés du mois**, pour voir si les demandes se transforment en commandes.",
+				"**Les factures en retard**, avec le montant et le nombre de jours après l'échéance.",
+				"**Les encaissements attendus** sur les 30 prochains jours, d'après les échéances des factures émises.",
+				"**Les clients à relancer aujourd'hui**, devis et factures confondus.",
+				"**Les demandes sans réponse**, reçues par mail ou par téléphone et encore sans responsable."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Les quatre premiers chiffres décrivent l'état de l'entreprise. Les deux derniers disent quoi faire ce matin, et ce sont eux qui évitent qu'un client attende."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Votre entreprise : cette semaine",
+			"etiquette": "Lundi 14 décembre",
+			"lignes": [
+				{
+					"nom": "Julien Petit",
+					"detail": "Devis, 3 jours sans réponse",
+					"montant": "2 340 €",
+					"statut": "Relance prête",
+					"ton": "attente"
+				},
+				{
+					"nom": "Garnier SARL",
+					"detail": "Facture, 12 jours de retard",
+					"montant": "1 860 €",
+					"statut": "En retard",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Nadia Benali",
+					"detail": "Devis envoyé le 9 décembre",
+					"montant": "4 180 €",
+					"statut": "En attente",
+					"ton": "attente"
+				},
+				{
+					"nom": "Paul Roussel",
+					"detail": "Facture payée le 11 décembre",
+					"montant": "960 €",
+					"statut": "Payée",
+					"ton": "ok"
+				},
+				{
+					"nom": "Sophie Laurent",
+					"detail": "Demande reçue vendredi",
+					"montant": "À chiffrer",
+					"statut": "Sans réponse",
+					"ton": "alerte"
+				}
+			],
+			"pied": {
+				"libelle": "À relancer aujourd'hui",
+				"valeur": "2"
+			}
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "Un indicateur qui ne déclenche aucune action n'a pas sa place sur l'écran. Pour chacun, nommez la personne qui agit quand il passe au rouge."
+		},
+		{
+			"type": "h2",
+			"text": "D'où vient chaque donnée",
+			"id": "source-des-donnees"
+		},
+		{
+			"type": "p",
+			"text": "Avant de construire quoi que ce soit, notez la source de chaque chiffre. C'est cette liste qui dit ce qu'il faudra relier."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Devis en attente et devis signés** : le logiciel de devis ou de facturation, qui connaît la date d'envoi et le statut.",
+				"**Factures en retard** : le même logiciel pour l'échéance, et la banque pour savoir si le paiement est arrivé.",
+				"**Encaissements attendus** : les échéances des factures émises et pas encore payées.",
+				"**Clients à relancer** : un calcul sur les sources précédentes, avec un délai que vous fixez, par exemple trois jours après l'envoi d'un devis.",
+				"**Demandes sans réponse** : la messagerie, et le fichier clients s'il garde la trace des appels."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Une même donnée doit avoir une seule source. Si le statut d'un devis se tient à la fois dans le logiciel et dans un tableur, les deux finiront par diverger."
+		},
+		{
+			"type": "exergue",
+			"text": "Une même donnée doit avoir une seule source."
+		},
+		{
+			"type": "h2",
+			"text": "L'erreur du tableur recopié à la main",
+			"id": "erreur-du-tableur"
+		},
+		{
+			"type": "p",
+			"text": "Le premier réflexe est un tableur, rempli chaque lundi à partir des autres outils. Il tient quelques semaines, puis la mise à jour saute un lundi chargé."
+		},
+		{
+			"type": "p",
+			"text": "Le tableau affiche alors les chiffres de la semaine précédente, et personne ne le sait. Une facture payée apparaît encore en retard, un devis signé reste en attente, et l'équipe cesse de croire le tableau."
+		},
+		{
+			"type": "p",
+			"text": "Le tableur reste un bon outil pour poser la liste des indicateurs. Il devient un problème quand quelqu'un doit y recopier ce que d'autres logiciels savent déjà."
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Avant de tout relier, testez votre liste d'indicateurs dans un tableur pendant deux ou trois semaines. Vous verrez vite ceux que vous regardez chaque lundi et ceux que vous sautez."
+		},
+		{
+			"type": "h2",
+			"text": "Alimenter le tableau de bord depuis vos outils",
+			"id": "alimenter-depuis-vos-outils"
+		},
+		{
+			"type": "p",
+			"text": "La méthode que je suis : laisser chaque outil à sa place et faire remonter ses chiffres vers un point central. C'est le principe de [relier vos outils sans en changer](/)."
+		},
+		{
+			"type": "p",
+			"text": "Prenons une entreprise de quinze salariés qui fait ses devis et ses factures dans un logiciel, reçoit ses paiements sur un compte professionnel et échange avec ses clients par mail. Une fois les outils reliés, chaque devis envoyé crée une ligne dans le tableau, avec sa date et son montant. Quand le client signe ou quand le virement arrive, le statut change sans que personne ne le saisisse."
+		},
+		{
+			"type": "p",
+			"text": "Tout dépend de ce que vos logiciels acceptent d'échanger. Certains s'ouvrent à d'autres outils, d'autres ne proposent qu'un export de fichier : je le vérifie outil par outil pendant l'audit."
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "h2",
+			"text": "Lire le tableau chaque semaine",
+			"id": "lecture-hebdomadaire"
+		},
+		{
+			"type": "p",
+			"text": "Un tableau de bord sert s'il a un rendez-vous fixe. Je conseille un quart d'heure le lundi matin, avec la personne qui suit les devis et celle qui suit les factures."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"Donner un responsable à chaque demande sans réponse.",
+				"Passer les clients à relancer, devis puis factures.",
+				"Reprendre les factures en retard de plus de quinze jours et décider d'un appel.",
+				"Regarder les encaissements attendus pour anticiper le mois."
+			]
+		},
+		{
+			"type": "p",
+			"text": "C'est ainsi qu'on voit les retards avant le client : la relance part le jour prévu, avant qu'il ne s'étonne du silence. Pour les messages, reprenez [la méthode de relance des devis sans réponse](/guides/relance-devis-sans-reponse) et [le calendrier de relance des factures impayées](/guides/relance-facture-impayee)."
+		},
+		{
+			"type": "p",
+			"text": "Un assistant IA peut préparer chaque relance à partir du tableau, avec le bon numéro de devis et le bon montant. Il ne l'envoie pas : vous relisez et validez d'un clic."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Julien Petit",
+			"objet": "Votre devis D-0412",
+			"message": "Bonjour Monsieur Petit,\nJe reviens vers vous au sujet du devis D-0412 de 2 340 €.\nAvez-vous des questions sur son contenu ou sur les délais ?\nJe peux vous appeler cette semaine si c'est plus simple.\nBien cordialement, Antoine",
+			"statut": "Préparée, à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez."
+		},
+		{
+			"type": "h2",
+			"text": "Ce qu'un tableau de bord ne fait pas",
+			"id": "limites-du-tableau-de-bord"
+		},
+		{
+			"type": "p",
+			"text": "Il montre ce qui coince, il ne le règle pas. Si personne n'est chargé d'agir sur une ligne rouge, elle restera rouge."
+		},
+		{
+			"type": "p",
+			"text": "Il ne remplace pas non plus votre comptable. Le tableau de bord suit l'activité commerciale au jour le jour, la marge et les déclarations restent du ressort de votre comptabilité."
+		},
+		{
+			"type": "p",
+			"text": "Enfin, il dépend de ses sources. Un logiciel de facturation tenu à moitié donnera un tableau à moitié juste."
+		}
+	],
+	"faq": [
+		{
+			"q": "Quels logiciels faut-il pour un tableau de bord de PME ?",
+			"a": "Le plus souvent, ceux que vous avez déjà : le logiciel de devis et de facturation, la banque et la messagerie. Le tableau de bord se place par-dessus et lit leurs chiffres."
+		},
+		{
+			"q": "Combien d'indicateurs faut-il suivre ?",
+			"a": "Entre cinq et huit. En dessous, il manque un signal ; au-dessus, l'écran ne se lit plus en un quart d'heure. Commencez par les six de ce guide et retirez ceux qui ne déclenchent aucune action."
+		},
+		{
+			"q": "Peut-on garder un tableur comme tableau de bord ?",
+			"a": "Oui, comme écran de lecture, s'il est rempli depuis vos outils. Le risque vient de la saisie à la main, qui finit toujours par prendre du retard."
+		},
+		{
+			"q": "Qui doit tenir le tableau de bord ?",
+			"a": "Personne, s'il est alimenté par vos outils. Il faut en revanche un responsable par indicateur : la personne qui agit quand la ligne passe au rouge."
+		}
+	],
+	"cta": {
+		"h2": "Où se perdent vos chiffres ?",
+		"text": "Si vos devis, vos factures et vos relances vivent dans des outils séparés, le [diagnostic gratuit](/diagnostic) prend trois minutes. Vous décrivez vos outils et voyez tout de suite lesquels ne se parlent pas, puis on peut en parler trente minutes en visio.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
