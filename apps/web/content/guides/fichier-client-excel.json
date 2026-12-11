@@ -1,0 +1,281 @@
+{
+	"slug": "fichier-client-excel",
+	"title": "Fichier clients sous Excel : 9 colonnes et 5 statuts utiles",
+	"description": "Comment structurer un fichier clients sous Excel (9 colonnes, statuts, dates de relance), où il s'arrête et comment le relier à vos mails et factures.",
+	"h1": "Fichier clients sous Excel : 9 colonnes, 5 statuts, ses limites et comment le relier à vos outils",
+	"intro": [
+		"Un fichier client Excel tient la route tant qu'une seule personne le remplit. Dès que plusieurs collègues y recopient leurs mails, leurs rendez-vous et leurs factures, les lignes prennent du retard et personne ne sait plus quelle version croire.",
+		"Ce guide vous donne les 9 colonnes à prévoir, des statuts et des dates de relance qui servent, les limites du tableur, puis la façon de le relier à vos mails et à vos factures sans en changer."
+	],
+	"summary": [
+		"**9 colonnes suffisent** : une ligne par client, une information par cellule.",
+		"**5 statuts en liste déroulante** et une date de relance par ligne, pour savoir qui appeler.",
+		"**Le tableur ne se remplit pas seul** : reliez-le aux mails et aux factures pour qu'il reste à jour."
+	],
+	"promise": "Un fichier clients structuré en 9 colonnes, la liste de ce qu'il ne fera jamais seul et une méthode pour le tenir à jour sans changer d'outil.",
+	"published": "2026-12-12",
+	"updated": "2026-12-12",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Pourquoi le fichier n'est jamais à jour",
+			"id": "pourquoi-le-fichier-n-est-jamais-a-jour"
+		},
+		{
+			"type": "p",
+			"text": "Les informations sur un client arrivent par trois portes : la messagerie, l'agenda et le logiciel de facturation. Aucune de ces portes n'écrit dans le tableur. Chaque mise à jour dépend donc de quelqu'un qui pense à ouvrir le fichier et à recopier."
+		},
+		{
+			"type": "p",
+			"text": "Le jour où l'équipe est chargée, la recopie passe après le travail. Le commercial note le rendez-vous dans son agenda, la comptable émet la facture dans son logiciel, et la ligne du client reste figée à la date du dernier passage."
+		},
+		{
+			"type": "p",
+			"text": "Le fichier se met alors à donner de fausses informations sans que personne le voie. On relance un client qui a déjà payé, on oublie celui dont le devis attend depuis des semaines."
+		},
+		{
+			"type": "h2",
+			"text": "Les 9 colonnes d'un fichier clients utile",
+			"id": "les-9-colonnes-d-un-fichier-clients-utile"
+		},
+		{
+			"type": "p",
+			"text": "Avant d'ajouter des colonnes, fixez une règle : une ligne par client, une information par cellule. Mettez ensuite le fichier sous forme de tableau (onglet Insertion, puis Tableau) pour garder les filtres et les tris sur toutes les lignes."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Identifiant** : un code unique par client, par exemple C-0142, repris sur les devis et les factures.",
+				"**Entreprise** : la raison sociale, écrite toujours de la même façon.",
+				"**Contact** : le prénom et le nom de la personne qui décide.",
+				"**E-mail** : l'adresse du contact, une seule par cellule.",
+				"**Téléphone** : au même format sur toutes les lignes.",
+				"**Statut** : où en est la relation, choisi dans une liste fermée.",
+				"**Responsable** : la personne de l'équipe qui suit ce client.",
+				"**Dernier échange** : la date du dernier mail, appel ou rendez-vous.",
+				"**Prochaine relance** : la date à laquelle quelqu'un doit reprendre contact."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Le reste, comme l'adresse ou la source du contact, peut aller dans un second onglet. Plus le tableau principal est large, moins il est rempli."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**L'identifiant client relie tout le reste.** Sans lui, une ligne Garnier et une ligne Garnier SARL finissent par coexister, avec des informations différentes."
+		},
+		{
+			"type": "h2",
+			"text": "Des statuts et des dates de relance qui servent",
+			"id": "des-statuts-et-des-dates-de-relance"
+		},
+		{
+			"type": "p",
+			"text": "Un statut tapé à la main devient vite illisible : « en cours », « EC », « attente devis ». Créez une liste déroulante (onglet Données, puis Validation des données) et limitez-vous à quelques valeurs. Je conseille ces cinq :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"Prospect",
+				"Devis envoyé",
+				"Client actif",
+				"Facture en retard",
+				"Inactif"
+			]
+		},
+		{
+			"type": "p",
+			"text": "La date de prochaine relance fait le travail que le statut ne fait pas : elle dit quand agir. Une mise en forme conditionnelle colore les dates dépassées, et un tri sur cette colonne donne la liste du jour."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Fichier clients, vue de la semaine",
+			"etiquette": "Trié par prochaine relance",
+			"lignes": [
+				{
+					"nom": "Garnier SARL",
+					"detail": "F-0219 échue, relance le 12/12",
+					"montant": "1 860 €",
+					"statut": "Facture en retard",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Petit Rénovation",
+					"detail": "Devis D-0412, relance à J+3",
+					"montant": "2 340 €",
+					"statut": "Devis envoyé",
+					"ton": "attente"
+				},
+				{
+					"nom": "Imprimerie Benali",
+					"detail": "Relance prévue le 15/12",
+					"montant": "4 180 €",
+					"statut": "Devis envoyé",
+					"ton": "attente"
+				},
+				{
+					"nom": "Paul Roussel",
+					"detail": "Rappel prévu le 16/12",
+					"montant": "à chiffrer",
+					"statut": "Prospect",
+					"ton": "neutre"
+				},
+				{
+					"nom": "Atelier Morin",
+					"detail": "Dernier échange le 28/11",
+					"montant": "720 €",
+					"statut": "Client actif",
+					"ton": "ok"
+				}
+			],
+			"pied": {
+				"libelle": "Relances à venir",
+				"valeur": "4"
+			}
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Ajoutez un filtre sur la colonne Responsable : chaque personne de l'équipe voit ses propres relances le lundi matin, sans toucher aux lignes des autres."
+		},
+		{
+			"type": "p",
+			"text": "Pour la relance elle-même, le guide sur la [relance de devis sans réponse](/guides/relance-devis-sans-reponse) donne un calendrier et des modèles de messages."
+		},
+		{
+			"type": "h2",
+			"text": "Où le tableur s'arrête",
+			"id": "ou-le-tableur-s-arrete"
+		},
+		{
+			"type": "p",
+			"text": "Bien structuré, le fichier reste un endroit où l'on recopie. Il ne sait pas qu'un client a répondu hier, ni qu'une facture vient d'être payée."
+		},
+		{
+			"type": "exergue",
+			"text": "Il ne sait pas qu'un client a répondu hier, ni qu'une facture vient d'être payée."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Les copies multiples** : un fichier par poste, une version envoyée par mail, un « clients_2026_final_v3 » sur le bureau. Chacun corrige sa copie.",
+				"**Les oublis** : la date du dernier échange n'est remplie que si quelqu'un y pense, et la date de relance avec elle.",
+				"**Le fichier d'une seule personne** : quand celle qui le tient part en congé, la mise à jour s'arrête.",
+				"**Aucun historique** : on voit le statut du jour, pas les échanges qui y ont mené."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Ranger le fichier sur OneDrive ou SharePoint règle une partie du problème, puisque tout le monde travaille sur la même version. La recopie, elle, reste à faire à la main."
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "h2",
+			"text": "Relier le fichier à vos mails et à vos factures",
+			"id": "relier-le-fichier-a-vos-mails-et-factures"
+		},
+		{
+			"type": "p",
+			"text": "La solution consiste à faire écrire les outils dans la fiche client, à la place des personnes. Vous gardez votre messagerie, votre agenda, votre logiciel de facturation, et même votre tableur si vous y tenez."
+		},
+		{
+			"type": "h3",
+			"text": "Ce qui se met à jour sans recopie"
+		},
+		{
+			"type": "p",
+			"text": "Prenons une entreprise de vingt salariés, à titre d'exemple. Le 9 décembre, elle envoie à Julien Petit, de Petit Rénovation, le devis D-0412 de 2 340 € pour une rénovation de cuisine. Le logiciel de facturation inscrit ce devis dans la fiche de Julien, avec le statut Devis envoyé."
+		},
+		{
+			"type": "p",
+			"text": "Ensuite, chaque outil écrit dans la même fiche. Un mail de Julien met à jour la date du dernier échange, un rendez-vous dans l'agenda fait de même, et le paiement de la facture change le statut."
+		},
+		{
+			"type": "p",
+			"text": "La fiche client devient l'endroit où ces informations se rejoignent. C'est ce que je fais au quotidien : [relier vos outils sans en changer](/), pour qu'une même information ne soit plus saisie deux fois."
+		},
+		{
+			"type": "h3",
+			"text": "L'assistant prépare la relance, vous la validez"
+		},
+		{
+			"type": "p",
+			"text": "Trois jours après l'envoi, Julien n'a pas répondu. Un assistant IA branché sur la fiche prépare la relance avec le bon devis et le bon montant. Antoine, qui suit ce client, relit, corrige si besoin et valide d'un clic."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Julien Petit, Petit Rénovation",
+			"objet": "Votre devis D-0412 pour la rénovation de votre cuisine",
+			"message": "Bonjour Julien,\nJe reviens vers vous au sujet du devis D-0412 envoyé le 9 décembre (2 340 €).\nAvez-vous pu le regarder ? Je peux ajuster une ligne si besoin.\nBonne journée,\nAntoine",
+			"statut": "Préparée, à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "p",
+			"text": "L'assistant n'envoie rien seul, ne change pas le statut d'une facture et ne supprime aucune ligne. La règle tient en une phrase : « Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez. »"
+		},
+		{
+			"type": "note",
+			"text": "Si une seule personne tient le fichier et que vos clients se comptent en dizaines, un tableur bien tenu peut suffire. Relier les outils devient utile quand la recopie prend du temps chaque semaine ou que des relances se perdent."
+		},
+		{
+			"type": "h2",
+			"text": "Par où commencer",
+			"id": "par-ou-commencer"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"Reprenez votre fichier actuel et ajoutez les colonnes qui manquent parmi les 9.",
+				"Fusionnez les copies en un seul fichier partagé, puis supprimez les autres.",
+				"Pendant une semaine, notez chaque information recopiée depuis un mail, l'agenda ou une facture."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Cette liste montre ce qu'il faut relier en premier. Le [diagnostic](/diagnostic) en ligne vous montre ensuite comment vos outils se parlent aujourd'hui."
+		}
+	],
+	"faq": [
+		{
+			"q": "Excel suffit-il pour gérer un fichier clients ?",
+			"a": "Pour une petite liste tenue par une personne, oui. Dès que plusieurs personnes recopient les mêmes informations, le fichier prend du retard sur les mails et les factures, et c'est ce retard qu'il faut traiter."
+		},
+		{
+			"q": "Faut-il passer à un CRM ?",
+			"a": "Pas forcément. Un CRM ne se remplit pas seul non plus s'il n'est pas relié à la messagerie et à la facturation. Relier vos outils actuels peut donner une fiche client à jour sans changer d'habitudes."
+		},
+		{
+			"q": "Comment partager le fichier sans créer de copies ?",
+			"a": "Rangez un seul fichier sur un espace partagé, comme OneDrive ou SharePoint, et travaillez tous dans ce fichier. Évitez les envois en pièce jointe, qui créent une copie à chaque fois."
+		},
+		{
+			"q": "Le fichier clients est-il concerné par le RGPD ?",
+			"a": "Oui, dès qu'il contient des données sur des personnes, comme le nom ou l'e-mail d'un contact. Ne gardez que les colonnes utiles et consultez les fiches pratiques de la CNIL avant de l'enrichir."
+		}
+	],
+	"cta": {
+		"h2": "Où votre fichier clients prend-il du retard ?",
+		"text": "Si votre fichier dépend de quelqu'un qui recopie les mails, l'agenda et les factures, le problème vient de la façon dont l'information circule entre vos outils. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, puis on en parle trente minutes en visio. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	},
+	"hero": {
+		"src": "https://images.unsplash.com/photo-1663124178632-488f399d5763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8Mnx8ZmljaGllciUyMGNsaWVudCUyMGV4Y2VsfGZyfDF8MHx8fDE3OTcwMDg1ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+		"alt": "icon",
+		"width": 11889,
+		"height": 8022,
+		"credit": "Rubaitul Azad",
+		"creditUrl": "https://unsplash.com/@rubaitulazad",
+		"unsplashUrl": "https://unsplash.com/photos/icon-TisvwNLLWA4"
+	}
+}
