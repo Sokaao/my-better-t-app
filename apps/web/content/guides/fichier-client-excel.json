@@ -1,15 +1,15 @@
 {
 	"slug": "fichier-client-excel",
-	"title": "Fichier clients sous Excel : les 9 colonnes à prévoir",
+	"title": "Fichier clients sous Excel : 9 colonnes et 5 statuts utiles",
 	"description": "Comment structurer un fichier clients sous Excel (9 colonnes, statuts, dates de relance), où il s'arrête et comment le relier à vos mails et factures.",
-	"h1": "Fichier clients sous Excel : 9 colonnes, ses limites et comment le relier à vos outils",
+	"h1": "Fichier clients sous Excel : 9 colonnes, 5 statuts, ses limites et comment le relier à vos outils",
 	"intro": [
 		"Un fichier client Excel tient la route tant qu'une seule personne le remplit. Dès que plusieurs collègues y recopient leurs mails, leurs rendez-vous et leurs factures, les lignes prennent du retard et personne ne sait plus quelle version croire.",
 		"Ce guide vous donne les 9 colonnes à prévoir, des statuts et des dates de relance qui servent, les limites du tableur, puis la façon de le relier à vos mails et à vos factures sans en changer."
 	],
 	"summary": [
 		"**9 colonnes suffisent** : une ligne par client, une information par cellule.",
-		"**Des statuts en liste déroulante** et une date de relance par ligne, pour savoir qui appeler.",
+		"**5 statuts en liste déroulante** et une date de relance par ligne, pour savoir qui appeler.",
 		"**Le tableur ne se remplit pas seul** : reliez-le aux mails et aux factures pour qu'il reste à jour."
 	],
 	"promise": "Un fichier clients structuré en 9 colonnes, la liste de ce qu'il ne fera jamais seul et une méthode pour le tenir à jour sans changer d'outil.",
@@ -17,15 +17,6 @@
 	"updated": "2026-12-12",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 6,
-	"hero": {
-		"src": "https://images.unsplash.com/photo-1663124178632-488f399d5763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8Mnx8ZmljaGllciUyMGNsaWVudCUyMGV4Y2VsfGZyfDF8MHx8fDE3OTcwMDg1ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-		"alt": "icon",
-		"width": 11889,
-		"height": 8022,
-		"credit": "Rubaitul Azad",
-		"creditUrl": "https://unsplash.com/@rubaitulazad",
-		"unsplashUrl": "https://unsplash.com/photos/icon-TisvwNLLWA4"
-	},
 	"blocks": [
 		{
 			"type": "h2",
@@ -74,7 +65,7 @@
 		{
 			"type": "encadre",
 			"genre": "retenir",
-			"text": "**L'identifiant client relie tout le reste.** Sans lui, une ligne Dupont et une ligne Dupont SARL finissent par coexister, avec des informations différentes."
+			"text": "**L'identifiant client relie tout le reste.** Sans lui, une ligne Garnier et une ligne Garnier SARL finissent par coexister, avec des informations différentes."
 		},
 		{
 			"type": "h2",
@@ -83,7 +74,7 @@
 		},
 		{
 			"type": "p",
-			"text": "Un statut tapé à la main devient vite illisible : « en cours », « EC », « attente devis ». Créez une liste déroulante (onglet Données, puis Validation des données) et limitez-vous à quelques valeurs."
+			"text": "Un statut tapé à la main devient vite illisible : « en cours », « EC », « attente devis ». Créez une liste déroulante (onglet Données, puis Validation des données) et limitez-vous à quelques valeurs. Je conseille ces cinq :"
 		},
 		{
 			"type": "ul",
@@ -106,28 +97,35 @@
 			"etiquette": "Trié par prochaine relance",
 			"lignes": [
 				{
-					"nom": "Menuiserie Arnal",
+					"nom": "Garnier SARL",
 					"detail": "F-0219 échue, relance le 12/12",
 					"montant": "1 860 €",
 					"statut": "Facture en retard",
 					"ton": "alerte"
 				},
 				{
-					"nom": "Résidence Les Oliviers",
-					"detail": "Relance prévue le 15/12",
-					"montant": "3 450 €",
+					"nom": "Petit Rénovation",
+					"detail": "Devis D-0412, relance à J+3",
+					"montant": "2 340 €",
 					"statut": "Devis envoyé",
 					"ton": "attente"
 				},
 				{
-					"nom": "Atelier Combe",
+					"nom": "Imprimerie Benali",
+					"detail": "Relance prévue le 15/12",
+					"montant": "4 180 €",
+					"statut": "Devis envoyé",
+					"ton": "attente"
+				},
+				{
+					"nom": "Paul Roussel",
 					"detail": "Rappel prévu le 16/12",
 					"montant": "à chiffrer",
 					"statut": "Prospect",
 					"ton": "neutre"
 				},
 				{
-					"nom": "Boulangerie Fabre",
+					"nom": "Atelier Morin",
 					"detail": "Dernier échange le 28/11",
 					"montant": "720 €",
 					"statut": "Client actif",
@@ -136,7 +134,7 @@
 			],
 			"pied": {
 				"libelle": "Relances à venir",
-				"valeur": "3"
+				"valeur": "4"
 			}
 		},
 		{
@@ -193,7 +191,11 @@
 		},
 		{
 			"type": "p",
-			"text": "Prenons une entreprise de vingt salariés, à titre d'exemple. Un mail reçu d'un client met à jour sa date de dernier échange, un rendez-vous dans l'agenda fait de même, et une facture émise ou payée change son statut."
+			"text": "Prenons une entreprise de vingt salariés, à titre d'exemple. Le 9 décembre, elle envoie à Julien Petit, de Petit Rénovation, le devis D-0412 de 2 340 € pour une rénovation de cuisine. Le logiciel de facturation inscrit ce devis dans la fiche de Julien, avec le statut Devis envoyé."
+		},
+		{
+			"type": "p",
+			"text": "Ensuite, chaque outil écrit dans la même fiche. Un mail de Julien met à jour la date du dernier échange, un rendez-vous dans l'agenda fait de même, et le paiement de la facture change le statut."
 		},
 		{
 			"type": "p",
@@ -205,15 +207,15 @@
 		},
 		{
 			"type": "p",
-			"text": "Quand la date de relance arrive, un assistant IA branché sur la fiche prépare le message avec le bon devis et le bon montant. Le responsable relit, corrige si besoin et valide d'un clic."
+			"text": "Trois jours après l'envoi, Julien n'a pas répondu. Un assistant IA branché sur la fiche prépare la relance avec le bon devis et le bon montant. Antoine, qui suit ce client, relit, corrige si besoin et valide d'un clic."
 		},
 		{
 			"type": "ecran",
 			"modele": "relance",
 			"canal": "email",
-			"destinataire": "Karine Roux, Résidence Les Oliviers",
-			"objet": "Votre devis D-0387 pour l'entretien des espaces verts",
-			"message": "Bonjour Karine,\nJe reviens vers vous au sujet du devis D-0387 envoyé le 5 décembre (3 450 €).\nAvez-vous pu le regarder ? Je peux ajuster une ligne si besoin.\nBonne journée,\nThomas Bérard",
+			"destinataire": "Julien Petit, Petit Rénovation",
+			"objet": "Votre devis D-0412 pour la rénovation de votre cuisine",
+			"message": "Bonjour Julien,\nJe reviens vers vous au sujet du devis D-0412 envoyé le 9 décembre (2 340 €).\nAvez-vous pu le regarder ? Je peux ajuster une ligne si besoin.\nBonne journée,\nAntoine",
 			"statut": "Préparée, à valider",
 			"bouton": "Valider et envoyer"
 		},
@@ -266,5 +268,14 @@
 		"text": "Si votre fichier dépend de quelqu'un qui recopie les mails, l'agenda et les factures, le problème vient de la façon dont l'information circule entre vos outils. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, puis on en parle trente minutes en visio. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.",
 		"label": "Faire mon diagnostic",
 		"href": "/diagnostic"
+	},
+	"hero": {
+		"src": "https://images.unsplash.com/photo-1663124178632-488f399d5763?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8Mnx8ZmljaGllciUyMGNsaWVudCUyMGV4Y2VsfGZyfDF8MHx8fDE3OTcwMDg1ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+		"alt": "icon",
+		"width": 11889,
+		"height": 8022,
+		"credit": "Rubaitul Azad",
+		"creditUrl": "https://unsplash.com/@rubaitulazad",
+		"unsplashUrl": "https://unsplash.com/photos/icon-TisvwNLLWA4"
 	}
 }
