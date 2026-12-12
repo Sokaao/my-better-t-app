@@ -13,8 +13,8 @@
 		"**Une autre voie existe** : garder vos outils et les relier autour d'une fiche client à jour."
 	],
 	"promise": "Une comparaison honnête entre acheter un CRM et relier vos outils actuels, avec 4 questions pour choisir en connaissance de cause.",
-	"published": "2026-12-08",
-	"updated": "2026-12-08",
+	"published": "2026-12-12",
+	"updated": "2026-12-12",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 6,
 	"heroIllus": "outils-relies",
@@ -98,6 +98,14 @@
 		{
 			"type": "illus",
 			"name": "tableau-suivi"
+		},
+		{
+			"type": "h3",
+			"text": "Exemple vécu"
+		},
+		{
+			"type": "note",
+			"text": "Un centre de formation suivait ses stagiaires dans des tableurs par ville : doubles saisies, lignes supprimées. Vous n'avez pas forcément à tout changer. Nous avons vérifié ce que permettait sa plateforme déjà en place, puis prévu un espace connecté où les documents reçus se cochent automatiquement. Le CRM existant n'a pas été touché pour l'instant. Sur l'application déjà livrée, toute l'équipe a pu se connecter.\n\nRésultat : moins d'erreurs de gestion, un gain de temps et plus de clarté, car chaque erreur et chaque problème sont signalés par le système."
 		},
 		{
 			"type": "h2",
