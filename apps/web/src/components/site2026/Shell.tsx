@@ -10,7 +10,8 @@ import Header from "./Header";
 const JS_FLAG = 'document.documentElement.classList.add("js")';
 
 // Habillage commun du nouveau site : polices, en-tête avec le bouton unique, pied de page.
-export default function Shell({ children }: { children: ReactNode }) {
+// hideCta (défaut false) : masque le bouton de l'en-tête.
+export default function Shell({ children, hideCta = false }: { children: ReactNode; hideCta?: boolean }) {
 	for (const href of PRELOAD_FONTS) preload(href, { as: "font", type: "font/woff2", crossOrigin: "" });
 	return (
 		<div className="s26">
@@ -18,7 +19,7 @@ export default function Shell({ children }: { children: ReactNode }) {
 			<a href="#contenu" className="skip">
 				Aller au contenu
 			</a>
-			<Header />
+			<Header hideCta={hideCta} />
 			<main id="contenu">{children}</main>
 			<Footer />
 		</div>

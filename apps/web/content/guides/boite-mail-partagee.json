@@ -1,0 +1,301 @@
+{
+	"slug": "boite-mail-partagee",
+	"title": "Boîte mail partagée : qui répond à quel client | Synapsis",
+	"description": "Boîte mail partagée : qui traite quoi, comment éviter les oublis et les doubles réponses. Règles d'attribution, étiquettes, modèles, Gmail et Outlook.",
+	"h1": "Boîte mail partagée : organiser l'équipe pour que chaque client ait sa réponse",
+	"intro": [
+		"Une boîte mail partagée, contact@ ou devis@, paraît simple : tout le monde la lit, donc rien ne se perd. Dans les faits, chacun suppose qu'un collègue a répondu. Des demandes restent sans réponse et d'autres en reçoivent deux.",
+		"Voici comment je conseille de l'organiser : une règle d'attribution, quelques étiquettes, des modèles de réponse, ce que Gmail et Outlook savent faire, puis le lien avec votre fichier clients."
+	],
+	"summary": [
+		"**Une règle avant l'outil** : chaque demande reçoit un nom dans l'heure où elle est lue.",
+		"**Des étiquettes et des modèles** suffisent souvent dans Gmail ou Outlook.",
+		"**Reliée au fichier clients**, la boîte montre les demandes sans réponse, sans changer d'outil."
+	],
+	"promise": "Une boîte mail partagée où chaque demande a un responsable, un statut et une réponse, avec les réglages utiles de Gmail et d'Outlook.",
+	"published": "2026-12-08",
+	"updated": "2026-12-08",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 5,
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Pourquoi une boîte commune finit en désordre",
+			"id": "pourquoi-une-boite-commune-finit-en-desordre"
+		},
+		{
+			"type": "p",
+			"text": "Une adresse commune règle un problème : le client a un seul point d'entrée. Elle en crée un autre, car rien n'indique qui s'occupe de quoi."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Le mail lu n'est plus en gras.** Le premier qui l'ouvre le marque comme lu, et les autres pensent qu'il est traité.",
+				"**Deux personnes répondent.** Le client reçoit deux réponses, parfois avec deux délais différents.",
+				"**Personne ne répond.** Chacun croit qu'un collègue s'en charge.",
+				"**L'historique se disperse.** La suite de l'échange part depuis l'adresse personnelle d'un salarié, et la boîte commune ne la voit plus."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Une demande sans responsable est une demande que tout le monde croit traitée. Le premier chantier est donc une règle, avant tout réglage d'outil."
+		},
+		{
+			"type": "exergue",
+			"text": "Une demande sans responsable est une demande que tout le monde croit traitée."
+		},
+		{
+			"type": "h2",
+			"text": "Une règle d'attribution simple",
+			"id": "regle-d-attribution"
+		},
+		{
+			"type": "p",
+			"text": "La règle tient en une phrase que toute l'équipe connaît. Je conseille celle-ci : chaque demande reçoit un nom dans l'heure où elle est lue."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Une personne trie.** À tour de rôle, par jour ou par semaine, elle attribue chaque nouveau mail à quelqu'un.",
+				"**Celui qui prend la demande l'indique** dans la boîte, par une étiquette à son nom, avant de répondre.",
+				"**On répond depuis l'adresse commune**, jamais depuis son adresse personnelle, pour que l'équipe voie la suite.",
+				"**Une demande se ferme** quand le client a sa réponse, ou quand la suite est notée ailleurs : un devis, un rendez-vous."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Prévoyez les absences. Un congé ne doit pas bloquer les demandes attribuées : la personne qui trie les réattribue le matin."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "La règle compte plus que l'outil. Une boîte bien réglée **sans règle d'attribution** reste une boîte où personne ne sait qui répond."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Boîte contact@ : demandes du jour",
+			"etiquette": "Mardi 8 décembre",
+			"lignes": [
+				{
+					"nom": "Claire Dumas",
+					"detail": "Devis aménagement bureau",
+					"montant": "4 280 €",
+					"statut": "Attribué à Léa",
+					"ton": "attente"
+				},
+				{
+					"nom": "Martin Faure",
+					"detail": "Question sur une facture",
+					"montant": "860 €",
+					"statut": "Répondu par Karim",
+					"ton": "ok"
+				},
+				{
+					"nom": "Atelier Brunel",
+					"detail": "Relance, 5 jours sans réponse",
+					"montant": "1 950 €",
+					"statut": "Sans responsable",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Sophie Navarro",
+					"detail": "Demande de rendez-vous",
+					"montant": "À chiffrer",
+					"statut": "Attribué à Marc",
+					"ton": "attente"
+				}
+			],
+			"pied": {
+				"libelle": "Demandes sans responsable",
+				"valeur": "1"
+			}
+		},
+		{
+			"type": "h2",
+			"text": "Des étiquettes pour voir où en est chaque demande",
+			"id": "etiquettes-de-suivi"
+		},
+		{
+			"type": "p",
+			"text": "Les libellés de Gmail ou les catégories d'Outlook rendent visible ce que la règle décide. Gardez-en peu, sinon personne ne les pose."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Une étiquette par personne** : Léa, Karim, Marc. On voit qui porte quoi.",
+				"**Un statut** : à traiter, en attente du client, terminé.",
+				"**Un type de demande**, si le volume le justifie : devis, facture, rendez-vous."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Chaque matin, la personne qui trie cherche les mails sans étiquette de nom. C'est la liste des demandes oubliées, et elle doit être vide."
+		},
+		{
+			"type": "illus",
+			"name": "tableau-suivi"
+		},
+		{
+			"type": "h2",
+			"text": "Des modèles de réponse pour parler d'une seule voix",
+			"id": "modeles-de-reponse"
+		},
+		{
+			"type": "p",
+			"text": "Quand trois personnes répondent depuis la même adresse, le client doit lire une seule entreprise. Des modèles communs fixent le ton, les délais annoncés et la signature."
+		},
+		{
+			"type": "p",
+			"text": "Commencez par l'accusé de réception. Il dit au client que sa demande a un responsable et quand il aura une réponse."
+		},
+		{
+			"type": "message",
+			"label": "Accusé de réception d'une demande",
+			"subject": "Votre demande du [date] : [objet]",
+			"lines": [
+				"Bonjour [Madame / Monsieur] [Nom],",
+				"",
+				"Nous avons bien reçu votre demande concernant [objet]. [Prénom] s'en occupe et revient vers vous d'ici [délai].",
+				"",
+				"S'il manque un élément pour vous répondre, il vous le demandera directement.",
+				"",
+				"Bien cordialement,",
+				"[Prénom], pour l'équipe [Entreprise]"
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Ajoutez ensuite un modèle pour les demandes de devis et un pour les questions de facture. Pour les relances, reprenez [la méthode de relance des devis sans réponse](/guides/relance-devis-sans-reponse)."
+		},
+		{
+			"type": "h2",
+			"text": "Ce que permettent Gmail et Outlook",
+			"id": "gmail-et-outlook"
+		},
+		{
+			"type": "p",
+			"text": "Les deux messageries savent partager une adresse, mais pas de la même façon. Voici ce que j'ai relevé sur les pages d'aide de Google et de Microsoft en décembre 2026."
+		},
+		{
+			"type": "h3",
+			"text": "Gmail et Google Workspace"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**La délégation** donne à un collègue l'accès à une boîte. C'est simple, mais rien n'indique qui traite quel mail.",
+				"**Un groupe Google réglé en boîte de réception collaborative** permet d'attribuer une conversation à un membre et de la marquer comme traitée. C'est l'option la plus proche d'une vraie attribution.",
+				"**Les libellés, les filtres et les modèles** (à activer dans les paramètres avancés) couvrent les étiquettes et les réponses types."
+			]
+		},
+		{
+			"type": "h3",
+			"text": "Outlook et Microsoft 365"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**La boîte aux lettres partagée** se crée depuis le centre d'administration Microsoft 365. Les membres l'ouvrent à côté de leur propre boîte et, avec le bon droit, envoient au nom de l'adresse commune.",
+				"**Les catégories de couleur** servent d'étiquettes de nom et de statut.",
+				"**Mes modèles** garde les réponses types. Je n'ai pas trouvé dans cette documentation de bouton d'attribution comparable à celui de Google : l'attribution passe par les catégories."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Les fonctions changent selon l'abonnement et la version d'Outlook. Vérifiez dans votre compte avant de réorganiser l'équipe."
+		},
+		{
+			"type": "h2",
+			"text": "Relier la boîte au fichier clients, sans changer d'outil",
+			"id": "relier-la-boite-au-fichier-clients"
+		},
+		{
+			"type": "p",
+			"text": "Même bien rangée, la boîte reste isolée. Votre fichier clients ignore qu'un client a écrit hier, et la personne qui répond ne voit ni son dernier devis ni sa facture en retard."
+		},
+		{
+			"type": "p",
+			"text": "Prenons une entreprise de vingt salariés avec une adresse contact@ et un fichier clients dans un tableur. Une fois les outils reliés, chaque mail reçu est rapproché de la fiche du client par son adresse. La demande s'inscrit dans la fiche, avec la personne attribuée et le statut."
+		},
+		{
+			"type": "p",
+			"text": "Quand quelqu'un répond depuis la boîte, le statut se met à jour. Le dirigeant voit les demandes sans réponse sans ouvrir la messagerie."
+		},
+		{
+			"type": "p",
+			"text": "C'est ce que je fais au quotidien : [relier vos outils sans en changer](/). Gmail ou Outlook restent en place, le tableur aussi, et ils partagent la même information."
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "p",
+			"text": "Un assistant IA peut ensuite trier les mails par type et préparer un brouillon de réponse qui tient compte de la fiche. Il ne l'envoie pas : la personne attribuée relit, corrige et valide."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Paul Brunel, Atelier Brunel",
+			"objet": "Votre demande de devis du 3 décembre",
+			"message": "Bonjour Monsieur Brunel,\nMerci pour votre patience. Léa suit maintenant votre demande du 3 décembre.\nVotre devis de 1 950 € est prêt, vous le trouverez en pièce jointe.\nLe délai de 3 semaines vous convient-il ?\nBien cordialement, Léa",
+			"statut": "Brouillon à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez."
+		},
+		{
+			"type": "h2",
+			"text": "Les erreurs qui entretiennent le désordre",
+			"id": "erreurs-frequentes"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Créer dix étiquettes.** Au-delà de quelques-unes, l'équipe arrête de les poser.",
+				"**Répondre depuis son adresse personnelle.** La suite de l'échange sort de la boîte commune.",
+				"**Laisser la boîte sans personne qui trie.** Sans tour de rôle, le tri retombe toujours sur le même salarié.",
+				"**Transférer un mail au lieu de l'attribuer.** La copie part dans une autre boîte et l'original reste sans statut."
+			]
+		}
+	],
+	"faq": [
+		{
+			"q": "Faut-il une boîte partagée ou des adresses individuelles ?",
+			"a": "Gardez les deux. L'adresse commune reçoit les premières demandes, chaque salarié garde la sienne pour son travail. La règle à tenir : un échange client commencé dans la boîte commune y reste."
+		},
+		{
+			"q": "Combien de personnes peuvent travailler sur la même boîte ?",
+			"a": "Techniquement, plusieurs, selon votre abonnement. La limite vient surtout de l'organisation : dès que plus de deux personnes répondent, une règle d'attribution et une personne qui trie deviennent nécessaires."
+		},
+		{
+			"q": "Faut-il un logiciel de support client ?",
+			"a": "Pas pour démarrer. Une règle d'attribution, des étiquettes et des modèles suffisent souvent dans Gmail ou Outlook. Un logiciel dédié se justifie quand le tri à la main ne suit plus, et c'est un outil de plus à relier aux autres."
+		},
+		{
+			"q": "Peut-on laisser l'IA répondre seule aux clients ?",
+			"a": "Je le déconseille. L'assistant trie et prépare un brouillon, la personne attribuée le relit et valide avant l'envoi."
+		}
+	],
+	"cta": {
+		"h2": "Qui répond à vos clients ?",
+		"text": "Si vos demandes arrivent dans une boîte commune que rien ne relie à votre fichier clients, le [diagnostic gratuit](/diagnostic) prend trois minutes. Vous décrivez vos outils et voyez tout de suite où l'information se perd, puis on peut en parler trente minutes en visio. Vous repartez avec un plan de ce qu'il faut relier en premier.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	},
+	"hero": {
+		"src": "https://images.unsplash.com/photo-1708961462805-9949475ea462?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8MXx8Ym8lQzMlQUV0ZSUyMG1haWwlMjBwYXJ0YWclQzMlQTllfGZyfDF8MHx8fDE3OTY0MDM3ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+		"alt": "a row of colorful mail boxes sitting next to a bush",
+		"width": 4600,
+		"height": 3067,
+		"credit": "Philippe Murray-Pietsch",
+		"creditUrl": "https://unsplash.com/@pmpietsch",
+		"unsplashUrl": "https://unsplash.com/photos/a-row-of-colorful-mail-boxes-sitting-next-to-a-bush-xiqCrk6LvTg"
+	}
+}
