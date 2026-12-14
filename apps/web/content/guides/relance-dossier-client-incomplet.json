@@ -1,0 +1,308 @@
+{
+	"slug": "relance-dossier-client-incomplet",
+	"title": "Relance d'un dossier client incomplet : 3 modèles à copier",
+	"description": "Relance d'un dossier client incomplet : une liste des pièces par dossier, un calendrier de J+3 à J+10 et 3 modèles de messages à copier pour votre équipe.",
+	"h1": "Relance d'un dossier client incomplet : liste des pièces, calendrier et modèles",
+	"intro": [
+		"Une relance de dossier client incomplet part souvent trop tard, ou deux fois. Les pièces manquantes sont suivies de tête ou dans des mails dispersés, et personne ne sait qui a écrit au client en dernier. Pendant ce temps, le travail ne peut pas commencer.",
+		"Ce guide vous donne une liste des pièces attendues par type de dossier, un calendrier de relance et trois modèles de messages à copier. Les exemples viennent de PME de services et d'organismes de formation, avec le dossier stagiaire."
+	],
+	"summary": [
+		"**Une liste par type de dossier** : chaque pièce attendue est écrite avant la première demande.",
+		"**Trois relances datées** : J+3, J+7, puis un message court et un appel à J+10.",
+		"**L'assistant prépare chaque relance**, un membre de l'équipe la valide avant l'envoi."
+	],
+	"promise": "Une liste de pièces à adapter, un calendrier de relance et trois modèles de messages pour débloquer vos dossiers sans relancer deux fois le même client.",
+	"published": "2026-12-15",
+	"updated": "2026-12-15",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroEcran": {
+		"modele": "relance",
+		"canal": "email",
+		"destinataire": "Karine Dumas, Atelier Lumen",
+		"objet": "Inscription de Thomas Girard : 2 pièces manquantes",
+		"message": "Bonjour Karine,\nPour inscrire Thomas Girard à la session du 12 janvier, il nous manque encore la convention signée et l'accord de prise en charge.\nPouvez-vous nous les envoyer d'ici vendredi ?\nMerci, Julie Roche",
+		"statut": "Préparée, à valider",
+		"bouton": "Valider et envoyer"
+	},
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Pourquoi le dossier reste bloqué",
+			"id": "pourquoi-le-dossier-reste-bloque"
+		},
+		{
+			"type": "p",
+			"text": "Le travail ne commence pas tant qu'il manque une pièce : une convention non signée, un accord de financement, un code d'accès au site. Chaque jour d'attente décale le planning de l'équipe."
+		},
+		{
+			"type": "p",
+			"text": "Le blocage vient surtout de la façon dont l'équipe suit les pièces : de tête, dans la boîte mail de la personne qui a ouvert le dossier, ou dans un tableau que personne ne met à jour. Une relance part alors en retard, ou deux collègues écrivent au même client le même jour."
+		},
+		{
+			"type": "h2",
+			"text": "Écrire la liste des pièces par type de dossier",
+			"id": "liste-des-pieces-par-dossier"
+		},
+		{
+			"type": "p",
+			"text": "Avant toute relance, je conseille d'écrire la liste des pièces attendues pour chaque type de dossier. Une relance précise ne peut partir que d'une liste précise."
+		},
+		{
+			"type": "p",
+			"text": "Pour un dossier stagiaire dans un organisme de formation, la liste ressemble souvent à ceci :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"la convention de formation signée par l'entreprise ;",
+				"l'accord de prise en charge du financeur, si la formation est financée ;",
+				"la fiche d'inscription avec les coordonnées du stagiaire ;",
+				"le questionnaire de positionnement rempli ;",
+				"les besoins d'adaptation éventuels, par exemple pour un stagiaire en situation de handicap."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Pour une PME de services qui démarre un contrat de maintenance, ce sera plutôt le bon de commande signé, le nom du contact sur place, les codes d'accès et les créneaux d'intervention autorisés. Pour chaque pièce, notez qui la fournit et sous quel format vous l'acceptez."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**La liste s'écrit une fois par type de dossier**, puis se copie dans chaque nouveau dossier. Chaque pièce y a un statut : demandée, reçue ou à refaire."
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "h2",
+			"text": "Un calendrier de relance en 3 dates",
+			"id": "calendrier-de-relance"
+		},
+		{
+			"type": "p",
+			"text": "Le calendrier part du jour de la demande, noté J0. La demande initiale envoie la liste complète et une date limite, puis trois relances suivent."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**J0, la demande** : la liste complète des pièces, le format attendu et la date limite.",
+				"**J+3, première relance par e-mail** : seulement les pièces encore manquantes.",
+				"**J+7, deuxième relance** : la conséquence concrète sur la date de début, et une aide proposée.",
+				"**J+10, message court puis appel** : vous fixez un moment pour en parler de vive voix."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Une relance ne demande que ce qui manque encore. Si le client a envoyé trois pièces sur cinq, il ne doit plus entendre parler des trois premières."
+		},
+		{
+			"type": "exergue",
+			"text": "Une relance ne demande que ce qui manque encore."
+		},
+		{
+			"type": "p",
+			"text": "Après J+10, la décision revient au responsable du dossier : reporter la date de début, ou lancer le travail avec une partie des pièces. Adaptez les écarts à vos délais, mais gardez le même calendrier pour toute l'équipe."
+		},
+		{
+			"type": "h2",
+			"text": "Trois modèles de relance à copier",
+			"id": "modeles-de-relance"
+		},
+		{
+			"type": "p",
+			"text": "Les crochets se remplissent depuis la liste du dossier. Gardez un ton simple et factuel d'un message à l'autre."
+		},
+		{
+			"type": "message",
+			"label": "Relance à J+3, par e-mail",
+			"subject": "[Intitulé du dossier] : il manque encore [nombre] pièces",
+			"lines": [
+				"Bonjour [Prénom],",
+				"",
+				"Merci pour les documents déjà envoyés. Pour lancer [la prestation / l'inscription], il nous manque encore :",
+				"1. [pièce manquante]",
+				"2. [pièce manquante]",
+				"",
+				"Vous pouvez répondre à ce mail avec les pièces jointes, avant le [date limite].",
+				"",
+				"Bonne journée,",
+				"[Prénom Nom], [entreprise]"
+			]
+		},
+		{
+			"type": "message",
+			"label": "Relance à J+7, par e-mail",
+			"subject": "[Intitulé du dossier] : la date du [date de début] est-elle toujours possible ?",
+			"lines": [
+				"Bonjour [Prénom],",
+				"",
+				"Je reviens vers vous pour [intitulé du dossier]. Sans [pièce manquante], nous ne pouvons pas [confirmer la date de début / réserver la place].",
+				"Si une pièce pose problème, dites-moi laquelle : je peux vous envoyer un modèle ou vous appeler pour la remplir ensemble.",
+				"",
+				"Merci,",
+				"[Prénom Nom], [entreprise]"
+			]
+		},
+		{
+			"type": "message",
+			"label": "Message à J+10, par SMS ou WhatsApp, avant un appel",
+			"lines": [
+				"Bonjour [Prénom], c'est [Prénom] de [entreprise]. Il manque toujours [pièce manquante] pour [intitulé du dossier].",
+				"Je vous appelle [jour] à [heure] pour voir ensemble comment la récupérer. Si un autre moment vous arrange, répondez ici."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Le troisième message prépare un appel. Au téléphone, vous apprenez ce qui bloque : une signature qui attend un responsable absent, ou un document que le client ne trouve pas."
+		},
+		{
+			"type": "h2",
+			"text": "Suivre tous les dossiers au même endroit",
+			"id": "suivre-les-dossiers"
+		},
+		{
+			"type": "p",
+			"text": "Un tableau suffit pour commencer : une ligne par dossier, les pièces reçues, la date de la prochaine relance et le nom de la personne qui s'en occupe. Un seul responsable par dossier évite la relance envoyée deux fois."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Dossiers stagiaires, janvier",
+			"etiquette": "Pièces reçues par dossier",
+			"lignes": [
+				{
+					"nom": "Thomas Girard",
+					"detail": "Convention et accord OPCO",
+					"montant": "3 sur 5",
+					"statut": "J+3 à valider",
+					"ton": "attente"
+				},
+				{
+					"nom": "Inès Kader",
+					"detail": "Questionnaire non rempli",
+					"montant": "4 sur 5",
+					"statut": "Relance J+7 prévue",
+					"ton": "attente"
+				},
+				{
+					"nom": "Lucie Fabre",
+					"detail": "Accord financeur manquant",
+					"montant": "4 sur 5",
+					"statut": "Appel prévu à J+10",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Marc Ollier",
+					"detail": "Toutes les pièces reçues",
+					"montant": "5 sur 5",
+					"statut": "Dossier complet",
+					"ton": "ok"
+				}
+			],
+			"pied": {
+				"libelle": "Dossiers complets",
+				"valeur": "1 sur 4"
+			}
+		},
+		{
+			"type": "p",
+			"text": "Le tableau a une limite : quelqu'un doit le mettre à jour chaque fois qu'un mail arrive. Quand la messagerie et le fichier clients sont reliés, la pièce reçue apparaît dans le dossier et la relance suivante se recalcule."
+		},
+		{
+			"type": "p",
+			"text": "Vous gardez vos outils actuels. C'est ce que je fais au quotidien : [relier vos outils sans en changer](/), pour que chaque dossier dise où il en est."
+		},
+		{
+			"type": "h2",
+			"text": "L'assistant prépare, l'équipe valide",
+			"id": "l-assistant-prepare-l-equipe-valide"
+		},
+		{
+			"type": "p",
+			"text": "Un assistant IA branché sur votre messagerie et votre fichier clients peut repérer une pièce jointe arrivée, proposer de cocher la pièce correspondante et préparer la relance du jour avec la bonne liste. Un membre de l'équipe relit, corrige si besoin, puis valide d'un clic."
+		},
+		{
+			"type": "p",
+			"text": "Ce que l'assistant ne fait jamais seul :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**envoyer** une relance au client sans validation ;",
+				"**juger** qu'un document est conforme ou lisible ;",
+				"**décider** de reporter une date ou de lancer le travail sans le dossier complet."
+			]
+		},
+		{
+			"type": "p",
+			"text": "La règle tient en une phrase : « Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez. » Une pièce remise en main propre ou par courrier doit toujours être cochée par quelqu'un."
+		},
+		{
+			"type": "illus",
+			"name": "ia-prepare"
+		},
+		{
+			"type": "h2",
+			"text": "Les 4 erreurs à éviter",
+			"id": "erreurs-a-eviter"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Redemander une pièce déjà reçue**, parce que sa réception n'a pas été notée.",
+				"**Relancer à deux** : le commercial et l'assistante écrivent au client le même jour.",
+				"**Envoyer une liste vague** comme « les documents habituels » au lieu de nommer chaque pièce.",
+				"**Lancer le travail sans décision claire**, puis courir après la pièce manquante pendant la prestation."
+			]
+		},
+		{
+			"type": "h2",
+			"text": "Par où commencer",
+			"id": "par-ou-commencer"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"Reprenez les trois derniers dossiers qui ont bloqué et notez la pièce qui manquait.",
+				"Écrivez la liste des pièces pour ce type de dossier.",
+				"Fixez le calendrier J+3, J+7, J+10 et nommez un responsable par dossier."
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Mettez la date limite dans l'objet de la demande initiale. Le client la retrouve en cherchant dans sa boîte mail, et votre première relance peut y renvoyer."
+		},
+		{
+			"type": "p",
+			"text": "Pour les relances qui suivent un devis, le guide [relance de devis sans réponse](/guides/relance-devis-sans-reponse) reprend la même logique. Pour le suivi des stagiaires, voyez la page [organismes de formation](/guides/organismes-de-formation). Le [diagnostic](/diagnostic) en ligne vous montre ensuite où vos outils se parlent, et où ils ne se parlent pas."
+		}
+	],
+	"faq": [
+		{
+			"q": "Combien de relances avant d'appeler le client ?",
+			"a": "Dans la méthode proposée, deux relances écrites à J+3 et J+7, puis un message court et un appel à J+10. Adaptez les écarts à vos délais de démarrage, mais gardez le même calendrier pour toute l'équipe."
+		},
+		{
+			"q": "Faut-il relancer par e-mail ou par WhatsApp ?",
+			"a": "L'e-mail convient aux premières relances, parce que le client peut y répondre avec les pièces jointes. Le message court par SMS ou WhatsApp sert à fixer l'appel, si le client a accepté d'être contacté sur ce canal."
+		},
+		{
+			"q": "Que faire si le client envoie une pièce illisible ou incomplète ?",
+			"a": "Passez la pièce au statut « à refaire » dans la liste et dites précisément ce qui ne va pas dans la relance suivante. Une personne de l'équipe juge la pièce, jamais l'assistant seul."
+		},
+		{
+			"q": "Comment éviter que deux personnes relancent le même client ?",
+			"a": "Nommez un responsable par dossier et notez la date de la dernière relance au même endroit que la liste des pièces. Si quelqu'un d'autre reçoit une pièce, il la coche dans ce dossier au lieu de répondre seul."
+		}
+	],
+	"cta": {
+		"h2": "Où se perdent vos pièces manquantes ?",
+		"text": "Si chaque dossier oblige à fouiller la messagerie, le tableau et l'agenda pour savoir ce qui manque, le problème vient de la façon dont l'information circule entre vos outils. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, puis on en parle trente minutes en visio. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
