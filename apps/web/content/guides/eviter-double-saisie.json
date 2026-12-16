@@ -1,0 +1,266 @@
+{
+	"slug": "eviter-double-saisie",
+	"title": "Éviter la double saisie : 4 façons de relier vos outils",
+	"description": "Éviter la double saisie sans changer de logiciel : repérer chaque ressaisie en 3 étapes, puis 4 façons de relier vos outils, avec leurs limites.",
+	"h1": "Éviter la double saisie : repérer les ressaisies et relier vos outils sans en changer",
+	"intro": [
+		"Un nouveau client appelle. Son nom et son adresse sont saisis dans le fichier clients, puis recopiés dans le devis, dans la facture et dans l'agenda de l'équipe. Quatre saisies pour une seule information, et autant d'occasions de se tromper.",
+		"Pour éviter la double saisie, la première idée est souvent de changer de logiciel. Ce guide propose une autre voie : repérer précisément où l'information est recopiée, puis relier les outils que vous avez déjà, en connaissant les limites de chaque solution."
+	],
+	"summary": [
+		"**Repérez d'abord** : une carte de vos outils montre chaque information saisie deux fois ou plus.",
+		"**Gardez vos logiciels** : changer d'outil déplace souvent la ressaisie au lieu de la supprimer.",
+		"**Reliez par étapes** : quatre façons existent, chacune avec sa limite, à choisir selon vos outils."
+	],
+	"promise": "Une méthode en 3 étapes pour repérer vos ressaisies et 4 façons de relier vos outils existants, avec les limites de chacune.",
+	"published": "2026-12-17",
+	"updated": "2026-12-17",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 5,
+	"heroIllus": "outils-relies",
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "D'où vient la double saisie",
+			"id": "d-ou-vient-la-double-saisie"
+		},
+		{
+			"type": "p",
+			"text": "Chaque outil a été choisi pour une tâche précise : le logiciel de devis pour chiffrer, la messagerie pour échanger, l'agenda pour planifier les interventions. Pris un par un, ils font bien leur travail. Le problème apparaît entre eux, parce qu'aucun ne transmet ses informations au suivant."
+		},
+		{
+			"type": "p",
+			"text": "Votre équipe fait alors le lien à la main. Elle copie un nom depuis un mail, retape un montant du devis dans la facture, reporte une date dans l'agenda. Ce travail ne figure sur aucun tableau de bord, et pourtant il occupe une partie des journées."
+		},
+		{
+			"type": "p",
+			"text": "Les erreurs suivent le même chemin : une adresse corrigée dans le fichier clients reste fausse sur la facture, un rendez-vous déplacé n'est pas reporté. Plus une information est recopiée, plus elle a de chances de diverger d'un fichier à l'autre."
+		},
+		{
+			"type": "exergue",
+			"text": "Plus une information est recopiée, plus elle a de chances de diverger d'un fichier à l'autre."
+		},
+		{
+			"type": "h2",
+			"text": "Repérer les ressaisies en 3 étapes",
+			"id": "reperer-les-ressaisies-en-3-etapes"
+		},
+		{
+			"type": "p",
+			"text": "Avant de relier quoi que ce soit, il faut savoir ce qui est recopié, par qui et à quel moment. Une cartographie simple suffit, sur une feuille ou dans un tableur."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Listez vos outils** : fichier clients, logiciel de devis et factures, messagerie, agenda, tableurs, sans oublier les cahiers et les post-it.",
+				"**Suivez une demande de bout en bout**, du premier appel au paiement, et notez chaque information saisie et l'outil où elle l'est.",
+				"**Comptez les saisies par information** : celles qui apparaissent deux fois ou plus sont vos ressaisies, à classer selon leur fréquence."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Prenons, à titre d'exemple hypothétique, une entreprise de quinze salariés qui suit ses clients dans un tableur, fait ses devis et factures dans un logiciel dédié et planifie dans un agenda partagé. En suivant une demande, elle retrouve le nom du client dans trois outils et le montant du devis dans deux."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Carte des ressaisies d'une demande",
+			"etiquette": "Du premier appel au paiement",
+			"lignes": [
+				{
+					"nom": "Nom et adresse du client",
+					"detail": "Tableur, devis, facture",
+					"montant": "3 saisies",
+					"statut": "À relier en premier",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Montant du devis",
+					"detail": "Logiciel de devis, facture",
+					"montant": "2 saisies",
+					"statut": "À relier",
+					"ton": "attente"
+				},
+				{
+					"nom": "Date d'intervention",
+					"detail": "Mail, agenda partagé",
+					"montant": "2 saisies",
+					"statut": "À relier",
+					"ton": "attente"
+				},
+				{
+					"nom": "Téléphone du client",
+					"detail": "Tableur, agenda partagé",
+					"montant": "2 saisies",
+					"statut": "À relier",
+					"ton": "attente"
+				},
+				{
+					"nom": "Paiement reçu",
+					"detail": "Relevé bancaire",
+					"montant": "1 saisie",
+					"statut": "Une seule saisie",
+					"ton": "ok"
+				}
+			],
+			"pied": {
+				"libelle": "Informations en double",
+				"valeur": "4 sur 5"
+			}
+		},
+		{
+			"type": "p",
+			"text": "Cette carte donne aussi l'ordre de travail. L'information recopiée le plus souvent, par le plus de personnes, est celle à relier en premier."
+		},
+		{
+			"type": "h2",
+			"text": "L'erreur de changer de logiciel",
+			"id": "l-erreur-de-changer-de-logiciel"
+		},
+		{
+			"type": "p",
+			"text": "Face à la double saisie, la tentation est de chercher un logiciel unique qui ferait tout. Le projet est lourd : reprise des données, formation de l'équipe, nouvelles habitudes, et une période où l'ancien et le nouvel outil tournent en parallèle, ce qui ajoute de la saisie au lieu d'en retirer."
+		},
+		{
+			"type": "p",
+			"text": "Un logiciel unique couvre aussi rarement tous les métiers de l'entreprise. Il reste souvent un tableur, une messagerie ou un outil métier à côté, et la ressaisie revient par cette porte."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**La double saisie naît entre les outils.** Les relier supprime la ressaisie et laisse à chacun le logiciel qu'il maîtrise."
+		},
+		{
+			"type": "p",
+			"text": "Si vous envisagez malgré tout un nouvel outil, le guide [CRM pour PME](/guides/crm-pme) liste les questions à vous poser avant d'acheter."
+		},
+		{
+			"type": "illus",
+			"name": "tableau-suivi"
+		},
+		{
+			"type": "h2",
+			"text": "4 façons de relier vos outils existants",
+			"id": "4-facons-de-relier-vos-outils-existants"
+		},
+		{
+			"type": "p",
+			"text": "Il existe quatre façons de faire circuler l'information sans changer de logiciel. Aucune n'est parfaite : chacune a sa limite, et le bon choix dépend de vos outils et du volume à traiter."
+		},
+		{
+			"type": "h3",
+			"text": "1. Les connexions intégrées aux logiciels"
+		},
+		{
+			"type": "p",
+			"text": "Certains logiciels proposent une connexion toute prête avec d'autres, par exemple entre un logiciel de devis et un outil de comptabilité. Elle s'active dans les paramètres, en général sans développement."
+		},
+		{
+			"type": "p",
+			"text": "**Limite** : la connexion relie deux outils précis, dans un sens choisi par l'éditeur. Si votre agenda ou votre tableur n'est pas dans la liste, il reste en dehors."
+		},
+		{
+			"type": "h3",
+			"text": "2. Les imports et exports de fichiers"
+		},
+		{
+			"type": "p",
+			"text": "La plupart des logiciels savent exporter et importer des fichiers au format CSV. Une fois par semaine, par exemple, on exporte les nouveaux clients du tableur et on les importe dans le logiciel de factures."
+		},
+		{
+			"type": "p",
+			"text": "**Limite** : le transfert reste manuel et décalé dans le temps. Entre deux imports, les fichiers divergent, et une colonne mal placée peut créer des doublons."
+		},
+		{
+			"type": "h3",
+			"text": "3. Un outil d'automatisation entre vos logiciels"
+		},
+		{
+			"type": "p",
+			"text": "Des outils comme Zapier, Make ou n8n déclenchent une action dans un logiciel quand un événement survient dans un autre. Un devis signé peut ainsi créer un rendez-vous dans l'agenda."
+		},
+		{
+			"type": "p",
+			"text": "**Limite** : chaque scénario doit être conçu, testé puis surveillé. Si un logiciel change, le scénario peut s'arrêter sans prévenir, et il faut quelqu'un pour le voir et le réparer."
+		},
+		{
+			"type": "h3",
+			"text": "4. Une fiche client centrale"
+		},
+		{
+			"type": "p",
+			"text": "Toutes les informations d'un client arrivent sur une seule fiche, qui alimente ensuite le devis, la facture et l'agenda. On saisit une fois, à un endroit, et les autres outils lisent cette fiche."
+		},
+		{
+			"type": "p",
+			"text": "**Limite** : il faut décider quelle information fait foi et dans quel outil, et la mise en place prend du temps. C'est ce que je fais au quotidien : [relier vos outils sans en changer](/) autour de cette fiche, en un mois environ."
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Commencez par une seule ressaisie, la plus fréquente de votre carte. Une connexion qui tourne sans erreur pendant quelques semaines vaut mieux que dix scénarios fragiles."
+		},
+		{
+			"type": "illus",
+			"name": "ia-prepare"
+		},
+		{
+			"type": "h2",
+			"text": "Ce que l'assistant prépare, ce que vous validez",
+			"id": "ce-que-l-assistant-prepare"
+		},
+		{
+			"type": "p",
+			"text": "Une fois les outils reliés, un assistant IA peut préparer le travail qui suit la saisie : le brouillon de devis à partir de la fiche, la relance d'une facture en retard, le tri des mails entrants vers la bonne fiche client."
+		},
+		{
+			"type": "p",
+			"text": "Il ne décide rien seul. Aucun document ne part chez un client sans votre validation, et l'assistant ne remplace personne dans l'équipe : il retire la recopie et laisse les décisions aux personnes."
+		},
+		{
+			"type": "p",
+			"text": "La règle tient en une phrase : « Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez. »"
+		},
+		{
+			"type": "h2",
+			"text": "Par où commencer cette semaine",
+			"id": "par-ou-commencer"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"Suivez une demande récente, du premier appel au paiement, et notez chaque saisie.",
+				"Entourez les informations saisies deux fois ou plus et notez qui les recopie.",
+				"Choisissez celle qui revient le plus souvent et regardez si vos logiciels proposent déjà une connexion pour elle."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Pour les devis et les factures, le guide [logiciel de devis et factures pour PME](/guides/logiciel-devis-facture-pme) aide à vérifier ce que votre outil sait échanger. Le [diagnostic](/diagnostic) en ligne dessine ensuite la carte de vos outils et montre ceux qui ne se parlent pas."
+		}
+	],
+	"faq": [
+		{
+			"q": "Qu'appelle-t-on double saisie ?",
+			"a": "C'est le fait de saisir la même information dans plusieurs outils : un nom de client dans le fichier clients puis dans le devis, un montant dans le devis puis dans la facture. Chaque saisie en plus prend du temps et peut introduire une erreur."
+		},
+		{
+			"q": "Faut-il un développeur pour relier ses outils ?",
+			"a": "Pas toujours. Les connexions intégrées et les imports de fichiers se règlent dans les paramètres des logiciels. Les outils d'automatisation et la fiche client centrale demandent plus de conception, et quelqu'un pour les surveiller dans la durée."
+		},
+		{
+			"q": "Tous mes logiciels peuvent-ils être reliés ?",
+			"a": "Cela dépend de ce qu'ils permettent d'échanger : connexion intégrée, export de fichiers ou interface de programmation (API). Un logiciel qui n'offre rien de tout cela reste difficile à relier, et c'est un point à vérifier dès la cartographie."
+		},
+		{
+			"q": "Combien coûte la mise en place ?",
+			"a": "Le coût dépend du nombre d'outils et des ressaisies à supprimer. Le [diagnostic](/diagnostic) gratuit permet d'en parler sur une base concrète, lors d'un appel."
+		}
+	],
+	"cta": {
+		"h2": "Où vos informations se recopient-elles ?",
+		"text": "Si chaque nouveau client demande d'ouvrir trois ou quatre outils, le [diagnostic gratuit](/diagnostic) vous montre en trois minutes lesquels ne se parlent pas. On en parle ensuite trente minutes en visio, et vous repartez avec un plan : ce qu'on relie en premier, que vous travailliez avec moi ou non.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
