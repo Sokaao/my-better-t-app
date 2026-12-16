@@ -106,6 +106,17 @@
 .villes:hover .rail {
 	animation-play-state: paused;
 }
+.villes:focus-within .rail {
+	animation-play-state: paused;
+}
+/* Carte prise au clavier : le rail revient au début (Nîmes est la première carte) et le fondu des bords disparaît, pour que la carte reste lisible. */
+.villes:has(a:focus-visible) {
+	-webkit-mask-image: none;
+	mask-image: none;
+}
+.villes:has(a:focus-visible) .rail {
+	animation: none;
+}
 .rail ul {
 	display: flex;
 	gap: 20px;
@@ -130,7 +141,7 @@
 	width: 280px;
 	height: 187px;
 	object-fit: cover;
-	border-radius: 20px;
+	border-radius: var(--r-card);
 	box-shadow: 0 18px 40px -26px rgb(15 23 42 / 0.45);
 }
 .ville figcaption {
@@ -157,6 +168,31 @@
 		width: 220px;
 		height: 147px;
 	}
+}
+.carteLien {
+	display: block;
+	color: inherit;
+	text-decoration: none;
+	border-radius: var(--r-card);
+}
+.carteLien:focus-visible {
+	outline: 3px solid var(--orange-text);
+	outline-offset: 4px;
+}
+.ville figcaption .voirPage {
+	display: block;
+	margin-top: 4px;
+	font-weight: 600;
+	color: var(--orange-text);
+	text-decoration: underline;
+}
+.lienNimes {
+	display: inline-flex;
+	align-items: center;
+	min-height: 44px;
+	margin-top: 12px;
+	color: var(--orange-text);
+	font-weight: 600;
 }
 .credits {
 	margin-top: 18px;

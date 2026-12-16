@@ -5,7 +5,7 @@ const siteUrl = "https://www.mysynapsis.fr";
 
 // Pages du nouveau site (refonte 2026). Les anciennes pages (/offres, /methode, /deroulement) redirigent vers l'accueil.
 export default function sitemap(): MetadataRoute.Sitemap {
-	const routes = ["", "/diagnostic", "/rendez-vous", "/zone-intervention", "/guides/organismes-de-formation", "/guides", "/mentions-legales", "/politique-confidentialite"];
+	const routes = ["", "/diagnostic", "/rendez-vous", "/zone-intervention", "/automatisation-pme-nimes", "/guides/organismes-de-formation", "/guides", "/mentions-legales", "/politique-confidentialite"];
 
 	const priorities: Record<string, number> = {
 		"": 1,
@@ -13,11 +13,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		"/rendez-vous": 0.9,
 		"/guides/organismes-de-formation": 0.7,
 		"/zone-intervention": 0.6,
+		"/automatisation-pme-nimes": 0.8,
 	};
 
 	const pages: MetadataRoute.Sitemap = routes.map((route) => ({
 		url: `${siteUrl}${route}`,
-		lastModified: new Date(),
 		changeFrequency: route === "" ? "weekly" : "monthly",
 		priority: priorities[route] ?? 0.3,
 	}));

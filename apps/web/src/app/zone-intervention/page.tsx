@@ -8,7 +8,7 @@ import JsonLd from "@/components/seo/JsonLd";
 import { breadcrumbLd, faqPageLd, graph } from "@/components/seo/schemas";
 
 // Page Zone d'intervention (SEO local). Contenu validé par Fred le 11/11/2026 ; repositionnée sur « agence IA Nîmes » le 17/11/2026 avec l'accord de Fred (mot « agence » autorisé ici, en précisant qu'il y a un seul interlocuteur).
-const title = "Agence IA Nîmes : automatisation pour PME | Synapsis";
+const title = "Zone d'intervention : PME du Gard, de l'Hérault et de Provence";
 const description =
 	"Agence IA et automatisation près de Nîmes, un seul interlocuteur. Sur place jusqu'à 2 h de route, en visio partout en France. Pour les PME de 5 à 49 salariés.";
 
@@ -29,6 +29,31 @@ const FAQ = [
 	{ q: "Combien de temps faut-il pour que tout fonctionne ?", a: "Comptez environ un mois entre l'audit et un système qui tourne, sans changer d'outils. Le calendrier exact est fixé avec vous pendant l'audit." },
 ];
 
+// Carte d'une ville du carrousel. Nîmes mène à sa page ; la copie du rail (decoratif) reste hors du parcours clavier.
+function CarteVille({ v, decoratif }: { v: (typeof VILLES)[number]; decoratif: boolean }) {
+	const figure = (
+		<figure>
+			<img src={`/images/villes/${v.slug}.webp`} alt={decoratif ? "" : v.ville} width={560} height={374} loading="lazy" decoding="async" />
+			<figcaption>
+				<b>{v.ville}</b>
+				<span>{v.dep}</span>
+				{v.slug === "nimes" && <span className={s.voirPage}>Voir la page Nîmes</span>}
+			</figcaption>
+		</figure>
+	);
+	return (
+		<li className={s.ville}>
+			{v.slug === "nimes" ? (
+				<Link href="/automatisation-pme-nimes" className={s.carteLien} tabIndex={decoratif ? -1 : undefined}>
+					{figure}
+				</Link>
+			) : (
+				figure
+			)}
+		</li>
+	);
+}
+
 export default function ZoneInterventionPage() {
 	return (
 		<Shell>
@@ -36,7 +61,7 @@ export default function ZoneInterventionPage() {
 			<section className="hero">
 				<div className="wrap">
 					<p className="eyebrow">Nîmes, le Gard et tout le Sud</p>
-					<h1 className="h1">Agence IA et automatisation pour PME à Nîmes et dans tout le Sud.</h1>
+					<h1 className="h1">Agence IA et automatisation pour les PME du Gard, de l'Hérault et de Provence.</h1>
 					<p className="sub">
 						Vos outils ne se parlent pas, et votre équipe recopie les mêmes informations d'un logiciel à l'autre ? Je les relie, sans vous en faire changer, et un assistant IA prépare le travail à votre place. Basé près de Nîmes, je viens dans vos locaux jusqu'à 2 heures de route, et je travaille en visio avec les PME de toute la France.
 					</p>
@@ -47,26 +72,17 @@ export default function ZoneInterventionPage() {
 						<div className={s.rail}>
 							<ul>
 								{VILLES.map((v) => (
-									<li key={v.slug} className={s.ville}>
-										<figure>
-											<img src={`/images/villes/${v.slug}.webp`} alt={v.ville} width={560} height={374} loading="lazy" decoding="async" />
-											<figcaption><b>{v.ville}</b><span>{v.dep}</span></figcaption>
-										</figure>
-									</li>
+									<CarteVille key={v.slug} v={v} decoratif={false} />
 								))}
 							</ul>
 							<ul aria-hidden="true">
 								{VILLES.map((v) => (
-									<li key={v.slug} className={s.ville}>
-										<figure>
-											<img src={`/images/villes/${v.slug}.webp`} alt="" width={560} height={374} loading="lazy" decoding="async" />
-											<figcaption><b>{v.ville}</b><span>{v.dep}</span></figcaption>
-										</figure>
-									</li>
+									<CarteVille key={v.slug} v={v} decoratif />
 								))}
 							</ul>
 						</div>
 					</div>
+					<Link href="/automatisation-pme-nimes" className={s.lienNimes}>Automatisation pour les PME de Nîmes</Link>
 					<details className={s.credits}>
 						<summary>Crédits photos</summary>
 						<ul>

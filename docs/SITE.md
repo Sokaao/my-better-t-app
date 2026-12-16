@@ -64,6 +64,7 @@ Nouvel habillage = composant `Shell` (`components/site2026/Shell.tsx`), en-tête
 | `/diagnostic` | Diagnostic en ligne, qui mène à la réservation de l'audit | Nouveau style, sans navigation (le logo ramène à l'accueil) |
 | `/rendez-vous` | Réservation de l'audit gratuit de 30 min, calendrier Cal.com intégré | Nouvel habillage |
 | `/zone-intervention` | Page locale : Nîmes, Montpellier, le Sud | Nouvel habillage |
+| `/automatisation-pme-nimes` | Page locale « ville » (15/12/2026) : chiffres INSEE, tâches par métier, déplacement, FAQ. Gabarit `ArticleGuide`, contenu en TypeScript dans `app/automatisation-pme-nimes/content.ts` (hors `content/guides/` : absente de `/guides` et des catégories). Fil d'Ariane Accueil > Zone d'intervention ; la carte de Nîmes de `/zone-intervention` y mène | Nouvel habillage |
 | `/guides`, `/guides/[slug]` | Rubrique de guides (règles en section 6), une image de partage par article | Nouvel habillage |
 | `/guides/organismes-de-formation` | Page métier (gabarit `components/site2026/niche/NichePage.tsx`), avec un cas réel volontairement flou en attendant l'accord du client ; fil d'Ariane vers `/guides` | Nouvel habillage |
 | Page 404 | `app/not-found.tsx` | Nouvel habillage |
@@ -76,6 +77,8 @@ Nouvel habillage = composant `Shell` (`components/site2026/Shell.tsx`), en-tête
 | `/methode`, `/offres`, `/deroulement`, `/archive-accueil`, `/archive-accueil-v2` | Pages de l'ancien site | Redirection permanente vers `/` ; code encore présent |
 
 Les redirections sont dans `apps/web/next.config.ts`.
+
+Le composant `components/site2026/guides/ArticleGuide.tsx` porte le rendu complet d'un article : `/guides/[slug]` et les pages locales (`/automatisation-pme-nimes`) l'appellent avec un `Guide`, un fil d'Ariane (`trail`), un schéma (`article` ou `page`), et au besoin sans temps de lecture ni libellé de sommaire par défaut.
 
 ### Accueil
 
