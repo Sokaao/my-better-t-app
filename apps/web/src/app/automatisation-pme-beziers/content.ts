@@ -16,12 +16,12 @@ export const BEZIERS: Guide = {
 	updated: "2026-12-16",
 	readingMinutes: 4,
 	hero: {
-		src: "/images/villes/beziers-arenes-hero.webp",
-		alt: "Façade des arènes de Béziers, en briques rouges et pierre, avec ses grandes arcades",
-		width: 2072,
-		height: 1381,
-		credit: "Photo : Vpe, Wikimedia Commons, domaine public",
-		creditUrl: "https://commons.wikimedia.org/wiki/File:Ar%C3%A8nes_de_B%C3%A9ziers.JPG",
+		src: "/images/villes/beziers-cathedrale-orb-hero.webp",
+		alt: "Le Pont-Vieux de Béziers et ses arches de pierre se reflétant dans l'Orb, avec la cathédrale Saint-Nazaire sur la colline",
+		width: 2240,
+		height: 1493,
+		credit: "Photo : Christian Ferrer, Wikimedia Commons, CC BY-SA 4.0",
+		creditUrl: "https://commons.wikimedia.org/wiki/File:Pont_Vieux_et_Cath%C3%A9drale_Saint-Nazaire_de_B%C3%A9ziers_cf01.jpg",
 	},
 	audience: "Pour les dirigeants de PME biterroises",
 	summary: [
