@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Route } from "next";
 import Link from "next/link";
 import Shell from "@/components/site2026/Shell";
 import s from "./zone.module.css";
@@ -29,22 +29,36 @@ const FAQ = [
 	{ q: "Combien de temps faut-il pour que tout fonctionne ?", a: "Comptez environ un mois entre l'audit et un système qui tourne, sans changer d'outils. Le calendrier exact est fixé avec vous pendant l'audit." },
 ];
 
-// Carte d'une ville du carrousel. Nîmes mène à sa page ; la copie du rail (decoratif) reste hors du parcours clavier.
+// Villes qui ont leur page locale (slug de villes.ts -> adresse).
+const PAGES_VILLES: Record<string, Route> = {
+	nimes: "/automatisation-pme-nimes",
+	montpellier: "/automatisation-pme-montpellier",
+	avignon: "/automatisation-pme-avignon",
+	marseille: "/automatisation-pme-marseille",
+	"aix-en-provence": "/automatisation-pme-aix-en-provence",
+	beziers: "/automatisation-pme-beziers",
+};
+
+// « de Nîmes », « d'Avignon » : élision devant une voyelle.
+const deVille = (ville: string) => (/^[AEIOUÂÉ]/.test(ville) ? `d'${ville}` : `de ${ville}`);
+
+// Carte d'une ville du carrousel. Les villes qui ont leur page y mènent ; la copie du rail (decoratif) reste hors du parcours clavier.
 function CarteVille({ v, decoratif }: { v: (typeof VILLES)[number]; decoratif: boolean }) {
+	const page = PAGES_VILLES[v.slug];
 	const figure = (
 		<figure>
 			<img src={`/images/villes/${v.slug}.webp`} alt={decoratif ? "" : v.ville} width={560} height={374} loading="lazy" decoding="async" />
 			<figcaption>
 				<b>{v.ville}</b>
 				<span>{v.dep}</span>
-				{v.slug === "nimes" && <span className={s.voirPage}>Voir la page Nîmes</span>}
+				{page && <span className={s.voirPage}>Voir la page {deVille(v.ville)}</span>}
 			</figcaption>
 		</figure>
 	);
 	return (
 		<li className={s.ville}>
-			{v.slug === "nimes" ? (
-				<Link href="/automatisation-pme-nimes" className={s.carteLien} tabIndex={decoratif ? -1 : undefined}>
+			{page ? (
+				<Link href={page} className={s.carteLien} tabIndex={decoratif ? -1 : undefined}>
 					{figure}
 				</Link>
 			) : (
@@ -82,7 +96,13 @@ export default function ZoneInterventionPage() {
 							</ul>
 						</div>
 					</div>
-					<Link href="/automatisation-pme-nimes" className={s.lienNimes}>Automatisation pour les PME de Nîmes</Link>
+					<ul className={s.liensVilles} aria-label="Pages locales">
+						{VILLES.filter((v) => PAGES_VILLES[v.slug]).map((v) => (
+							<li key={v.slug}>
+								<Link href={PAGES_VILLES[v.slug]} className={s.lienVille}>Automatisation pour les PME {deVille(v.ville)}</Link>
+							</li>
+						))}
+					</ul>
 					<details className={s.credits}>
 						<summary>Crédits photos</summary>
 						<ul>

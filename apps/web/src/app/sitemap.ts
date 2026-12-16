@@ -5,7 +5,7 @@ const siteUrl = "https://www.mysynapsis.fr";
 
 // Pages du nouveau site (refonte 2026). Les anciennes pages (/offres, /methode, /deroulement) redirigent vers l'accueil.
 export default function sitemap(): MetadataRoute.Sitemap {
-	const routes = ["", "/diagnostic", "/rendez-vous", "/zone-intervention", "/automatisation-pme-nimes", "/guides/organismes-de-formation", "/guides", "/mentions-legales", "/politique-confidentialite"];
+	const routes = ["", "/diagnostic", "/rendez-vous", "/zone-intervention", "/automatisation-pme-nimes", "/automatisation-pme-montpellier", "/automatisation-pme-avignon", "/automatisation-pme-marseille", "/automatisation-pme-aix-en-provence", "/automatisation-pme-beziers", "/guides/organismes-de-formation", "/guides", "/mentions-legales", "/politique-confidentialite"];
 
 	const priorities: Record<string, number> = {
 		"": 1,
@@ -14,6 +14,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
 		"/guides/organismes-de-formation": 0.7,
 		"/zone-intervention": 0.6,
 		"/automatisation-pme-nimes": 0.8,
+		"/automatisation-pme-montpellier": 0.8,
+		"/automatisation-pme-avignon": 0.8,
+		"/automatisation-pme-marseille": 0.8,
+		"/automatisation-pme-aix-en-provence": 0.8,
+		"/automatisation-pme-beziers": 0.8,
 	};
 
 	const pages: MetadataRoute.Sitemap = routes.map((route) => ({

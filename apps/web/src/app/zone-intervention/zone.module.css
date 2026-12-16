@@ -186,11 +186,19 @@
 	color: var(--orange-text);
 	text-decoration: underline;
 }
-.lienNimes {
+.liensVilles {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px 24px;
+	margin: 12px 0 0;
+	padding: 0;
+	list-style: none;
+	text-align: left;
+}
+.lienVille {
 	display: inline-flex;
 	align-items: center;
 	min-height: 44px;
-	margin-top: 12px;
 	color: var(--orange-text);
 	font-weight: 600;
 }
