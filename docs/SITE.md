@@ -56,7 +56,7 @@ Ce document fait foi. Toute nouvelle décision y est reportée à sa place (on r
 
 ## 3. Pages du site
 
-Nouvel habillage = composant `Shell` (`components/site2026/Shell.tsx`), en-tête : logo, entrée de menu « Guides » (lien mobile masqué sur ordinateur, page courante signalée), bouton unique ; puis pied de page.
+Nouvel habillage = composant `Shell` (`components/site2026/Shell.tsx`), en-tête : logo, entrée de menu « Guides » (lien mobile masqué sur ordinateur, page courante signalée), bouton unique ; puis pied de page. `Shell` accepte `hideCta` (défaut `false`), transmis à `Header`, qui masque alors le bouton : utilisé par `/merci-signature`, où le client vient de signer.
 
 | Route | Rôle | État |
 |---|---|---|
@@ -64,11 +64,17 @@ Nouvel habillage = composant `Shell` (`components/site2026/Shell.tsx`), en-tête
 | `/diagnostic` | Diagnostic en ligne, qui mène à la réservation de l'audit | Nouveau style, sans navigation (le logo ramène à l'accueil) |
 | `/rendez-vous` | Réservation de l'audit gratuit de 30 min, calendrier Cal.com intégré | Nouvel habillage |
 | `/zone-intervention` | Page locale : Nîmes, Montpellier, le Sud | Nouvel habillage |
+| `/automatisation-pme-nimes` | Page locale « ville » (15/12/2026) : chiffres INSEE, tâches par métier, déplacement, FAQ. Gabarit `ArticleGuide`, contenu en TypeScript dans `app/automatisation-pme-nimes/content.ts` (hors `content/guides/` : absente de `/guides` et des catégories). Fil d'Ariane Accueil > Zone d'intervention ; la carte de Nîmes de `/zone-intervention` y mène | Nouvel habillage |
+| `/automatisation-pme-montpellier` | Page locale « ville » (16/12/2026), même gabarit que Nîmes : chiffres INSEE propres à la ville, quatre métiers choisis selon son profil, distance depuis Nîmes, FAQ de 5 questions. Contenu dans `app/automatisation-pme-montpellier/content.ts` (hors `content/guides/`). La carte de la ville de `/zone-intervention` y mène | Nouvel habillage |
+| `/automatisation-pme-avignon` | Page locale « ville » (16/12/2026), même gabarit que Nîmes : chiffres INSEE propres à la ville, quatre métiers choisis selon son profil, distance depuis Nîmes, FAQ de 5 questions. Contenu dans `app/automatisation-pme-avignon/content.ts` (hors `content/guides/`). La carte de la ville de `/zone-intervention` y mène | Nouvel habillage |
+| `/automatisation-pme-marseille` | Page locale « ville » (16/12/2026), même gabarit que Nîmes : chiffres INSEE propres à la ville, quatre métiers choisis selon son profil, distance depuis Nîmes, FAQ de 5 questions. Contenu dans `app/automatisation-pme-marseille/content.ts` (hors `content/guides/`). La carte de la ville de `/zone-intervention` y mène | Nouvel habillage |
+| `/automatisation-pme-aix-en-provence` | Page locale « ville » (16/12/2026), même gabarit que Nîmes : chiffres INSEE propres à la ville, quatre métiers choisis selon son profil, distance depuis Nîmes, FAQ de 5 questions. Contenu dans `app/automatisation-pme-aix-en-provence/content.ts` (hors `content/guides/`). La carte de la ville de `/zone-intervention` y mène | Nouvel habillage |
+| `/automatisation-pme-beziers` | Page locale « ville » (16/12/2026), même gabarit que Nîmes : chiffres INSEE propres à la ville, quatre métiers choisis selon son profil, distance depuis Nîmes, FAQ de 5 questions. Contenu dans `app/automatisation-pme-beziers/content.ts` (hors `content/guides/`). La carte de la ville de `/zone-intervention` y mène | Nouvel habillage |
 | `/guides`, `/guides/[slug]` | Rubrique de guides (règles en section 6), une image de partage par article | Nouvel habillage |
 | `/guides/organismes-de-formation` | Page métier (gabarit `components/site2026/niche/NichePage.tsx`), avec un cas réel volontairement flou en attendant l'accord du client ; fil d'Ariane vers `/guides` | Nouvel habillage |
 | Page 404 | `app/not-found.tsx` | Nouvel habillage |
 | `/mentions-legales`, `/politique-confidentialite` | Pages légales | Ancien habillage (`components/site-nav`, `site-footer`) |
-| `/merci-signature` | Page après signature d'un devis, hors index et hors sitemap | Ancien habillage (`components/site/SiteNavV2`, `SiteFooter`, `styles/site.module.css`) |
+| `/merci-signature` | Page après signature d'un devis, hors index et hors sitemap | Nouvel habillage (`<Shell hideCta>`, CSS module `merci-signature.module.css`) |
 | `/carte` | Carte de contact statique (`public/carte`) et vCard | À garder tel quel |
 | `/privacy-policy-tracker-app`, `/terms-of-service-tracker` | Pages légales d'une application tierce | Habillage minimal, à garder tel quel |
 | `/admin/**`, `/onboarding/**`, `/onboarding-celofat` | Anciens outils de travail | Redirection temporaire vers `/` depuis le 05/11/2026 ; code encore présent |
@@ -76,6 +82,8 @@ Nouvel habillage = composant `Shell` (`components/site2026/Shell.tsx`), en-tête
 | `/methode`, `/offres`, `/deroulement`, `/archive-accueil`, `/archive-accueil-v2` | Pages de l'ancien site | Redirection permanente vers `/` ; code encore présent |
 
 Les redirections sont dans `apps/web/next.config.ts`.
+
+Le composant `components/site2026/guides/ArticleGuide.tsx` porte le rendu complet d'un article : `/guides/[slug]` et les pages locales (`/automatisation-pme-nimes`) l'appellent avec un `Guide`, un fil d'Ariane (`trail`), un schéma (`article` ou `page`), et au besoin sans temps de lecture ni libellé de sommaire par défaut.
 
 ### Accueil
 
@@ -259,6 +267,6 @@ Pages utilisables dans un guide (`/methode`, `/deroulement` et les archives redi
 - **Mascotte** : en attente. Aucune mascotte dans le code.
 - **Voix de la vidéo** : la phrase « Moi, c'est Frédéric » est dite par une voix de synthèse. À remplacer par la voix de Fred ou à reformuler.
 - **Icône d'onglet** (`app/icon.png`, `app/favicon.ico`) : encore l'ancien symbole fin sur carré gris. À refaire avec le logo épaissi.
-- **Pages légales et `/merci-signature`** : à passer sur le nouvel habillage. Ensuite, supprimer `components/site/SiteNavV2`, `SiteFooter` et `styles/site.module.css` s'ils ne servent plus.
+- **Pages légales** : à passer sur le nouvel habillage (`/merci-signature` l'est depuis le 10/12/2026). Ensuite, supprimer `components/site/SiteNavV2`, `SiteFooter` et `styles/site.module.css` s'ils ne servent plus.
 - **Code de l'ancien site** : les pages redirigées (`/methode`, `/offres`, `/deroulement`, `/archive-accueil*`) et l'ancien formulaire de diagnostic (`components/diagnostic/diagnostic-form.tsx`, `app/diagnostic/actions.ts`, `lib/leads.ts`) sont encore présents.
 - **Code de `/admin` et `/onboarding`** : sa suppression reste à décider.

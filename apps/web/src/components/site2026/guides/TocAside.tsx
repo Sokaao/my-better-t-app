@@ -6,7 +6,7 @@ import s from "./guide.module.css";
 export type TocItem = { id: string; label: string };
 
 // Sommaire latéral (ordinateur) : met en avant la section en cours de lecture.
-export default function TocAside({ items }: { items: TocItem[] }) {
+export default function TocAside({ items, libelle = "Dans ce guide" }: { items: TocItem[]; libelle?: string }) {
 	const [active, setActive] = useState<string | null>(null);
 
 	useEffect(() => {
@@ -31,7 +31,7 @@ export default function TocAside({ items }: { items: TocItem[] }) {
 
 	return (
 		<nav className={s.tocAside} aria-labelledby="sommaire-lateral">
-			<p className={s.tocAsideTitle} id="sommaire-lateral">Dans ce guide</p>
+			<p className={s.tocAsideTitle} id="sommaire-lateral">{libelle}</p>
 			<ol>
 				{items.map((it) => (
 					<li key={it.id}>

@@ -49,6 +49,21 @@ export function articleLd(guide: Pick<Guide, "slug" | "h1" | "description" | "pu
 	};
 }
 
+// Page locale construite sur le gabarit des guides (ex. /automatisation-pme-nimes) : WebPage, pas un article.
+export function webPageLd(page: Pick<Guide, "h1" | "description">, path: string) {
+	const url = `${SITE_URL}${path}`;
+	return {
+		"@type": "WebPage",
+		"@id": `${url}#webpage`,
+		url,
+		name: page.h1,
+		description: page.description,
+		inLanguage: "fr-FR",
+		isPartOf: { "@id": `${SITE_URL}/#website` },
+		breadcrumb: { "@id": `${url}#breadcrumb` },
+	};
+}
+
 // FAQPage construite à partir du tableau qui sert aussi à l'affichage : les deux ne peuvent pas diverger.
 export function faqPageLd(path: string, items: readonly { q: string; a: string }[]) {
 	return {
