@@ -3,6 +3,7 @@
 	"title": "Boîte mail partagée : qui répond à quel client | Synapsis",
 	"description": "Boîte mail partagée : qui traite quoi, comment éviter les oublis et les doubles réponses. Règles d'attribution, étiquettes, modèles, Gmail et Outlook.",
 	"h1": "Boîte mail partagée : organiser l'équipe pour que chaque client ait sa réponse",
+	"category": "organisation-et-outils",
 	"intro": [
 		"Une boîte mail partagée, contact@ ou devis@, paraît simple : tout le monde la lit, donc rien ne se perd. Dans les faits, chacun suppose qu'un collègue a répondu. Des demandes restent sans réponse et d'autres en reçoivent deux.",
 		"Voici comment je conseille de l'organiser : une règle d'attribution, quelques étiquettes, des modèles de réponse, ce que Gmail et Outlook savent faire, puis le lien avec votre fichier clients."
@@ -291,7 +292,7 @@
 	},
 	"hero": {
 		"src": "https://images.unsplash.com/photo-1708961462805-9949475ea462?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8MXx8Ym8lQzMlQUV0ZSUyMG1haWwlMjBwYXJ0YWclQzMlQTllfGZyfDF8MHx8fDE3OTY0MDM3ODB8MA&ixlib=rb-4.1.0&q=80&w=1080",
-		"alt": "a row of colorful mail boxes sitting next to a bush",
+		"alt": "Une rangée de boîtes aux lettres colorées à côté d'un buisson",
 		"width": 4600,
 		"height": 3067,
 		"credit": "Philippe Murray-Pietsch",

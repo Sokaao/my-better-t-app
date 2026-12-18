@@ -3,6 +3,7 @@
 	"title": "Attestation de fin de formation modèle : prêt à copier",
 	"description": "Un modèle d'attestation de fin de formation prêt à copier, les 4 mentions légales à vérifier et la façon de la générer depuis la fiche stagiaire.",
 	"h1": "Attestation de fin de formation modèle : le document prêt à copier et ses mentions",
+	"category": "formation",
 	"intro": [
 		"Trouver une attestation de fin de formation modèle à reprendre pour chaque session prend quelques minutes. Le temps se perd ailleurs : votre équipe recopie les noms, les dates et les durées depuis le tableur, la messagerie et les feuilles d'émargement.",
 		"Ce guide vous donne un modèle à copier, les mentions à vérifier et une méthode pour produire l'attestation depuis la fiche stagiaire, avec une relecture humaine avant chaque envoi."
@@ -281,7 +282,7 @@
 	},
 	"hero": {
 		"src": "https://images.unsplash.com/photo-1745970649913-2edb9dca4f74?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8MXx8YXR0ZXN0YXRpb24lMjBkZSUyMGZpbiUyMGRlJTIwZm9ybWF0aW9uJTIwbW9kJUMzJUE4bGV8ZnJ8MXwwfHx8MTc5NjU5MzkwMnww&ixlib=rb-4.1.0&q=80&w=1080",
-		"alt": "A bowl and paper exhibit \"the power of true north.\"",
+		"alt": "Un bol et du papier portant l'inscription \"the power of true north\"",
 		"width": 7952,
 		"height": 5304,
 		"credit": "Deliberate Directions",
