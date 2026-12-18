@@ -31,6 +31,47 @@ export type Photo = {
 	unsplashUrl?: string; // photo Unsplash seulement : page de la photo, https://unsplash.com/photos/...
 };
 
+// Catégories de la rubrique, définies ici et nulle part ailleurs. Le slug sert d'adresse (/guides/<slug>) :
+// il ne doit jamais être celui d'un guide ni d'une page statique de src/app/guides/ (« formation », et non « organismes-de-formation »,
+// qui est la page métier). Une catégorie sans article n'est ni listée ni publiée.
+export const CATEGORIES = [
+	{
+		slug: "devis-et-factures",
+		name: "Devis et factures",
+		lead: "Relancer un devis sans réponse, se faire payer à temps, choisir un logiciel de devis et factures : des méthodes et des modèles prêts à copier.",
+		seoTitle: "Devis et factures : guides pratiques | Synapsis",
+		seoDescription: "Relancer un devis sans réponse ou une facture impayée, choisir un logiciel de devis et factures : méthodes et modèles de messages pour les PME.",
+	},
+	{
+		slug: "organisation-et-outils",
+		name: "Organisation et outils",
+		lead: "Boîte mail partagée, CRM, tableau de bord, outils qui ne se parlent pas : comment y voir clair sans tout changer.",
+		seoTitle: "Organisation et outils : guides pratiques | Synapsis",
+		seoDescription: "Boîte mail partagée, CRM, tableau de bord, outils qui ne se parlent pas : des guides pratiques pour y voir clair sans changer d'outils.",
+	},
+	{
+		slug: "formation",
+		name: "Organismes de formation",
+		lead: "Conventions, convocations, évaluations, preuves Qualiopi : le suivi des stagiaires, simplement.",
+		seoTitle: "Organismes de formation : guides pratiques | Synapsis",
+		seoDescription: "Conventions, convocations, évaluations et preuves Qualiopi : des guides pour suivre vos stagiaires simplement.",
+	},
+	{
+		slug: "coachs-sportifs",
+		name: "Coachs sportifs",
+		lead: "Suivi des coachés, séances, menus et messages : un espace sur mesure, présenté à travers un cas réel.",
+		seoTitle: "Coachs sportifs : un espace sur mesure, cas réel | Synapsis",
+		seoDescription: "Suivi des coachés, séances avec vidéos, menus et messagerie : l'espace sur mesure d'un coach sportif, présenté à travers un cas réel.",
+	},
+] as const;
+export type CategorySlug = (typeof CATEGORIES)[number]["slug"];
+export type Category = (typeof CATEGORIES)[number];
+export const CATEGORY_SLUGS: readonly string[] = CATEGORIES.map((c) => c.slug);
+
+export function getCategory(slug: string): Category | undefined {
+	return CATEGORIES.find((c) => c.slug === slug);
+}
+
 // Maquettes d'écran paramétrables : { "type": "ecran", "modele": "relance" | "suivi" | "whatsapp" | "devis", … }.
 // Le guide ne fournit que des textes et des chiffres (fictifs) ; le dessin et la mention « Exemple illustratif »
 // sont dans les composants (components/site2026/guides/ecrans/). Un champ inconnu, trop long ou une ligne en trop fait échouer le build.
@@ -107,6 +148,8 @@ export type Guide = {
 	summary?: Inline[]; // carte « En bref » de l'en-tête (3 points conseillés)
 	audience?: string; // à qui s'adresse le guide, en haut de « En bref » (80 caractères) ; défaut : dirigeants de PME
 	promise?: string; // ligne « Ce que vous allez obtenir » de « En bref » (160 caractères)
+	category?: CategorySlug; // facultatif : un guide sans catégorie reste dans « Tous »
+	cover?: Photo; // facultatif : photo de la liste /guides (crédit obligatoire) ; sans elle, la liste montre « hero » s'il existe, sinon une vignette à pictogramme
 	published: string; // YYYY-MM-DD
 	updated: string; // YYYY-MM-DD
 	author: "Frédéric Mallet";
@@ -396,6 +439,7 @@ export function parseGuide(file: string, raw: unknown): Guide {
 	if (!isObject(raw)) fail(file, "le JSON doit être un objet.");
 	const slug = str(file, raw.slug, "slug");
 	if (!SLUG_RE.test(slug)) fail(file, `« slug » invalide : ${slug}.`);
+	if (CATEGORY_SLUGS.includes(slug)) fail(file, `« slug » (${slug}) est l'adresse d'une catégorie (/guides/${slug}) : choisissez-en un autre.`);
 	if (`${slug}.json` !== file) fail(file, `« slug » (${slug}) doit correspondre au nom du fichier.`);
 	const published = str(file, raw.published, "published");
 	const updated = str(file, raw.updated, "updated");
@@ -453,6 +497,7 @@ export function parseGuide(file: string, raw: unknown): Guide {
 		if (raw.heroEcran.type !== undefined) fail(file, "« heroEcran.type » n'existe pas : une maquette d'en-tête n'a pas de « type ».");
 		heroEcran = parseEcran(file, { ...raw.heroEcran, type: "ecran" }, "heroEcran");
 	}
+	const category = raw.category === undefined ? undefined : (oneOf(file, raw.category, "category", CATEGORIES.map((c) => c.slug)) as CategorySlug);
 	return {
 		slug,
 		title: str(file, raw.title, "title"),
@@ -462,6 +507,8 @@ export function parseGuide(file: string, raw: unknown): Guide {
 		...(raw.summary === undefined ? {} : { summary: strList(file, raw.summary, "summary") }),
 		...(raw.audience === undefined ? {} : { audience: lim(file, raw.audience, "audience", AUDIENCE_MAX) }),
 		...(raw.promise === undefined ? {} : { promise: lim(file, raw.promise, "promise", PROMISE_MAX) }),
+		...(category ? { category } : {}),
+		...(raw.cover === undefined ? {} : { cover: parsePhoto(file, raw.cover, "cover") }),
 		published,
 		updated,
 		author: "Frédéric Mallet",

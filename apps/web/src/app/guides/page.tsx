@@ -1,10 +1,9 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import Shell from "@/components/site2026/Shell";
 import JsonLd from "@/components/seo/JsonLd";
-import { breadcrumbLd, graph } from "@/components/seo/schemas";
-import { formatDateFr, getAllGuides } from "@/lib/guides";
-import { FORMATION } from "./organismes-de-formation/content";
+import { breadcrumbLd, collectionPageLd, graph } from "@/components/seo/schemas";
+import { Featured, FinalBand, Pills, Rows } from "@/components/site2026/guides/GuidesList";
+import { getActiveCategories, getListItems, sansNbsp } from "@/lib/guides-list";
 import s from "@/components/site2026/guides/guide.module.css";
 
 const TITLE = "Guides pratiques pour dirigeants de PME | Synapsis";
@@ -19,13 +18,22 @@ export const metadata: Metadata = {
 };
 
 export default function GuidesPage() {
-	const guides = getAllGuides();
+	const items = getListItems();
+	// À la une : le guide le plus récent (la liste est triée par date, la page métier sans date ferme la marche).
+	const une = items.find((it) => it.date);
+	const autres = items.filter((it) => it !== une);
 
 	return (
 		<Shell>
-			<JsonLd data={graph(breadcrumbLd("Guides", "/guides"))} />
-			<section className={`hero ${s.heroLeft}`}>
-				<div className="wrap">
+			<JsonLd
+				data={graph(
+					breadcrumbLd("Guides", "/guides"),
+					collectionPageLd("/guides", TITLE, DESCRIPTION, items.map((it) => ({ name: sansNbsp(it.title), path: it.href }))),
+				)}
+			/>
+			<section className={`hero ${s.heroLeft} ${s.listeHero}`}>
+				<div className={`wrap narrow ${s.wide}`}>
+					<p className="eyebrow">Guides</p>
 					<h1 className={`h1 ${s.title}`}>Guides pratiques</h1>
 					<p className={`sub ${s.lead0}`}>
 						Des méthodes concrètes, écrites pour les dirigeants de PME, avec des modèles que vous pouvez copier dès aujourd'hui.
@@ -33,28 +41,14 @@ export default function GuidesPage() {
 				</div>
 			</section>
 
-			<section className="sec">
-				<div className="wrap">
-					<ul className={s.cards}>
-						<li className={s.card}>
-							<h2>
-								<Link href="/guides/organismes-de-formation">Organismes de formation : suivi des stagiaires et preuves Qualiopi</Link>
-							</h2>
-							<p>{FORMATION.description}</p>
-							<p className={s.date}>Guide métier</p>
-						</li>
-						{guides.map((g) => (
-							<li key={g.slug} className={s.card}>
-								<h2>
-									<Link href={`/guides/${g.slug}` as never}>{g.h1}</Link>
-								</h2>
-								<p>{g.description}</p>
-								<p className={s.date}>Mis à jour le {formatDateFr(g.updated)}</p>
-							</li>
-						))}
-					</ul>
+			<section className={`sec ${s.listeSec}`}>
+				<div className={`wrap narrow ${s.wide}`}>
+					<Pills categories={getActiveCategories()} />
+					{une && <Featured item={une} />}
+					<Rows items={autres} />
 				</div>
 			</section>
+			<FinalBand />
 		</Shell>
 	);
 }
