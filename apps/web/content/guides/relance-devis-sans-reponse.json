@@ -11,6 +11,8 @@
 		"**Des messages courts**, qui se terminent par une question à laquelle le client peut répondre en une ligne.",
 		"**Notez la date de la première relance** le jour même où le devis part, puis confiez ce rappel à vos outils."
 	],
+	"category": "devis-et-factures",
+	"cover": {"src": "https://images.unsplash.com/photo-1763729805496-b5dbf7f00c79?w=1600&h=1067&fit=crop&q=80", "alt": "Deux mains qui signent un document au stylo", "width": 1600, "height": 1067, "credit": "Jakub Żerdzicki", "creditUrl": "https://unsplash.com/@jakubzerdzicki", "unsplashUrl": "https://unsplash.com/photos/QI6NLgN5XnM"},
 	"published": "2026-11-18",
 	"updated": "2026-11-18",
 	"author": "Frédéric Mallet",

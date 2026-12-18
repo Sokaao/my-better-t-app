@@ -64,6 +64,26 @@ export function webPageLd(page: Pick<Guide, "h1" | "description">, path: string)
 	};
 }
 
+// Page de liste (/guides et chaque catégorie) : CollectionPage dont l'ItemList reprend les articles affichés, dans l'ordre.
+export function collectionPageLd(path: string, name: string, description: string, items: readonly { name: string; path: string }[]) {
+	const url = `${SITE_URL}${path}`;
+	return {
+		"@type": "CollectionPage",
+		"@id": `${url}#collection`,
+		url,
+		name,
+		description,
+		inLanguage: "fr-FR",
+		isPartOf: { "@id": `${SITE_URL}/#website` },
+		breadcrumb: { "@id": `${url}#breadcrumb` },
+		mainEntity: {
+			"@type": "ItemList",
+			numberOfItems: items.length,
+			itemListElement: items.map((it, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE_URL}${it.path}`, name: it.name })),
+		},
+	};
+}
+
 // FAQPage construite à partir du tableau qui sert aussi à l'affichage : les deux ne peuvent pas diverger.
 export function faqPageLd(path: string, items: readonly { q: string; a: string }[]) {
 	return {

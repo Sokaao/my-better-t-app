@@ -138,7 +138,7 @@ const UTM = "?utm_source=synapsis&utm_medium=referral";
 
 // « Photo : Prénom Nom / Unsplash » : seul le mot « Unsplash » est le lien vers la page de la photo (format de la maquette validée).
 // Un autre format de crédit reste entièrement cliquable, comme avant.
-function PhotoCredit({ credit, creditUrl, unsplashUrl }: { credit: string; creditUrl?: string; unsplashUrl?: string }) {
+export function PhotoCredit({ credit, creditUrl, unsplashUrl }: { credit: string; creditUrl?: string; unsplashUrl?: string }) {
 	// Photo Unsplash : « Photo : <Nom> sur Unsplash », profil et site avec les paramètres de suivi exigés par Unsplash.
 	if (unsplashUrl && creditUrl) {
 		return (

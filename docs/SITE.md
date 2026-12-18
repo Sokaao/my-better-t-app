@@ -70,8 +70,10 @@ Nouvel habillage = composant `Shell` (`components/site2026/Shell.tsx`), en-tête
 | `/automatisation-pme-marseille` | Page locale « ville » (16/12/2026), même gabarit que Nîmes : chiffres INSEE propres à la ville, quatre métiers choisis selon son profil, distance depuis Nîmes, FAQ de 5 questions. Contenu dans `app/automatisation-pme-marseille/content.ts` (hors `content/guides/`). La carte de la ville de `/zone-intervention` y mène | Nouvel habillage |
 | `/automatisation-pme-aix-en-provence` | Page locale « ville » (16/12/2026), même gabarit que Nîmes : chiffres INSEE propres à la ville, quatre métiers choisis selon son profil, distance depuis Nîmes, FAQ de 5 questions. Contenu dans `app/automatisation-pme-aix-en-provence/content.ts` (hors `content/guides/`). La carte de la ville de `/zone-intervention` y mène | Nouvel habillage |
 | `/automatisation-pme-beziers` | Page locale « ville » (16/12/2026), même gabarit que Nîmes : chiffres INSEE propres à la ville, quatre métiers choisis selon son profil, distance depuis Nîmes, FAQ de 5 questions. Contenu dans `app/automatisation-pme-beziers/content.ts` (hors `content/guides/`). La carte de la ville de `/zone-intervention` y mène | Nouvel habillage |
-| `/guides`, `/guides/[slug]` | Rubrique de guides (règles en section 6), une image de partage par article | Nouvel habillage |
+| `/guides`, `/guides/[slug]` | Rubrique de guides (règles en section 6), une image de partage par article. `/guides` : en-tête, pastilles de catégories, article à la une (le plus récent), liste façon blog (vignette, catégorie, date, titre, phrase, pages métier comprises), appel final | Nouvel habillage |
+| `/guides/devis-et-factures`, `/guides/organisation-et-outils`, `/guides/formation`, `/guides/coachs-sportifs` | Pages de catégorie (dossiers statiques qui partagent `components/site2026/guides/CategoryPage.tsx`) : même liste filtrée, sans article à la une. Une catégorie sans article répond 404 et n'est ni dans les pastilles ni dans le plan du site | Nouvel habillage |
 | `/guides/organismes-de-formation` | Page métier (gabarit `components/site2026/niche/NichePage.tsx`), avec un cas réel volontairement flou en attendant l'accord du client ; fil d'Ariane vers `/guides` | Nouvel habillage |
+| `/guides/coach-sportif-espace-client` | Page métier (17/12/2026), même gabarit que les organismes de formation : cas réel d'une coach sportive non nommée, cinq parties de son espace, FAQ de 5 questions, aucun chiffre ni capture. Contenu dans `app/guides/coach-sportif-espace-client/content.ts` ; fil d'Ariane vers `/guides` | Nouvel habillage |
 | Page 404 | `app/not-found.tsx` | Nouvel habillage |
 | `/mentions-legales`, `/politique-confidentialite` | Pages légales | Ancien habillage (`components/site-nav`, `site-footer`) |
 | `/merci-signature` | Page après signature d'un devis, hors index et hors sitemap | Nouvel habillage (`<Shell hideCta>`, CSS module `merci-signature.module.css`) |
@@ -219,6 +221,13 @@ Quand il manque un exemple vécu, l'article le laisse à Fred (remarque non bloq
 
 **Photos** : photos libres d'Unsplash uniquement (décision de Fred du 01/12/2026) ou fournies par Fred, rangées dans `apps/web/public/images/guides/`, avec leur crédit toujours affiché sous la photo (champs `credit`, `creditUrl`). Pas de photo d'en-tête par défaut : un guide n'en a une que s'il en donne une (sinon une illustration d'en-tête ou rien).
 
+### 6.5 bis Catégories et photos de liste
+
+- Catégories (définies une seule fois, dans `CATEGORIES` de `apps/web/src/lib/guides.ts`) : `devis-et-factures` (« Devis et factures »), `organisation-et-outils` (« Organisation et outils »), `formation` (« Organismes de formation » ; l'adresse `/guides/organismes-de-formation` est la page métier, pas la catégorie), `coachs-sportifs` (« Coachs sportifs », décision de Fred du 17/12/2026 ; l'adresse `/guides/coach-sportif-espace-client` est la page métier). Un slug de guide ne peut pas être celui d'une catégorie.
+- Champs facultatifs d'un guide : `category` (un des slugs ci-dessus, sinon le build échoue) et `cover` (photo de la liste `/guides`, même format et même validation que `hero` : crédit obligatoire, pour Unsplash profil du photographe et page de la photo). Sans `cover`, la liste reprend la photo d'en-tête `hero` et son crédit (c'est elle que pose l'automatisation, après le choix de Fred). Un guide sans ces champs reste valide : il apparaît dans « Tous » et, sans aucune photo, reçoit une vignette de remplacement sobre (fond de la charte propre à sa catégorie, pictogramme et nom de la catégorie, ou fond neutre sans catégorie), dans le même cadre 3 / 2 qu'une photo.
+- Page métier : sa catégorie, son titre de liste et sa photo éventuelle se déclarent dans `listing` de son `content.ts` ; les pages métier listées sont énumérées dans `PAGES_METIER` de `apps/web/src/lib/guides-list.ts` (formation et coach sportif). La page coach n'a pas encore de photo (une photo Unsplash est à venir).
+- Une catégorie sans article n'est pas publiée : pas de page (404), pas de pastille, pas dans `sitemap.ts`. Elle apparaît d'elle-même avec le premier guide qui la porte.
+
 ### 6.6 Prix
 
 Aucun prix ni tarif de Synapsis dans un guide (décision de Fred du 30/11/2026). Quand la question du prix se pose, renvoyer vers `/diagnostic` (décision de Fred du 01/12/2026 : `/offres` n'existe plus). Les prix d'autres logiciels, cités avec leur source et leur date, restent possibles.
@@ -232,6 +241,7 @@ Pages utilisables dans un guide (`/methode`, `/deroulement` et les archives redi
 | `/diagnostic` | Appel à l'action de tout guide (« Faire mon diagnostic », 3 minutes, gratuit, aucun email demandé pour voir le résultat) |
 | `/rendez-vous` | Audit gratuit de 30 minutes en visio, pour qui a fait le diagnostic ou veut parler tout de suite || `/zone-intervention` | Pages locales (Nîmes, Montpellier, Sud) |
 | `/guides/organismes-de-formation` | Niche formation (l'ancienne `/organismes-de-formation` redirige en 308) |
+| `/guides/coach-sportif-espace-client` | Niche coach sportif |
 | `/guides/<slug>` | Autre guide publié |
 | `/` | Accueil, par exemple pour « relier vos outils sans en changer » |
 
