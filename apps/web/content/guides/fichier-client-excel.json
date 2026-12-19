@@ -13,8 +13,8 @@
 		"**Le tableur ne se remplit pas seul** : reliez-le aux mails et aux factures pour qu'il reste à jour."
 	],
 	"promise": "Un fichier clients structuré en 9 colonnes, la liste de ce qu'il ne fera jamais seul et une méthode pour le tenir à jour sans changer d'outil.",
-	"published": "2026-12-12",
-	"updated": "2026-12-12",
+	"published": "2026-12-19",
+	"updated": "2026-12-19",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 6,
 	"blocks": [
@@ -66,6 +66,14 @@
 			"type": "encadre",
 			"genre": "retenir",
 			"text": "**L'identifiant client relie tout le reste.** Sans lui, une ligne Garnier et une ligne Garnier SARL finissent par coexister, avec des informations différentes."
+		},
+		{
+			"type": "h3",
+			"text": "Exemple vécu"
+		},
+		{
+			"type": "note",
+			"text": "Un centre de formation assurait le suivi de ses stagiaires à travers plusieurs fichiers Excel, un pour chaque ville. Suppressions accidentelles, doubles saisies, retards dans le suivi administratif : des difficultés quotidiennes qui mobilisaient inutilement les collaborateurs.\n\nL’objectif était de centraliser ces informations dans un espace unique, directement connecté à leur logiciel de formation, où la réception des documents et l’avancement des dossiers sont automatiquement mis à jour.\n\nLa mise en place d’une base de données auto-hébergée et d’une architecture backend adaptée a permis de structurer leurs informations, de fiabiliser leur gestion et de conserver une maîtrise complète de leurs données.\n\n**Résultat : moins de données perdues, une meilleure visibilité sur les dossiers, moins de manipulations manuelles et davantage de temps pour les collaborateurs, qui peuvent désormais se consacrer à leur cœur de métier.**"
 		},
 		{
 			"type": "h2",
