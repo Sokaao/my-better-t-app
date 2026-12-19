@@ -12,6 +12,20 @@ export const FORMATION: NicheContent = {
 	title: "Suivi des stagiaires et preuves Qualiopi | Synapsis",
 	description:
 		"Conventions envoyées automatiquement, visites de stage remplies en 2 minutes, preuves Qualiopi rangées : le suivi de vos stagiaires au même endroit.",
+	// Liste /guides : catégorie, titre de la vignette et photo (format « Photo » de lib/guides.ts).
+	listing: {
+		category: "formation",
+		title: "Organismes de formation : suivi des stagiaires et preuves Qualiopi",
+		cover: {
+			src: "https://images.unsplash.com/photo-1776512377708-6b4eb702505e?w=1600&h=1067&fit=crop&q=80",
+			alt: "Un carnet et un stylo posés sur une table, devant un groupe de personnes assises face à un intervenant, flous à l'arrière-plan",
+			width: 1600,
+			height: 1067,
+			credit: "maks_d",
+			creditUrl: "https://unsplash.com/@maks_d",
+			unsplashUrl: "https://unsplash.com/photos/ZEVl7apdxrA",
+		},
+	},
 	eyebrow: "Organismes de formation",
 	h1: "Conventions, visites de stage, preuves Qualiopi : tout au même endroit.",
 	intro:
