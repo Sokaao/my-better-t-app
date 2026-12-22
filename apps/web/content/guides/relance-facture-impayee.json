@@ -13,6 +13,8 @@
 		"**Une seule liste des factures échues**, revue chaque lundi."
 	],
 	"promise": "Un calendrier de relance daté, trois modèles d'email à copier et une liste de suivi pour ne plus laisser une facture en retard sans relance.",
+	"category": "devis-et-factures",
+	"cover": {"src": "https://images.unsplash.com/photo-1583521214690-73421a1829a9?w=1600&h=1067&fit=crop&q=80", "alt": "Des piles de dossiers et de documents papier dans un bureau", "width": 1600, "height": 1067, "credit": "Wesley Tingey", "creditUrl": "https://unsplash.com/@wesleyphotography", "unsplashUrl": "https://unsplash.com/photos/snNHKZ-mGfE"},
 	"published": "2026-12-02",
 	"updated": "2026-12-02",
 	"author": "Frédéric Mallet",

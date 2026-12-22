@@ -63,14 +63,85 @@
 .closingLead.closingLead.closingLead { margin-top: 16px; max-width: 36rem; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 24px; }
 
-/* Liste des guides */
-.cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; max-width: 52rem; }
-.card { background: var(--bg); border: 1px solid var(--line); border-radius: var(--r-lg); padding: 20px 22px; }
-.card h2 { font-size: clamp(20px, 1rem + .6vw, 24px); line-height: 1.25; letter-spacing: -.02em; font-weight: 700; }
-.card h2 a { color: var(--ink); text-decoration: none; }
-.card h2 a:hover { color: var(--orange-text); }
-:global(.s26) .card p { margin-top: 8px; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
-:global(.s26) .card .date { font-size: 14px; color: var(--ink-3); }
+/* Pages de liste (/guides et catégories) : à la une, pastilles, lignes façon blog. Mobile d'abord. */
+:global(.s26) :global(.hero).heroLeft.listeHero { padding-bottom: clamp(20px, 1rem + 1vw, 32px); }
+:global(.s26) :global(.sec).listeSec { padding-block: clamp(12px, 1rem + .5vw, 24px) 0; }
+.retour { display: flex; width: fit-content; align-items: center; gap: 6px; min-height: 44px; margin-bottom: 8px; font-size: 14px; font-weight: 600; color: var(--ink-2); text-decoration: none; }
+.retour:hover { color: var(--orange-text); text-decoration: underline; }
+
+/* Appel final des pages de liste : moins d'air au-dessus que les sections pleines */
+:global(.s26) .sec.finListe { padding-top: clamp(32px, 2rem + 2vw, 64px); }
+
+/* Pastilles de catégories */
+.pills ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+.pills a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); font-size: 15px; font-weight: 600; text-decoration: none; transition: border-color .2s, color .2s; }
+.pills a:hover { border-color: var(--orange-text); color: var(--orange-text); }
+.pills a[aria-current] { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+.pillCount { font-size: 13px; font-weight: 600; color: var(--ink-3); }
+.pills a[aria-current] .pillCount { color: var(--on-dark-2); }
+
+/* Vignette : un seul cadre (3 / 2) pour la photo et pour le visuel de remplacement, donc aucun décalage de mise en page */
+.vignette { position: relative; aspect-ratio: 3 / 2; overflow: hidden; border-radius: var(--r-lg); background: var(--bg-alt); border: 1px solid var(--line); isolation: isolate; }
+.vignette img { object-fit: cover; object-position: 50% 45%; }
+.vignetteGrande { border-radius: var(--r-card); }
+/* Petite vignette (liste, mobile) : le visuel de remplacement garde seulement son pictogramme */
+.ligne .repli { padding: 8px; gap: 0; }
+.ligne .repli svg { width: 40px; height: 40px; }
+.ligne .repli span { display: none; }
+/* Vignette de remplacement : fond de la charte par catégorie, pictogramme et nom de la catégorie (15 px réels, sans mise à l'échelle) */
+.repli { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; padding: 16px; text-align: center; }
+.repli svg { flex: none; width: 64px; height: 64px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.repli span { font-family: var(--font-display); font-size: 15px; font-weight: 700; line-height: 1.25; letter-spacing: -.01em; }
+.repli_devis-et-factures { background: var(--orange-soft); border-color: var(--orange-line); color: var(--orange-text); }
+.repli_organisation-et-outils { background: var(--bg-alt); color: var(--ink-2); }
+.repli_formation { background: var(--ok-soft); border-color: color-mix(in srgb, var(--ok) 25%, var(--bg)); color: var(--ok); }
+.repli_coachs-sportifs { background: var(--orange-soft); border-color: var(--orange-line); color: var(--orange-text); }
+.repli_neutre { background: var(--bg-alt); color: var(--ink-2); }
+:global(.s26) .vCredit { margin-top: 6px; font-size: 13px; line-height: 1.4; color: var(--ink-3); }
+.vCredit a { position: relative; z-index: 2; color: inherit; text-decoration: underline; text-underline-offset: 3px; display: inline-block; padding: 13px 2px; margin: -13px 0; }
+
+/* Texte d'une entrée : catégorie et date, titre, phrase ; le lien du titre couvre toute l'entrée */
+.meta { display: flex; flex-wrap: wrap; gap: 2px 14px; font-size: 14px; color: var(--ink-3); }
+:global(.s26) .meta { margin: 0; }
+.metaCat { font-weight: 700; color: var(--orange-text); }
+.lien { color: var(--ink); text-decoration: none; }
+.lien::after { content: ""; position: absolute; inset: 0; z-index: 1; border-radius: var(--r-lg); }
+.lien:hover { color: var(--orange-text); }
+.lien:focus-visible { outline: none; }
+.lien:focus-visible::after { outline: 2px solid var(--orange-text); outline-offset: 4px; }
+:global(.s26) .une h2, :global(.s26) .ligne h2 { margin-top: 8px; font-family: var(--font-display); font-weight: 800; letter-spacing: -.025em; color: var(--ink); }
+:global(.s26) .une p:not(.meta):not(.vCredit), :global(.s26) .ligne p:not(.meta):not(.vCredit) { margin-top: 10px; font-size: 16px; line-height: 1.6; color: var(--ink-2); }
+
+/* À la une */
+/* Le crédit photo vient après le texte dans le DOM (la tabulation atteint l'article d'abord) ; la grille le replace sous la photo. */
+.une { position: relative; display: grid; grid-template-areas: "media" "credit" "texte"; gap: 0; margin-top: clamp(24px, 1.5rem + 1vw, 36px); }
+.uneMedia { grid-area: media; }
+.uneTexte { grid-area: texte; margin-top: 20px; }
+.uneCredit { grid-area: credit; }
+:global(.s26) .une h2 { font-size: clamp(26px, 1.1rem + 1.6vw, 38px); line-height: 1.12; }
+:global(.s26) .une p:not(.meta):not(.vCredit) { font-size: clamp(16px, 1rem + .2vw, 18px); }
+.uneMedia, .ligneMedia, .uneTexte, .ligneTexte { min-width: 0; }
+
+/* Liste */
+.liste { list-style: none; margin: clamp(32px, 2rem + 1.5vw, 56px) 0 0; padding: 0; display: grid; gap: 0; }
+/* Mobile : petite vignette 3 / 2 à côté du texte ; le crédit passe sous l'ensemble */
+.ligne { --vignette: 112px; position: relative; display: grid; grid-template-columns: var(--vignette) minmax(0, 1fr); grid-template-areas: "media texte" "credit credit"; column-gap: 16px; row-gap: 0; padding-block: 28px; border-top: 1px solid var(--line); }
+.ligneMedia { grid-area: media; }
+.ligneTexte { grid-area: texte; }
+.ligneCredit { grid-area: credit; }
+:global(.s26) .ligne h2 { font-size: clamp(21px, 1rem + .7vw, 26px); line-height: 1.2; }
+.ligne:first-child { border-top: 0; padding-top: 0; }
+.une + .liste .ligne:first-child { border-top: 1px solid var(--line); padding-top: 28px; }
+.pills + .liste { margin-top: clamp(24px, 1.5rem + 1vw, 36px); }
+
+@media (min-width: 720px) {
+	.ligne { --vignette: 280px; grid-template-areas: "media texte" "credit texte"; grid-template-rows: auto 1fr; column-gap: 28px; align-items: start; }
+	.ligneTexte { padding-top: 2px; }
+}
+@media (min-width: 1100px) {
+	.une { grid-template-columns: minmax(0, 640px) minmax(0, 1fr); grid-template-areas: "media texte" "credit texte"; grid-template-rows: auto 1fr; column-gap: 48px; align-items: start; }
+	.uneTexte { margin-top: 0; align-self: center; }
+}
 
 /* Accroche : l'introduction ouvre le corps, en plus gros */
 :global(.s26) .body > .accroche { font-size: clamp(19px, 1rem + .8vw, 22px); line-height: 1.6; color: var(--ink); font-weight: 500; }
