@@ -13,8 +13,8 @@
 		"**L'assistant prépare chaque relance**, un membre de l'équipe la valide avant l'envoi."
 	],
 	"promise": "Une liste de pièces à adapter, un calendrier de relance et trois modèles de messages pour débloquer vos dossiers sans relancer deux fois le même client.",
-	"published": "2026-12-15",
-	"updated": "2026-12-15",
+	"published": "2026-12-22",
+	"updated": "2026-12-22",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 6,
 	"hero": {
@@ -75,6 +75,14 @@
 		{
 			"type": "illus",
 			"name": "outils-relies"
+		},
+		{
+			"type": "h3",
+			"text": "Exemple vécu"
+		},
+		{
+			"type": "note",
+			"text": "Un centre de formation suivait les documents reçus dans des tableaux tenus à la main, un par site. Résultat : des lignes supprimées par erreur et des doubles saisies. L'équipe souhaitait aussi que les pièces reçues soient cochées automatiquement. J'ai commencé par un mail automatique de demande de documents, envoyé dès qu'un tuteur est coché « futur évaluateur ». Si vous suivez vos pièces de cette façon, vous reconnaîtrez sans doute la situation. Aujourd'hui, la demande part le jour même où le tuteur est désigné. Les relances manuelles sont passées de 15 avec des oublis à 3 par mois par téléphone ciblé, et les documents arrivent en moins de 24h en moyenne, contre 3 jours, voir aucun documents reçu auparavant."
 		},
 		{
 			"type": "h2",
