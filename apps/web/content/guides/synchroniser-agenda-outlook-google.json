@@ -17,7 +17,15 @@
 	"updated": "2026-12-24",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 6,
-	"heroIllus": "outils-relies",
+	"hero": {
+		"src": "https://images.unsplash.com/photo-1649433391420-542fcd3835ea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8Mnx8c3luY2hyb25pc2VyJTIwYWdlbmRhJTIwb3V0bG9vayUyMGV0JTIwZ29vZ2xlfGZyfDF8MHx8fDE3OTgwNDU0MTZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+		"alt": "a close up of a cell phone screen with different app icons",
+		"width": 4656,
+		"height": 3104,
+		"credit": "Ed Hardie",
+		"creditUrl": "https://unsplash.com/@edhardie",
+		"unsplashUrl": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-screen-with-different-app-icons-N3TVYJ6Wr1I"
+	},
 	"blocks": [
 		{
 			"type": "h2",
