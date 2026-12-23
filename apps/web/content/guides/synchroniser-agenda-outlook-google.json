@@ -1,0 +1,250 @@
+{
+	"slug": "synchroniser-agenda-outlook-google",
+	"title": "Synchroniser un agenda Outlook et Google : 3 pièges à éviter",
+	"description": "Synchroniser un agenda Outlook et Google : 3 options natives, leurs limites relevées en décembre 2026, et comment rattacher chaque rendez-vous au client.",
+	"h1": "Synchroniser un agenda Outlook et Google : options natives, pièges et fiche client",
+	"intro": [
+		"Votre commercial travaille sur Outlook, votre assistante sur Google Agenda, et les rendez-vous clients ne passent pas de l'un à l'autre. Deux personnes réservent alors le même créneau, un rendez-vous existe en double, ou un client attend qu'on le rappelle.",
+		"Synchroniser un agenda Outlook et Google se fait sans rien acheter, avec les fonctions prévues par Microsoft et Google. Ce guide présente ces options et leurs limites, puis les pièges qui créent les doublons. Il montre ensuite comment rattacher chaque rendez-vous à la fiche client."
+	],
+	"summary": [
+		"**Les options natives** affichent un agenda dans l'autre, en lecture seule et avec un délai.",
+		"**Les doublons viennent** d'un rendez-vous recopié à la main dans le second agenda.",
+		"**Rattacher chaque rendez-vous à la fiche client** dit qui vient, pas seulement quand."
+	],
+	"promise": "Les 3 façons natives de faire se parler Outlook et Google Agenda, leurs limites, et une méthode pour relier chaque rendez-vous au bon client.",
+	"published": "2026-12-24",
+	"updated": "2026-12-24",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroIllus": "outils-relies",
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Pourquoi les rendez-vous ne remontent pas",
+			"id": "pourquoi-les-rendez-vous-ne-remontent-pas"
+		},
+		{
+			"type": "p",
+			"text": "Outlook et Google Agenda sont deux systèmes séparés. Un rendez-vous créé dans Outlook reste dans Outlook tant que personne n'a relié les deux agendas."
+		},
+		{
+			"type": "exergue",
+			"text": "Un rendez-vous créé dans Outlook reste dans Outlook tant que personne n'a relié les deux agendas."
+		},
+		{
+			"type": "p",
+			"text": "Prenons une équipe de dix personnes, à titre d'exemple. Il suffit qu'une seule travaille sur l'autre outil pour que les disponibilités affichées soient fausses : chacun voit des créneaux libres qui ne le sont pas."
+		},
+		{
+			"type": "p",
+			"text": "Le réflexe habituel est de recopier le rendez-vous dans les deux agendas. C'est de là que viennent les doublons et les heures erronées."
+		},
+		{
+			"type": "h2",
+			"text": "Les 3 options natives et leurs limites",
+			"id": "les-3-options-natives"
+		},
+		{
+			"type": "p",
+			"text": "Voici ce que proposent Microsoft et Google sans outil supplémentaire, relevé sur leur documentation en décembre 2026. Les menus changent souvent de nom : vérifiez sur l'aide de votre version avant de vous lancer."
+		},
+		{
+			"type": "h3",
+			"text": "1. Publier l'agenda Outlook et l'ajouter dans Google"
+		},
+		{
+			"type": "p",
+			"text": "Dans Outlook sur le web, les paramètres du calendrier permettent de publier un calendrier et d'obtenir un lien ICS. Dans Google Agenda, ce lien s'ajoute par « Autres agendas », puis « À partir de l'URL »."
+		},
+		{
+			"type": "p",
+			"text": "Limite : l'agenda ajouté est en lecture seule dans Google. L'aide de Google prévient aussi que les modifications peuvent mettre plusieurs heures à apparaître."
+		},
+		{
+			"type": "h3",
+			"text": "2. Ajouter l'agenda Google dans Outlook"
+		},
+		{
+			"type": "p",
+			"text": "Google donne, dans les paramètres de chaque agenda, une adresse secrète au format iCal. Outlook l'accepte comme un calendrier auquel on s'abonne depuis le web."
+		},
+		{
+			"type": "p",
+			"text": "Limite : même lecture seule, même délai. Sur un compte Google Workspace, il arrive que l'administrateur ait restreint le partage externe, et l'adresse n'apparaît alors pas."
+		},
+		{
+			"type": "h3",
+			"text": "3. Ouvrir les deux comptes dans la même application"
+		},
+		{
+			"type": "p",
+			"text": "Le nouvel Outlook et l'application Outlook sur téléphone acceptent un compte Google à côté du compte Microsoft. Les deux agendas s'affichent côte à côte, et chacun reste modifiable."
+		},
+		{
+			"type": "p",
+			"text": "Limite : rien n'est synchronisé, tout est seulement affiché sur un écran. Le collègue qui consulte la disponibilité de cette personne depuis son propre agenda ne voit toujours qu'un des deux."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**Les options natives affichent un agenda dans l'autre, elles ne fusionnent rien.** Un rendez-vous déplacé dans la source met du temps à suivre, et il ne se modifie pas depuis la copie."
+		},
+		{
+			"type": "h2",
+			"text": "3 pièges à éviter",
+			"id": "trois-pieges-a-eviter"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Recopier le rendez-vous dans le second agenda.** La copie en lecture seule l'affiche déjà : vous obtenez un doublon, et si l'heure change, une des deux versions devient fausse.",
+				"**Se fier à un créneau vu libre dans la copie.** Avec le délai de rafraîchissement, un rendez-vous pris le matin peut ne pas y figurer encore, d'où les conflits de créneaux.",
+				"**Publier tous les détails sans y penser.** Toute personne qui a le lien voit les noms des clients et les adresses. Outlook permet de ne publier que les disponibilités ; côté Google, l'adresse secrète donne tout l'agenda, réinitialisez-la si elle a circulé."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Ces trois erreurs ont la même origine : personne n'a décidé où un rendez-vous client doit être créé."
+		},
+		{
+			"type": "h2",
+			"text": "Synchroniser en 4 étapes",
+			"id": "synchroniser-en-4-etapes"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Choisir l'agenda de référence de chaque personne.** C'est là, et seulement là, qu'elle crée ses rendez-vous clients.",
+				"**Décider du sens.** L'agenda de référence est publié, l'autre outil le reçoit en lecture seule. Si l'équipe est répartie sur les deux outils, faites l'abonnement dans les deux sens.",
+				"**Régler le niveau de détail.** Les disponibilités seules pour un lien qui peut circuler, les titres et les lieux pour l'équipe.",
+				"**Tester avec un faux rendez-vous.** Créez-le, déplacez-le, supprimez-le, et notez le temps que met chaque changement à apparaître dans l'autre agenda."
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Communiquez à l'équipe le délai observé pendant le test. Pour un créneau à prendre dans l'heure, on vérifie dans l'agenda de référence, jamais dans la copie."
+		},
+		{
+			"type": "p",
+			"text": "Quand le délai ou la lecture seule ne conviennent plus, des services tiers synchronisent les deux agendas dans les deux sens. Ils demandent un accès aux deux comptes : vérifiez qui héberge les données et ce que le service a le droit de modifier."
+		},
+		{
+			"type": "illus",
+			"name": "tableau-suivi"
+		},
+		{
+			"type": "h2",
+			"text": "Rattacher chaque rendez-vous à la fiche client",
+			"id": "rattacher-chaque-rendez-vous-a-la-fiche-client"
+		},
+		{
+			"type": "p",
+			"text": "Même bien synchronisés, les agendas disent quand, pas qui. Le rendez-vous de mardi 10 h ne dit ni où en est le devis du client, ni ce qui s'est dit au dernier appel."
+		},
+		{
+			"type": "p",
+			"text": "La fiche client réunit les échanges et les devis de chaque client. Si chaque rendez-vous y est rattaché, la visite se prépare depuis un seul écran, et un client sans rendez-vous de suivi se repère tout de suite."
+		},
+		{
+			"type": "p",
+			"text": "Le rattachement se fait par l'adresse e-mail du client : un rendez-vous qui l'invite rejoint sa fiche. Ceux qui n'ont pas d'adresse, ou qui existent en double, sont signalés au lieu d'être classés au hasard."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Rendez-vous clients de la semaine",
+			"etiquette": "Agendas Outlook et Google",
+			"lignes": [
+				{
+					"nom": "Claire Dumas",
+					"detail": "Mar. 10:00, agenda Google",
+					"montant": "3 150 €",
+					"statut": "Fiche liée",
+					"ton": "ok"
+				},
+				{
+					"nom": "Menuiserie Aubert",
+					"detail": "Mar. 14:30, agenda Outlook",
+					"montant": "5 620 €",
+					"statut": "Fiche liée",
+					"ton": "ok"
+				},
+				{
+					"nom": "Karim Haddad",
+					"detail": "Mer. 09:00, présent 2 fois",
+					"montant": "1 870 €",
+					"statut": "Doublon à fusionner",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Élise Fontaine",
+					"detail": "Jeu. 16:00, sans e-mail client",
+					"montant": "2 400 €",
+					"statut": "Fiche à créer",
+					"ton": "attente"
+				}
+			],
+			"pied": {
+				"libelle": "Rendez-vous rattachés",
+				"valeur": "2 sur 4"
+			}
+		},
+		{
+			"type": "p",
+			"text": "Vous gardez Outlook et Google Agenda. C'est ce que je fais au quotidien : [relier vos outils sans en changer](/), autour d'une fiche par client. Si votre fichier clients vit encore dans un tableur, le guide sur le [fichier clients sous Excel](/guides/fichier-client-excel) donne les colonnes à prévoir."
+		},
+		{
+			"type": "h2",
+			"text": "L'assistant prépare, vous validez",
+			"id": "l-assistant-prepare-vous-validez"
+		},
+		{
+			"type": "p",
+			"text": "Une fois les rendez-vous rattachés, un assistant IA branché sur vos outils prépare le travail autour de chacun. Il rédige la confirmation, rappelle le devis en cours et signale les doublons."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Claire Dumas",
+			"objet": "Confirmation de notre rendez-vous de mardi 10 h",
+			"message": "Bonjour Claire,\nJe vous confirme notre rendez-vous mardi à 10 h chez vous, pour faire le point sur le devis de rénovation.\nÀ mardi,\nLucie Ferrand",
+			"statut": "Prête, à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "p",
+			"text": "Ce que l'assistant ne fait jamais seul : envoyer un message à un client, déplacer ou supprimer un rendez-vous, fusionner deux fiches. La règle tient en une phrase : « Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez. »"
+		},
+		{
+			"type": "p",
+			"text": "Pour voir où vos rendez-vous se perdent aujourd'hui, le [diagnostic](/diagnostic) en ligne dessine la carte de vos outils en trois minutes."
+		}
+	],
+	"faq": [
+		{
+			"q": "Peut-on synchroniser Outlook et Google dans les deux sens sans payer ?",
+			"a": "Avec les fonctions natives, chaque agenda peut afficher l'autre, en lecture seule. Pour modifier un rendez-vous depuis les deux outils, il faut un service tiers, ou bien décider d'un agenda de référence par personne."
+		},
+		{
+			"q": "Pourquoi un rendez-vous déplacé n'apparaît-il pas dans l'autre agenda ?",
+			"a": "Un agenda ajouté par lien est relu de temps en temps par l'outil qui l'affiche, pas en direct. L'aide de Google prévient que cela peut prendre plusieurs heures : vérifiez toujours dans l'agenda de référence."
+		},
+		{
+			"q": "Faut-il passer toute l'équipe sur Google ou sur Outlook ?",
+			"a": "Pas forcément. Un seul outil simplifie les agendas, mais change aussi la messagerie et les habitudes de chacun. Relier les deux et rattacher les rendez-vous aux fiches clients évite ce changement."
+		},
+		{
+			"q": "Le lien de publication d'un agenda présente-t-il un risque ?",
+			"a": "Toute personne qui obtient le lien voit l'agenda. Publiez seulement les disponibilités quand c'est possible, et réinitialisez l'adresse secrète Google si elle a été transmise par erreur."
+		}
+	],
+	"cta": {
+		"h2": "Où vos rendez-vous se perdent-ils ?",
+		"text": "Si un rendez-vous client doit être recopié d'un agenda à l'autre, puis dans le fichier clients, le problème vient de la façon dont vos outils se parlent. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, puis on en parle trente minutes en visio. Vous repartez avec un plan clair de ce qu'on relie en premier, sans changer d'outils.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
