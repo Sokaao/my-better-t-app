@@ -1,0 +1,310 @@
+{
+	"slug": "demander-avis-google-client",
+	"title": "Demander un avis Google à un client : 3 modèles à copier",
+	"description": "Demander un avis Google à un client au bon moment : 3 modèles de SMS et de mail à copier, les règles de Google et une demande préparée à valider.",
+	"h1": "Demander un avis Google à un client : le bon moment et les modèles à copier",
+	"intro": [
+		"Demander un avis Google à un client prend trente secondes. La difficulté est le moment : quand le travail est payé ou la commande livrée, l'information reste dans le logiciel de facturation ou le planning, et personne ne la regarde pour ça.",
+		"Ce guide vous donne le moment où demander, trois modèles de SMS et de mail à copier, les règles de Google à respecter, et la façon de relier la fin du travail à une demande préparée que vous validez avant l'envoi."
+	],
+	"summary": [
+		"**Demandez juste après le paiement ou la livraison**, quand le travail est encore frais pour le client.",
+		"**Trois modèles à copier** : un SMS, un mail et un rappel unique.",
+		"**Une demande préparée, jamais envoyée seule** : l'assistant rédige, vous validez d'un clic."
+	],
+	"promise": "Le bon moment pour demander un avis, trois messages prêts à copier et les règles de Google à respecter pour que vos avis restent en ligne.",
+	"published": "2026-12-22",
+	"updated": "2026-12-22",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"hero": {
+		"src": "https://images.unsplash.com/photo-1675352161828-c07170f1b114?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMTUwMTk3fDB8MXxzZWFyY2h8M3x8ZGVtYW5kZXIlMjB1biUyMGF2aXMlMjBnb29nbGUlMjBjbGllbnR8ZnJ8MXwwfHx8MTc5Nzg3MjYwM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+		"alt": "a close up of a cell phone with the google logo in the background",
+		"width": 5184,
+		"height": 2916,
+		"credit": "Shutter Speed",
+		"creditUrl": "https://unsplash.com/@shutter_speed_",
+		"unsplashUrl": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-the-google-logo-in-the-background-0uMU42uRw28"
+	},
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Pourquoi la demande d'avis s'oublie",
+			"id": "pourquoi-la-demande-s-oublie"
+		},
+		{
+			"type": "p",
+			"text": "Dans une PME de 5 à 49 salariés, la fin d'un travail laisse des traces à plusieurs endroits. Le technicien sait que le client est content, le logiciel de facturation marque la facture payée, le planning clôt l'intervention."
+		},
+		{
+			"type": "p",
+			"text": "Aucun de ces outils ne prévient la personne qui pourrait demander l'avis. La demande part des semaines plus tard, quand quelqu'un y pense, ou elle ne part jamais."
+		},
+		{
+			"type": "exergue",
+			"text": "Aucun de ces outils ne prévient la personne qui pourrait demander l'avis."
+		},
+		{
+			"type": "p",
+			"text": "Quelques semaines après, le client a tourné la page et le message tombe à plat. Le sujet est donc d'abord une affaire de circulation de l'information entre vos outils."
+		},
+		{
+			"type": "h2",
+			"text": "Le bon moment : juste après le paiement ou la livraison",
+			"id": "le-bon-moment"
+		},
+		{
+			"type": "p",
+			"text": "Je conseille de demander l'avis le jour où le dossier se ferme pour le client : il a payé, il a reçu ce qu'il attendait, il n'a plus rien à vous réclamer. Chaque métier a son signal."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Paiement reçu** : la facture passe à « payée » dans votre logiciel.",
+				"**Livraison confirmée** : le bon de livraison est signé ou la commande est remise.",
+				"**Fin de chantier** : le procès-verbal de réception est signé sans réserve.",
+				"**Prestation terminée** : la dernière séance ou la dernière intervention est close dans le planning."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Attendez si une réserve ou une réclamation est ouverte. Une fois le point réglé, le client reçoit la même demande que les autres."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**Le signal existe déjà dans vos outils.** Il manque seulement quelqu'un pour le voir et préparer la demande le jour même."
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Travaux terminés cette semaine",
+			"etiquette": "Demandes d'avis",
+			"lignes": [
+				{
+					"nom": "Martine Roux",
+					"detail": "Payé le 15/12, SMS validé",
+					"montant": "1 860 €",
+					"statut": "Demande envoyée",
+					"ton": "ok"
+				},
+				{
+					"nom": "Karim Haddad",
+					"detail": "Livraison confirmée le 16/12",
+					"montant": "3 240 €",
+					"statut": "Demande prête",
+					"ton": "attente"
+				},
+				{
+					"nom": "Élodie Chassagne",
+					"detail": "Réserve ouverte sur une porte",
+					"montant": "5 420 €",
+					"statut": "Réserve à lever",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Thomas Viguier",
+					"detail": "Facture envoyée le 17/12",
+					"montant": "980 €",
+					"statut": "Attente paiement",
+					"ton": "neutre"
+				}
+			],
+			"pied": {
+				"libelle": "À valider aujourd'hui",
+				"valeur": "1"
+			}
+		},
+		{
+			"type": "h2",
+			"text": "Trois modèles prêts à copier",
+			"id": "trois-modeles-a-copier"
+		},
+		{
+			"type": "p",
+			"text": "Gardez les crochets : chacun correspond à une information qui existe déjà dans votre fiche client ou votre facture. Un message court, avec le prénom et un lien direct, demande peu d'effort au client."
+		},
+		{
+			"type": "h3",
+			"text": "Le SMS, le jour du paiement"
+		},
+		{
+			"type": "message",
+			"label": "SMS de demande d'avis",
+			"lines": [
+				"Bonjour [prénom], c'est [votre prénom] de [entreprise].",
+				"Merci pour votre confiance sur [la prestation].",
+				"Si vous avez deux minutes, votre avis sur Google nous aide beaucoup : [lien].",
+				"Bonne journée."
+			]
+		},
+		{
+			"type": "h3",
+			"text": "Le mail, le lendemain de la livraison"
+		},
+		{
+			"type": "message",
+			"label": "Mail de demande d'avis",
+			"subject": "Votre avis sur [la prestation]",
+			"lines": [
+				"Bonjour [prénom],",
+				"",
+				"[La livraison / l'intervention] est terminée, merci pour votre confiance.",
+				"",
+				"Si le travail vous a convenu, ou s'il y a un point à améliorer, vous pouvez le dire en quelques lignes sur notre fiche Google : [lien].",
+				"Vos mots aident les personnes de [ville] qui cherchent une entreprise comme la nôtre.",
+				"",
+				"Pour toute question sur votre [installation / commande], répondez simplement à ce mail.",
+				"",
+				"[Prénom Nom]",
+				"[Entreprise], [téléphone]"
+			]
+		},
+		{
+			"type": "h3",
+			"text": "Le rappel, une seule fois"
+		},
+		{
+			"type": "p",
+			"text": "Si rien ne vient après cinq à sept jours, un rappel suffit. Au-delà, la demande devient insistante et le client s'en souvient pour de mauvaises raisons."
+		},
+		{
+			"type": "message",
+			"label": "SMS de rappel unique",
+			"lines": [
+				"Bonjour [prénom], un seul petit rappel : si vous avez un moment, votre avis sur Google nous aiderait : [lien].",
+				"Sinon, aucun souci, merci encore pour votre confiance.",
+				"[Votre prénom], [entreprise]"
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Votre fiche d'établissement Google propose un lien à partager pour demander des avis. Collez-le dans les modèles : le client arrive directement sur la fenêtre où il écrit."
+		},
+		{
+			"type": "h2",
+			"text": "Les règles de Google à respecter",
+			"id": "les-regles-de-google"
+		},
+		{
+			"type": "p",
+			"text": "Quatre règles encadrent vos demandes, relevées dans le règlement de Google Maps sur le contenu ajouté par les utilisateurs en décembre 2026. Google peut retirer les avis qui ne les respectent pas."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Aucune contrepartie** : pas de remise, de cadeau ni de tirage au sort en échange d'un avis.",
+				"**Aucun tri** : vous ne demandez pas seulement aux clients que vous jugez contents, et vous ne découragez pas les avis négatifs.",
+				"**Aucun conflit d'intérêts** : vos salariés, vos proches ou vos partenaires n'écrivent pas d'avis sur votre entreprise.",
+				"**Une expérience réelle, racontée par le client** : vous n'écrivez pas le texte à sa place."
+			]
+		},
+		{
+			"type": "p",
+			"text": "La deuxième règle change la façon de régler le déclencheur. Tous les clients dont le dossier est clos reçoivent la demande, avec le même message, quelle que soit leur humeur au moment de partir."
+		},
+		{
+			"type": "note",
+			"text": "Les règles de Google évoluent. Relisez la page avant de lancer vos demandes, et notez la date de votre lecture."
+		},
+		{
+			"type": "h2",
+			"text": "Relier la fin du travail à la demande",
+			"id": "relier-la-fin-du-travail-a-la-demande"
+		},
+		{
+			"type": "p",
+			"text": "Prenons une entreprise de quinze salariés, à titre d'exemple. Le paiement arrive dans le logiciel de facturation, la fiche client passe à « travail terminé », et la demande d'avis est préparée avec le prénom, la prestation et le lien de la fiche Google."
+		},
+		{
+			"type": "p",
+			"text": "La demande attend ensuite dans la liste du jour, où quelqu'un la relit et la valide. Le canal suit ce que la fiche client indique : SMS si le client a laissé un mobile, mail sinon."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Karim Haddad",
+			"objet": "Votre avis sur la pose de votre cuisine",
+			"message": "Bonjour Karim,\nMerci pour votre confiance, votre cuisine est livrée et posée.\nSi vous avez une minute, votre avis sur Google aide d'autres clients à nous choisir : [lien vers notre fiche]\nBonne fin de semaine,\nLucie, Atelier Marchal",
+			"statut": "Prête, à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "p",
+			"text": "Vous gardez votre logiciel de facturation, votre planning et votre messagerie. C'est ce que je fais au quotidien : [relier vos outils sans en changer](/), pour que la fin d'un travail se voie là où l'on agit."
+		},
+		{
+			"type": "h2",
+			"text": "Ce que l'assistant prépare, ce qu'il ne fait jamais seul",
+			"id": "ce-que-l-assistant-prepare"
+		},
+		{
+			"type": "p",
+			"text": "Un assistant IA branché sur vos outils repère le dossier clos, choisit le modèle, remplit les crochets et prépare le rappel cinq à sept jours plus tard. Vous relisez, vous corrigez si besoin, puis vous validez."
+		},
+		{
+			"type": "p",
+			"text": "Ce qu'il ne fait jamais seul :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**envoyer** une demande à un client sans votre validation ;",
+				"**écrire** un avis, ou souffler au client le texte à publier ;",
+				"**répondre** publiquement à un avis sans relecture ;",
+				"**relancer** plus d'une fois le même client."
+			]
+		},
+		{
+			"type": "p",
+			"text": "La règle tient en une phrase : « Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez. »"
+		},
+		{
+			"type": "illus",
+			"name": "ia-prepare"
+		},
+		{
+			"type": "h2",
+			"text": "Par où commencer",
+			"id": "par-ou-commencer"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"Choisissez le signal de fin de dossier de votre métier : paiement, livraison ou réception.",
+				"Repérez l'outil où ce signal apparaît, et la personne qui le voit en premier.",
+				"Copiez les trois modèles, ajoutez le lien de votre fiche Google et testez-les sur les clients du mois."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Si vos clients sont suivis dans un tableur, ajoutez un statut « avis demandé » : le guide [fichier clients sous Excel](/guides/fichier-client-excel) détaille les colonnes et les statuts utiles. Le [diagnostic](/diagnostic) en ligne vous montre ensuite où l'information de fin de travail se perd entre vos outils."
+		}
+	],
+	"faq": [
+		{
+			"q": "Faut-il demander un avis à tous les clients ?",
+			"a": "Oui, à tous ceux dont le dossier est clos. Les règles de Google Maps, relevées en décembre 2026, interdisent de ne solliciter que les clients satisfaits."
+		},
+		{
+			"q": "Peut-on offrir une remise contre un avis Google ?",
+			"a": "Non. Les règles de Google Maps interdisent toute contrepartie en échange d'un avis, qu'il soit positif ou négatif."
+		},
+		{
+			"q": "SMS ou mail, lequel choisir ?",
+			"a": "Le canal que le client utilise déjà avec vous. Un client qui vous a écrit par SMS pendant la prestation reçoit le SMS, un client qui a tout réglé par mail reçoit le mail."
+		},
+		{
+			"q": "Que faire d'un avis négatif ?",
+			"a": "Répondez publiquement et calmement : remerciez, reconnaissez le problème s'il existe et proposez d'en parler. L'assistant peut préparer un brouillon de réponse, que vous relisez avant de le publier."
+		}
+	],
+	"cta": {
+		"h2": "Où la fin de vos dossiers se perd-elle ?",
+		"text": "Si personne ne sait qu'un client vient de payer, personne ne pense à lui demander son avis. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, puis on en parle trente minutes en visio. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
