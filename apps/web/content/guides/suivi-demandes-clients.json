@@ -1,0 +1,277 @@
+{
+	"slug": "suivi-demandes-clients",
+	"title": "Suivi des demandes clients : 5 statuts pour ne rien perdre",
+	"description": "Suivi des demandes clients : le parcours d'une demande jusqu'au devis, 5 statuts à copier et ce qu'un assistant peut préparer pendant que l'équipe valide.",
+	"h1": "Suivi des demandes clients : du premier contact au devis, sans rien perdre",
+	"intro": [
+		"Prenons une demande arrivée un lundi par le formulaire du site. Le mercredi, personne ne l'a ouverte, parce que chacun pensait qu'un collègue s'en occupait. Le suivi des demandes clients casse quand les demandes arrivent par quatre portes et qu'aucune ne dit qui s'en charge.",
+		"Ce guide suit le parcours d'une demande, de son arrivée jusqu'au devis. Vous y trouverez 5 statuts à copier dans votre tableur et ce qu'un assistant peut trier et préparer pendant que votre équipe valide."
+	],
+	"summary": [
+		"**Quatre canaux, un seul tableau** : chaque demande y est enregistrée, quel que soit son point d'arrivée.",
+		"**Cinq statuts à copier**, de Nouvelle à Close, avec une prochaine action datée sur chaque ligne.",
+		"**L'assistant trie et prépare** les réponses, votre équipe les relit et les valide."
+	],
+	"promise": "Un parcours en 4 étapes, 5 statuts prêts à copier dans votre tableur et la liste de ce que l'assistant prépare pendant que votre équipe valide.",
+	"published": "2026-12-26",
+	"updated": "2026-12-26",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroEcran": {
+		"modele": "suivi",
+		"titre": "Demandes clients de la semaine",
+		"etiquette": "Qui traite quoi",
+		"lignes": [
+			{
+				"nom": "Claire Dumas",
+				"detail": "Formulaire, cuisine à refaire",
+				"montant": "4 280 €",
+				"statut": "Devis en cours",
+				"ton": "attente"
+			},
+			{
+				"nom": "Boulangerie Rivet",
+				"detail": "Mail, 2 vitrines réfrigérées",
+				"montant": "À chiffrer",
+				"statut": "Attribuée à Karim",
+				"ton": "neutre"
+			},
+			{
+				"nom": "Marc Ollivier",
+				"detail": "Appel, intervention urgente",
+				"montant": "À chiffrer",
+				"statut": "Sans réponse, 3 j",
+				"ton": "alerte"
+			},
+			{
+				"nom": "Studio Lambert",
+				"detail": "WhatsApp, verrière d'atelier",
+				"montant": "1 950 €",
+				"statut": "Devis envoyé",
+				"ton": "ok"
+			}
+		],
+		"pied": {
+			"libelle": "Sans réponse depuis 48 h",
+			"valeur": "1 demande"
+		}
+	},
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Pourquoi les demandes se perdent",
+			"id": "pourquoi-les-demandes-se-perdent"
+		},
+		{
+			"type": "p",
+			"text": "Dans une PME de 5 à 49 salariés, les demandes arrivent rarement au même endroit. Chaque canal a sa propre boîte, et souvent son propre destinataire."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Le téléphone** : la demande est notée sur un carnet ou retenue de tête par celui qui a décroché.",
+				"**Le mail** : elle tombe dans la boîte de contact, ou dans celle d'un salarié en congé.",
+				"**Le formulaire du site** : il envoie une notification que tout le monde reçoit et que personne ne traite.",
+				"**La messagerie** (WhatsApp, SMS) : la demande reste sur le téléphone d'une seule personne."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Aucun de ces outils ne dit qui traite la demande ni où elle en est. Le dirigeant le découvre quand le client rappelle, agacé, ou quand il ne rappelle pas."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**Une demande sans responsable nommé reste en attente.** Il manque un endroit unique où l'enregistrer, quel que soit le canal d'arrivée."
+		},
+		{
+			"type": "h2",
+			"text": "Le parcours d'une demande, de l'arrivée au devis",
+			"id": "parcours-d-une-demande"
+		},
+		{
+			"type": "p",
+			"text": "Pour ne plus rien perdre, je découpe le parcours en quatre étapes. Chacune a une sortie claire, et la demande ne passe à la suivante que lorsque cette sortie est atteinte."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**L'arrivée** : la demande est enregistrée au même endroit, quel que soit le canal, avec la date, le canal et le contact.",
+				"**L'attribution** : une personne est nommée responsable. Un nom, jamais « l'équipe ».",
+				"**La qualification** : le responsable vérifie qu'il a tout pour chiffrer (adresse, besoin, photos, délai). S'il manque une information, il la demande au client.",
+				"**Le devis** : le devis part, avec une date de relance notée sur la ligne de la demande."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Le délai entre l'arrivée et l'attribution est celui que le client ressent en premier. Fixez-le vous-même, par exemple le jour même pour une demande reçue le matin."
+		},
+		{
+			"type": "p",
+			"text": "Une fois le devis envoyé, le suivi devient une affaire de relance. Le guide [relance de devis sans réponse](/guides/relance-devis-sans-reponse) détaille cette étape."
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "h2",
+			"text": "Les 5 statuts à copier dans votre tableur",
+			"id": "les-5-statuts-a-copier"
+		},
+		{
+			"type": "p",
+			"text": "Un tableau de suivi tient en une ligne par demande. Le statut dit où elle en est, en un mot, sans ouvrir le moindre mail."
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Nouvelle** : la demande est enregistrée, personne ne s'en occupe encore. Elle ne reste pas dans ce statut au-delà du délai que vous avez fixé.",
+				"**Attribuée** : un responsable est nommé et a prévenu le client que sa demande est prise en charge.",
+				"**En attente client** : il manque une information, la question a été posée et sa date est notée.",
+				"**Devis envoyé** : le devis est parti, la date de relance est inscrite.",
+				"**Close** : la demande est gagnée, perdue ou sans suite, avec la raison en quelques mots."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Pour les colonnes, gardez le strict nécessaire :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"date d'arrivée ;",
+				"canal (téléphone, mail, formulaire, messagerie) ;",
+				"client et coordonnées ;",
+				"besoin en une phrase ;",
+				"responsable ;",
+				"statut ;",
+				"prochaine action et sa date."
+			]
+		},
+		{
+			"type": "p",
+			"text": "La dernière colonne fait tout le travail. Une demande sans prochaine action datée est une demande que personne ne regarde."
+		},
+		{
+			"type": "exergue",
+			"text": "Une demande sans prochaine action datée est une demande que personne ne regarde."
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Triez le tableau chaque matin par date de prochaine action. Les lignes dont la date est passée sont vos demandes oubliées, repérées avant que le client s'en plaigne."
+		},
+		{
+			"type": "p",
+			"text": "Si votre fichier clients vit déjà dans un tableur, le guide [fichier clients sous Excel](/guides/fichier-client-excel) donne les colonnes à prévoir de son côté."
+		},
+		{
+			"type": "illus",
+			"name": "tableau-suivi"
+		},
+		{
+			"type": "h2",
+			"text": "Un seul endroit pour 4 canaux, sans changer d'outils",
+			"id": "un-seul-endroit-pour-4-canaux"
+		},
+		{
+			"type": "p",
+			"text": "Le tableur fonctionne tant que quelqu'un y recopie chaque demande. C'est sa limite : l'appel noté sur un carnet ou le message reçu un samedi n'y arrivent pas seuls."
+		},
+		{
+			"type": "p",
+			"text": "L'autre voie consiste à relier les canaux au tableau. Le formulaire crée la ligne, le mail de contact aussi, et le message WhatsApp transféré devient une demande au statut Nouvelle. Pour le téléphone, une saisie rapide reste nécessaire, mais elle se fait au même endroit."
+		},
+		{
+			"type": "p",
+			"text": "Relier un canal demande un accès à l'outil concerné. Certains logiciels anciens n'en proposent pas, et la saisie à la main reste alors la solution."
+		},
+		{
+			"type": "p",
+			"text": "Vous gardez votre messagerie, votre boîte mail et votre logiciel de devis. C'est ce que je fais au quotidien : [relier vos outils sans en changer](/), pour que chaque demande ait un seul endroit. Si plusieurs personnes répondent depuis la même adresse, voyez aussi le guide [boîte mail partagée](/guides/boite-mail-partagee)."
+		},
+		{
+			"type": "h2",
+			"text": "Ce que l'assistant trie et prépare",
+			"id": "ce-que-l-assistant-trie-et-prepare"
+		},
+		{
+			"type": "p",
+			"text": "Un assistant IA branché sur ces canaux lit chaque demande à son arrivée. Il la classe par type, propose un responsable selon vos règles et repère les informations qui manquent pour chiffrer."
+		},
+		{
+			"type": "p",
+			"text": "Il prépare aussi la réponse au client : un accusé de réception, ou la question qui manque. Le responsable relit, corrige si besoin, puis valide."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Marc Ollivier",
+			"objet": "Votre demande d'intervention : deux précisions",
+			"message": "Bonjour Monsieur Ollivier,\nMerci pour votre appel. Karim Haddad suit votre demande.\nPour vous proposer un créneau, pourriez-vous nous envoyer une photo de l'installation et votre adresse ?\nBonne journée,\nKarim Haddad",
+			"statut": "Brouillon à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "p",
+			"text": "Ce que l'assistant ne fait jamais seul :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**envoyer** un message à un client sans validation ;",
+				"**promettre** un délai ou un prix ;",
+				"**valider** un devis ;",
+				"**clore** une demande."
+			]
+		},
+		{
+			"type": "p",
+			"text": "La règle tient en une phrase : « Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez. »"
+		},
+		{
+			"type": "h2",
+			"text": "Par où commencer",
+			"id": "par-ou-commencer"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"Comptez pendant une semaine les demandes reçues, canal par canal.",
+				"Créez le tableau avec les 5 statuts et les colonnes ci-dessus.",
+				"Nommez un responsable par défaut pour chaque canal, et un remplaçant.",
+				"Chaque matin, regardez les lignes en Nouvelle et celles dont la prochaine action est dépassée."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Le [diagnostic](/diagnostic) en ligne prend trois minutes. Il vous montre quels outils se parlent déjà et par où vos demandes peuvent se perdre."
+		}
+	],
+	"faq": [
+		{
+			"q": "Faut-il un CRM pour suivre les demandes clients ?",
+			"a": "Pas forcément. Un tableur avec les 5 statuts suffit pour démarrer, tant que chaque demande y est enregistrée. Un CRM devient utile quand le volume ou le nombre de personnes rend la recopie trop lourde : le guide CRM pour PME donne les questions à se poser."
+		},
+		{
+			"q": "Qui doit être responsable d'une demande ?",
+			"a": "La personne qui pourra la mener jusqu'au devis. Fixez une règle simple par canal ou par type de demande, et prévoyez un remplaçant pour les absences."
+		},
+		{
+			"q": "Que faire d'une demande restée plusieurs jours sans réponse ?",
+			"a": "Répondez tout de suite, en reconnaissant le délai, et nommez le responsable. Ajoutez-la ensuite au tableau avec une prochaine action datée, pour qu'elle ne retombe pas dans l'oubli."
+		},
+		{
+			"q": "L'assistant peut-il répondre seul aux demandes simples ?",
+			"a": "Non. Il prépare la réponse, une personne la relit et la valide avant l'envoi. Aucun message ne part vers un client sans validation humaine."
+		}
+	],
+	"cta": {
+		"h2": "Où vos demandes se perdent-elles ?",
+		"text": "Si une demande peut rester plusieurs jours sans réponse, le problème vient de la façon dont l'information circule entre vos canaux. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, puis on en parle trente minutes en visio. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
