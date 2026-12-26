@@ -13,8 +13,8 @@
 		"**Reliez par étapes** : quatre façons existent, chacune avec sa limite, à choisir selon vos outils."
 	],
 	"promise": "Une méthode en 3 étapes pour repérer vos ressaisies et 4 façons de relier vos outils existants, avec les limites de chacune.",
-	"published": "2026-12-17",
-	"updated": "2026-12-17",
+	"published": "2026-12-26",
+	"updated": "2026-12-26",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 5,
 	"hero": {
@@ -119,6 +119,14 @@
 		{
 			"type": "p",
 			"text": "Cette carte donne aussi l'ordre de travail. L'information recopiée le plus souvent, par le plus de personnes, est celle à relier en premier."
+		},
+		{
+			"type": "h3",
+			"text": "Exemple vécu"
+		},
+		{
+			"type": "note",
+			"text": "Dans un centre de formation que j'accompagne, chaque changement de planning était saisi deux fois : \ndans le logiciel de formation pour les élèves, puis dans un tableur pour les loueurs de salles. Les tableaux de suivi, tenus à la main, exposaient à des lignes supprimées et à des doubles saisies. \n\nPour les conventions de stage, nous avons choisi de partir du formulaire rempli par l'élève, avec une validation humaine avant signature. \n\nVotre équipe vit-elle la même chose ?"
 		},
 		{
 			"type": "h2",
