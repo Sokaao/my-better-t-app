@@ -1,0 +1,290 @@
+{
+	"slug": "centraliser-informations-clients",
+	"title": "Centraliser vos informations clients : 4 sources à relier",
+	"description": "Centraliser les informations clients dispersées entre mails, tableur, agenda et factures : une fiche par client, alimentée par vos outils actuels.",
+	"h1": "Centraliser les informations clients : une fiche unique, sans changer d'outils",
+	"intro": [
+		"Centraliser les informations clients devient urgent le jour où personne dans l'équipe ne sait dire seul où en est un client. Le devis est dans le logiciel de facturation, le dernier échange dans la boîte mail d'un collègue, le rendez-vous dans un agenda et les coordonnées dans un fichier Excel.",
+		"Ce guide montre où ces informations se dispersent et à quoi ressemble une fiche client unique, alimentée par les outils que vous avez déjà. Il décrit aussi ce qu'un assistant peut préparer pendant que votre équipe valide."
+	],
+	"summary": [
+		"**Quatre sources à relier** : les mails, le tableur, l'agenda et le logiciel de facturation.",
+		"**Une fiche par client**, mise à jour par vos outils actuels, sans saisie en plus.",
+		"**L'assistant prépare** les relances et les brouillons, votre équipe valide avant tout envoi."
+	],
+	"promise": "Savoir où se dispersent vos informations clients, ce que contient une fiche unique et ce que l'assistant prépare pour vous.",
+	"published": "2026-12-31",
+	"updated": "2026-12-31",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroIllus": "outils-relies",
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Où vos informations clients se dispersent",
+			"id": "ou-vos-informations-clients-se-dispersent"
+		},
+		{
+			"type": "p",
+			"text": "Prenons une entreprise de vingt salariés, à titre d'exemple. Les informations sur un même client y vivent dans quatre outils, et chacun n'en garde qu'une partie."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Les mails** : la demande de départ, les questions, les accords donnés par écrit, les pièces jointes. Ils restent dans la boîte de la personne qui a répondu.",
+				"**Le tableur** : les coordonnées, le contact principal, parfois un statut tenu à jour à la main, quand quelqu'un y pense.",
+				"**L'agenda** : les rendez-vous, les visites, les rappels. Ce qui s'y est dit n'est écrit nulle part.",
+				"**Le logiciel de facturation** : les devis, les factures, les paiements reçus ou en retard."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Chaque outil fait bien son travail. Le problème vient de ce qu'ils ne se parlent pas : pour connaître la situation d'un client, il faut les ouvrir tous et rassembler les morceaux de tête."
+		},
+		{
+			"type": "h2",
+			"text": "Ce que la dispersion coûte à votre équipe",
+			"id": "ce-que-la-dispersion-coute-a-votre-equipe"
+		},
+		{
+			"type": "p",
+			"text": "Trois effets apparaissent dès que les informations clients sont éparpillées entre ces outils."
+		},
+		{
+			"type": "h3",
+			"text": "On recopie"
+		},
+		{
+			"type": "p",
+			"text": "La même adresse est saisie dans le tableur, puis dans le logiciel de facturation, puis dans un mail. Chaque recopie prend du temps et laisse passer une faute de frappe ou une ancienne adresse. Le guide pour [éviter la double saisie](/guides/eviter-double-saisie) décrit les façons de relier vos outils sur ce point."
+		},
+		{
+			"type": "h3",
+			"text": "On se pose des questions en interne"
+		},
+		{
+			"type": "p",
+			"text": "« Tu as eu monsieur Roux ? », « Le devis est parti ? », « Il a payé la dernière facture ? ». Chacune de ces questions interrompt un collègue, et la réponse dépend de qui était là le jour de l'échange."
+		},
+		{
+			"type": "h3",
+			"text": "On oublie des relances"
+		},
+		{
+			"type": "p",
+			"text": "Un devis envoyé reste dans le logiciel de facturation, mais rien ne signale que le client n'a pas répondu. La relance dépend de la mémoire de quelqu'un, et elle tombe quand cette personne est absente ou débordée."
+		},
+		{
+			"type": "illus",
+			"name": "outils-relies"
+		},
+		{
+			"type": "h2",
+			"text": "Une fiche client unique, alimentée par vos outils",
+			"id": "une-fiche-client-unique"
+		},
+		{
+			"type": "p",
+			"text": "Centraliser les informations, ici, veut dire les réunir à l'affichage. Vos outils restent en place, et la fiche client lit ce qu'ils savent déjà."
+		},
+		{
+			"type": "p",
+			"text": "Votre équipe continue d'écrire ses mails dans sa messagerie et ses devis dans son logiciel. La fiche se met à jour à chaque nouvel échange, sans qu'on la remplisse à la main."
+		},
+		{
+			"type": "p",
+			"text": "Une fiche utile répond en un coup d'œil à ces questions :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"qui est le contact et comment le joindre ;",
+				"quel est le dernier échange, et qui l'a eu ;",
+				"quels devis sont en attente, quelles factures sont dues ;",
+				"quel est le prochain rendez-vous ;",
+				"ce qui attend une action de votre part."
+			]
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Fiche client : Menuiserie Roux",
+			"etiquette": "Vue réunie depuis 4 outils",
+			"lignes": [
+				{
+					"nom": "Devis D-0527",
+					"detail": "Facturation, envoyé le 09/12",
+					"montant": "3 960 €",
+					"statut": "Sans réponse",
+					"ton": "attente"
+				},
+				{
+					"nom": "Facture F-1184",
+					"detail": "Facturation, échue le 15/12",
+					"montant": "1 240 €",
+					"statut": "En retard",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Question sur les délais",
+					"detail": "Mail du 18/12, sans réponse",
+					"montant": "1 mail",
+					"statut": "À traiter",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Visite de l'atelier",
+					"detail": "Agenda, prévue le 06/01",
+					"montant": "1 h 30",
+					"statut": "Confirmée",
+					"ton": "ok"
+				}
+			],
+			"pied": {
+				"libelle": "Actions en attente",
+				"valeur": "3"
+			}
+		},
+		{
+			"type": "p",
+			"text": "Dans cet exemple, la personne qui ouvre la fiche voit tout de suite qu'un devis attend une réponse et qu'une question du client est restée sans suite. Elle n'a eu besoin d'interroger aucun collègue."
+		},
+		{
+			"type": "p",
+			"text": "Chaque information a un seul outil qui fait foi. Le téléphone vient du fichier clients, le montant du devis vient du logiciel de facturation, la date de visite vient de l'agenda."
+		},
+		{
+			"type": "exergue",
+			"text": "Chaque information a un seul outil qui fait foi."
+		},
+		{
+			"type": "p",
+			"text": "C'est ce que je fais au quotidien : [relier vos outils sans en changer](/), pour que toute l'équipe lise la même fiche."
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**La fiche client ne remplace aucun de vos outils.** Elle affiche au même endroit ce qu'ils contiennent, et chaque information garde son outil d'origine."
+		},
+		{
+			"type": "h2",
+			"text": "Ce que l'assistant prépare, ce que vous validez",
+			"id": "ce-que-l-assistant-prepare"
+		},
+		{
+			"type": "p",
+			"text": "Une fois les informations réunies, un assistant IA peut s'en servir pour préparer le travail. Il voit que le devis D-0527 attend depuis plusieurs jours et que la question sur les délais n'a pas eu de réponse, puis il prépare un mail qui traite les deux."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Thomas Roux, Menuiserie Roux",
+			"objet": "Votre devis D-0527 pour l'agencement de l'atelier",
+			"message": "Bonjour Thomas,\nJe reviens vers vous au sujet du devis D-0527 envoyé le 9 décembre.\nPour votre question sur les délais, je vous propose un point par téléphone cette semaine.\nBien cordialement,\nClaire Dumas",
+			"statut": "Prête, à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "p",
+			"text": "La personne en charge du client relit le brouillon, le corrige si besoin, puis l'envoie d'un clic. Rien ne part sans elle."
+		},
+		{
+			"type": "p",
+			"text": "Ce que l'assistant prépare :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"les relances de devis et de factures, à partir des dates du logiciel de facturation ;",
+				"les brouillons de réponse aux mails, avec le contexte de la fiche ;",
+				"le tri des mails entrants, rangés sur la bonne fiche ;",
+				"la liste du jour : qui relancer, qui rappeler, quel rendez-vous préparer."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Ce qu'il ne fait jamais seul :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**envoyer** un message à un client ;",
+				"**modifier** un montant, une date ou une condition ;",
+				"**promettre** un délai que personne n'a confirmé."
+			]
+		},
+		{
+			"type": "p",
+			"text": "La règle tient en une phrase : « Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez. »"
+		},
+		{
+			"type": "h2",
+			"text": "Trois erreurs à éviter",
+			"id": "trois-erreurs-a-eviter"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Créer un tableur de plus.** Un fichier « clients à jour » rempli à la main devient une cinquième source, en retard sur les quatre autres dès que la personne qui le tient part en congés.",
+				"**Imposer un nouvel outil à toute l'équipe.** Si chacun doit abandonner sa messagerie ou son logiciel de facturation, l'adoption traîne et les anciennes habitudes reviennent.",
+				"**Laisser deux outils faire foi pour la même information.** Si l'adresse change dans le tableur mais pas dans la facturation, la fiche affiche deux versions et personne ne sait laquelle croire."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Si vous tenez déjà votre fichier clients sous Excel, le guide [fichier clients sous Excel](/guides/fichier-client-excel) propose les colonnes et les statuts à garder."
+		},
+		{
+			"type": "illus",
+			"name": "tableau-suivi"
+		},
+		{
+			"type": "h2",
+			"text": "Par où commencer",
+			"id": "par-ou-commencer"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"Prenez trois clients en cours et notez, pour chacun, les outils à ouvrir pour connaître sa situation.",
+				"Pour chaque information (contact, devis, rendez-vous, dernier échange), désignez l'outil qui fait foi.",
+				"Repérez les informations saisies deux fois ou plus : ce sont les premières à relier.",
+				"Listez les relances oubliées le mois dernier et l'outil où se trouvait le signal."
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Faites l'exercice avec la personne qui répond au téléphone. C'est elle qui entend les questions qui reviennent en interne."
+		},
+		{
+			"type": "p",
+			"text": "Le [diagnostic](/diagnostic) en ligne fait cet état des lieux en trois minutes. Vous indiquez vos outils et vous voyez ceux qui se parlent et ceux qui restent isolés."
+		}
+	],
+	"faq": [
+		{
+			"q": "Faut-il acheter un CRM pour centraliser les informations clients ?",
+			"a": "Pas forcément. Un CRM devient un outil de plus à remplir si les autres ne lui envoient rien. Avant d'acheter, vérifiez quelles informations y arriveraient seules et lesquelles il faudrait saisir à la main."
+		},
+		{
+			"q": "Peut-on garder notre fichier Excel ?",
+			"a": "Oui. Le tableur reste l'outil qui fait foi pour ce qu'il contient, par exemple les coordonnées. La fiche client le lit avec les autres outils."
+		},
+		{
+			"q": "Combien de temps prend la mise en place ?",
+			"a": "Avec Synapsis, comptez un mois environ entre l'audit et la mise en service. Le délai dépend du nombre d'outils à relier et de leur capacité à échanger des données."
+		},
+		{
+			"q": "L'assistant peut-il écrire à un client sans validation ?",
+			"a": "Non. Il prépare les relances et les brouillons, puis une personne de l'équipe les relit et les envoie. Rien ne part sans validation humaine."
+		}
+	],
+	"cta": {
+		"h2": "Où vos informations clients se perdent-elles ?",
+		"text": "Si connaître la situation d'un client demande d'ouvrir quatre outils et d'interroger un collègue, le problème vient de la façon dont l'information circule. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, puis on en parle trente minutes en visio. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
