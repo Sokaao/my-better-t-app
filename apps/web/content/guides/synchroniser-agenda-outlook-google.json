@@ -1,8 +1,8 @@
 {
 	"slug": "synchroniser-agenda-outlook-google",
-	"title": "Synchroniser un agenda Outlook et Google : 3 pièges à éviter",
+	"title": "Synchroniser un agenda Outlook et Google : 4 étapes à suivre",
 	"description": "Synchroniser un agenda Outlook et Google : 3 options natives, leurs limites relevées en décembre 2026, et comment rattacher chaque rendez-vous au client.",
-	"h1": "Synchroniser un agenda Outlook et Google : options natives, pièges et fiche client",
+	"h1": "Synchroniser un agenda Outlook et Google : 4 étapes à suivre",
 	"intro": [
 		"Votre commercial travaille sur Outlook, votre assistante sur Google Agenda, et les rendez-vous clients ne passent pas de l'un à l'autre. Deux personnes réservent alors le même créneau, un rendez-vous existe en double, ou un client attend qu'on le rappelle.",
 		"Synchroniser un agenda Outlook et Google se fait sans rien acheter, avec les fonctions prévues par Microsoft et Google. Ce guide présente ces options et leurs limites, puis les pièges qui créent les doublons. Il montre ensuite comment rattacher chaque rendez-vous à la fiche client."
@@ -13,8 +13,8 @@
 		"**Rattacher chaque rendez-vous à la fiche client** dit qui vient, pas seulement quand."
 	],
 	"promise": "Les 3 façons natives de faire se parler Outlook et Google Agenda, leurs limites, et une méthode pour relier chaque rendez-vous au bon client.",
-	"published": "2026-12-24",
-	"updated": "2026-12-24",
+	"published": "2026-12-31",
+	"updated": "2026-12-31",
 	"author": "Frédéric Mallet",
 	"readingMinutes": 6,
 	"hero": {
