@@ -1,0 +1,270 @@
+{
+	"slug": "zapier-ou-make",
+	"title": "Zapier ou Make : 5 critères pour choisir selon vos outils",
+	"description": "Zapier ou Make pour relier les logiciels de votre PME : connecteurs, mode de facturation, prise en main, entretien, et ce que ni l'un ni l'autre ne fait seul.",
+	"h1": "Zapier ou Make : comparer les deux outils pour relier vos logiciels",
+	"intro": [
+		"Quand une PME veut que ses logiciels se parlent, la question « Zapier ou Make ? » arrive vite. Les deux outils sont connus, ils proposent une offre gratuite pour essayer, et ils promettent de relier vos applications sans écrire de code.",
+		"Ce guide les compare sur cinq critères : vos logiciels, le mode de facturation, la prise en main, l'entretien et le suivi des erreurs. Il dit aussi ce que ni l'un ni l'autre ne fait seul, et à quel moment il vaut mieux se faire aider."
+	],
+	"summary": [
+		"**Vérifiez d'abord vos logiciels** : le bon outil est celui qui sait lire et écrire dans ceux que vous utilisez.",
+		"**Zapier se prend en main plus vite**, Make laisse construire des enchaînements plus complexes.",
+		"**Le vrai coût est l'entretien** : connexions à renouveler, erreurs à surveiller, envois à valider."
+	],
+	"promise": "Une grille en 5 critères pour savoir lequel des deux outils convient à vos logiciels, et ce qu'il vous demandera en temps d'entretien.",
+	"published": "2026-12-24",
+	"updated": "2026-12-24",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroIllus": "outils-relies",
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Ce que font Zapier et Make",
+			"id": "ce-que-font-zapier-et-make"
+		},
+		{
+			"type": "p",
+			"text": "Les deux outils fonctionnent sur le même principe. Un événement dans un logiciel (un formulaire rempli, un devis signé, un mail reçu) déclenche une ou plusieurs actions dans d'autres logiciels."
+		},
+		{
+			"type": "p",
+			"text": "Zapier appelle ces enchaînements des Zaps, Make les appelle des scénarios. Prenons, à titre d'exemple, une entreprise de quinze salariés : un contact remplit le formulaire du site, sa fiche est créée dans le fichier clients, et l'équipe commerciale reçoit une notification."
+		},
+		{
+			"type": "p",
+			"text": "Sur le papier, les deux savent faire cet exemple. Les différences apparaissent dans les détails, et ce sont ces détails qui décident du choix."
+		},
+		{
+			"type": "h2",
+			"text": "Les 5 critères pour comparer",
+			"id": "les-5-criteres-pour-comparer"
+		},
+		{
+			"type": "h3",
+			"text": "1. Vos logiciels sont-ils disponibles ?"
+		},
+		{
+			"type": "p",
+			"text": "Zapier annonce un catalogue d'applications plus large que celui de Make. Les deux couvrent les outils les plus répandus : messageries, agendas, tableurs, CRM connus."
+		},
+		{
+			"type": "p",
+			"text": "Le doute porte souvent sur les logiciels français de devis, de facturation ou métier. Cherchez chacun de vos outils dans leurs répertoires d'applications avant de comparer quoi que ce soit d'autre."
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Ne vous contentez pas du logo dans le répertoire : ouvrez la fiche de l'application et vérifiez que **le déclencheur et l'action dont vous avez besoin** y figurent. Un connecteur qui sait lire un devis mais pas le créer ne servira peut-être à rien."
+		},
+		{
+			"type": "p",
+			"text": "Quand une application n'a pas de connecteur, les deux outils permettent d'appeler son interface technique (son API) directement. Cela demande de lire une documentation technique, et ce n'est plus du travail de dirigeant."
+		},
+		{
+			"type": "h3",
+			"text": "2. Le mode de facturation"
+		},
+		{
+			"type": "p",
+			"text": "Zapier compte les tâches : chaque action réussie en est une, le déclencheur n'est pas compté. Make compte chaque module exécuté dans un scénario, donc un scénario de cinq modules consomme cinq unités à chaque passage."
+		},
+		{
+			"type": "p",
+			"text": "Le déclencheur qui vérifie régulièrement s'il y a du nouveau peut lui aussi consommer des unités chez Make : réglez sa fréquence. Pour comparer, estimez combien de fois par mois chaque enchaînement va tourner, puis multipliez par son nombre d'étapes."
+		},
+		{
+			"type": "p",
+			"text": "Je ne recopie pas ici leurs montants, parce que les deux éditeurs modifient régulièrement leurs offres. Ouvrez leurs pages tarifs le jour où vous décidez, et notez le mois du relevé à côté du chiffre."
+		},
+		{
+			"type": "h3",
+			"text": "3. La prise en main"
+		},
+		{
+			"type": "p",
+			"text": "Zapier présente les étapes les unes sous les autres, comme une liste. Un dirigeant qui n'a jamais fait ce genre de montage s'y retrouve en général plus vite."
+		},
+		{
+			"type": "p",
+			"text": "Make affiche un schéma où les modules sont reliés par des traits. Il gère plus facilement les embranchements, les boucles sur une liste de lignes et les filtres, mais il faut plus de temps pour le maîtriser."
+		},
+		{
+			"type": "h3",
+			"text": "4. L'entretien"
+		},
+		{
+			"type": "p",
+			"text": "Une liaison qui marche le premier jour peut s'arrêter trois mois plus tard. Un mot de passe change, un accès expire, un logiciel renomme un champ, un salarié part avec le compte sur lequel tout a été monté."
+		},
+		{
+			"type": "p",
+			"text": "Le prix d'abonnement se voit tout de suite, le temps d'entretien se découvre au bout de quelques mois. Plus vous créez d'enchaînements, plus il faut quelqu'un qui sache les relire et les réparer."
+		},
+		{
+			"type": "exergue",
+			"text": "Le prix d'abonnement se voit tout de suite, le temps d'entretien se découvre au bout de quelques mois."
+		},
+		{
+			"type": "illus",
+			"name": "tableau-suivi"
+		},
+		{
+			"type": "h3",
+			"text": "5. Le suivi des erreurs"
+		},
+		{
+			"type": "p",
+			"text": "Les deux outils gardent un historique des exécutions et préviennent par mail quand une étape échoue. Make permet de prévoir dans le scénario ce qui se passe en cas d'erreur, Zapier propose de rejouer une tâche échouée."
+		},
+		{
+			"type": "p",
+			"text": "Dans les deux cas, l'alerte arrive dans une boîte mail. Si personne ne la lit, la liaison reste en panne sans que l'équipe le sache."
+		},
+		{
+			"type": "h2",
+			"text": "Ce que ni l'un ni l'autre ne fait seul",
+			"id": "ce-que-ni-l-un-ni-l-autre-ne-fait-seul"
+		},
+		{
+			"type": "p",
+			"text": "Zapier et Make transportent des informations d'un logiciel à l'autre. Ils ne savent pas, sans que vous le construisiez, qu'un devis signé a produit une facture avec un mauvais taux de TVA."
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Le suivi d'ensemble** : voir d'un coup d'œil quelles liaisons tournent, lesquelles sont arrêtées et pourquoi.",
+				"**La validation humaine** : une étape où quelqu'un relit avant qu'un message parte chez un client se construit et se teste à part.",
+				"**La fiche client unique** : chaque liaison copie une information, aucune ne rassemble l'historique d'un client au même endroit.",
+				"**La responsabilité** : quand une liaison casse, l'outil vous prévient, il ne répare rien."
+			]
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Liaisons entre vos outils",
+			"etiquette": "Dernières exécutions",
+			"lignes": [
+				{
+					"nom": "Formulaire vers fichier",
+					"detail": "Nouveaux contacts créés",
+					"montant": "12 passages",
+					"statut": "Fonctionne",
+					"ton": "ok"
+				},
+				{
+					"nom": "Devis signé vers facture",
+					"detail": "Champ TVA introuvable",
+					"montant": "3 échecs",
+					"statut": "À corriger",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Agenda vers fiche client",
+					"detail": "Connexion à renouveler",
+					"montant": "0 passage",
+					"statut": "Accès expiré",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Relance devis à J+3",
+					"detail": "Messages préparés",
+					"montant": "2 à valider",
+					"statut": "En attente",
+					"ton": "attente"
+				}
+			],
+			"pied": {
+				"libelle": "Liaisons à surveiller",
+				"valeur": "2 sur 4"
+			}
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**Une liaison sans personne pour la surveiller finit par tomber en panne en silence.** Avant de choisir l'outil, désignez qui lira les alertes et qui réparera."
+		},
+		{
+			"type": "h2",
+			"text": "Garder la main avant chaque envoi",
+			"id": "garder-la-main-avant-chaque-envoi"
+		},
+		{
+			"type": "p",
+			"text": "Le risque le plus sérieux d'une liaison mal réglée est un message parti chez un client sans relecture. Une relance envoyée pour un devis déjà signé abîme la relation plus vite qu'un oubli."
+		},
+		{
+			"type": "p",
+			"text": "Je règle toujours ces enchaînements de la même façon : le message est préparé, puis il attend une validation. Un assistant IA peut rédiger le brouillon à partir de la fiche client, la personne responsable le relit et l'envoie d'un clic."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Bastien Roux, Roux Paysage",
+			"objet": "Votre devis D-0527 pour l'entretien des espaces verts",
+			"message": "Bonjour Bastien,\nJe reviens vers vous au sujet du devis D-0527 de 3 160 € envoyé le 9 décembre.\nAvez-vous pu le regarder ? Je peux l'ajuster si besoin.\nBonne journée,\nClaire Dumas",
+			"statut": "Préparée, à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "p",
+			"text": "Pour les messages eux-mêmes, le guide sur la [relance d'un devis sans réponse](/guides/relance-devis-sans-reponse) donne un calendrier et des modèles prêts à copier."
+		},
+		{
+			"type": "h2",
+			"text": "Lequel choisir selon votre situation",
+			"id": "lequel-choisir-selon-votre-situation"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**Zapier** convient si vous voulez deux ou trois liaisons simples, montées par vous ou un salarié, sans formation particulière.",
+				"**Make** convient si vos enchaînements ont des conditions, plusieurs branches ou des listes à traiter ligne par ligne, et si quelqu'un a le temps d'apprendre l'outil.",
+				"**Aucun des deux** si l'un de vos logiciels clés n'a pas de connecteur et que personne dans l'équipe ne sait lire une documentation technique."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Avant de trancher, faites la liste de vos outils et des informations recopiées de l'un à l'autre. Si vous hésitez encore sur l'outil central du fichier clients, le guide [CRM pour PME](/guides/crm-pme) aide à poser les bonnes questions."
+		},
+		{
+			"type": "h2",
+			"text": "Quand un accompagnement devient utile",
+			"id": "quand-un-accompagnement-devient-utile"
+		},
+		{
+			"type": "p",
+			"text": "Un accompagnement se justifie quand les liaisons touchent vos clients, vos devis ou vos factures, et qu'une erreur coûte une relation ou un paiement. Il se justifie aussi quand personne dans l'équipe n'a le temps de surveiller les alertes."
+		},
+		{
+			"type": "p",
+			"text": "C'est le travail que je fais au quotidien : [relier vos outils sans en changer](/), autour d'une fiche client et d'un suivi qui montre ce qui coince. Je choisis l'outil de liaison selon vos logiciels, et je reste votre seul interlocuteur de l'audit à la mise en service."
+		}
+	],
+	"faq": [
+		{
+			"q": "Peut-on commencer gratuitement avec Zapier ou Make ?",
+			"a": "Oui, les deux proposent une offre gratuite, limitée en volume et en fonctions. Elle suffit pour tester une liaison simple. Vérifiez les limites en vigueur sur leurs pages tarifs avant de vous lancer, elles changent régulièrement."
+		},
+		{
+			"q": "Peut-on passer de Zapier à Make, ou l'inverse ?",
+			"a": "Il n'existe pas de bouton pour transférer vos enchaînements d'un outil à l'autre. Il faut les reconstruire et les tester un par un, ce qui prend du temps si vous en avez beaucoup."
+		},
+		{
+			"q": "Faut-il savoir coder pour utiliser ces outils ?",
+			"a": "Non pour les liaisons simples entre applications qui ont un connecteur. Oui, ou presque, dès qu'il faut appeler l'interface technique d'un logiciel sans connecteur ou transformer des données complexes."
+		},
+		{
+			"q": "Qui répare quand une liaison s'arrête ?",
+			"a": "La personne qui l'a montée, en général. Si c'est un salarié qui a quitté l'entreprise ou un prestataire injoignable, la liaison reste en panne. Gardez les comptes au nom de l'entreprise et notez ce que fait chaque enchaînement."
+		}
+	],
+	"cta": {
+		"h2": "Quels outils relier en premier ?",
+		"text": "Avant de choisir entre Zapier et Make, il faut savoir quelles informations circulent mal entre vos outils. Le [diagnostic gratuit](/diagnostic) prend trois minutes et vous montre la carte de vos outils, sans email demandé pour voir le résultat. Vous repartez avec une idée claire de ce qu'il faut relier en premier.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
