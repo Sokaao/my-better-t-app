@@ -1,0 +1,307 @@
+{
+	"slug": "mail-confirmation-rendez-vous",
+	"title": "Mail de confirmation de rendez-vous : 2 modèles à copier",
+	"description": "Mail de confirmation de rendez-vous et rappel de la veille : deux modèles à copier, les informations à ne pas oublier et comment les préparer depuis l'agenda.",
+	"h1": "Mail de confirmation de rendez-vous : 2 modèles et le rappel de la veille",
+	"intro": [
+		"Un rendez-vous client se prend souvent au téléphone. Il s'inscrit dans l'agenda, puis se confirme depuis une autre boîte mail, quand quelqu'un y pense. Le client oublie, le technicien trouve porte close, et la demi-journée est perdue.",
+		"Ce guide vous donne un mail de confirmation de rendez-vous prêt à copier, un rappel pour la veille et les informations à ne jamais oublier. Il montre aussi comment préparer ces messages depuis l'agenda, sans recopier les coordonnées du client."
+	],
+	"summary": [
+		"**Six informations** dans chaque confirmation : date, adresse, durée, interlocuteur, pièces à préparer, report.",
+		"**Deux modèles à copier** : la confirmation et le rappel de la veille.",
+		"**Aucune recopie** : l'agenda et la fiche client remplissent le message, vous le validez."
+	],
+	"promise": "Deux modèles à copier (confirmation et rappel de la veille), la liste des informations à y mettre et une façon de les préparer depuis l'agenda.",
+	"published": "2027-01-02",
+	"updated": "2027-01-02",
+	"author": "Frédéric Mallet",
+	"readingMinutes": 6,
+	"heroIllus": "outils-relies",
+	"blocks": [
+		{
+			"type": "h2",
+			"text": "Ce que le mail doit contenir",
+			"id": "ce-que-le-mail-doit-contenir"
+		},
+		{
+			"type": "p",
+			"text": "Le client doit pouvoir venir, ou vous recevoir, sans rappeler personne. Je vérifie six informations avant chaque envoi :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**La date et l'heure**, avec le jour de la semaine : « jeudi 14 janvier » se lit mieux qu'une date seule.",
+				"**L'adresse complète** : numéro, étage, code d'accès, où se garer. Pour une visio, le lien.",
+				"**La durée prévue**, pour que le client bloque le bon créneau de son côté.",
+				"**Le nom de la personne qui vient** et un numéro où la joindre le jour même.",
+				"**Les pièces ou accès à préparer** : plans, carnet d'entretien, clé du local, compteur accessible.",
+				"**La façon de déplacer le rendez-vous**, avec un délai de prévenance si vous en avez un."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Les deux dernières lignes évitent les déplacements pour rien. Un client prévenu prépare l'accès. Un client qui sait comment décaler prévient plutôt que de ne pas ouvrir."
+		},
+		{
+			"type": "h2",
+			"text": "Le modèle de confirmation à copier",
+			"id": "le-modele-de-confirmation"
+		},
+		{
+			"type": "p",
+			"text": "Envoyez-le dès que le rendez-vous est fixé, pendant que les détails sont frais. Gardez les crochets : chacun correspond à une information qui existe déjà dans votre agenda ou votre fichier clients."
+		},
+		{
+			"type": "message",
+			"label": "Modèle de mail de confirmation de rendez-vous",
+			"subject": "Confirmation de votre rendez-vous du [jour] [date] à [heure]",
+			"lines": [
+				"Bonjour [Prénom Nom],",
+				"",
+				"Je vous confirme notre rendez-vous :",
+				"Date et heure : [jour] [date], à [heure]",
+				"Durée prévue : [durée]",
+				"Lieu : [adresse complète, étage, code d'accès, stationnement] ou [lien de visio]",
+				"Avec : [prénom de l'intervenant], [fonction], joignable au [téléphone]",
+				"Objet : [visite, intervention, réunion]",
+				"",
+				"Pour que le rendez-vous soit utile, merci de préparer : [pièces, accès, documents].",
+				"",
+				"Si vous devez le déplacer, répondez simplement à ce mail ou appelez le [téléphone], de préférence [délai] à l'avance.",
+				"",
+				"À [jour],",
+				"[Signature]"
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "astuce",
+			"text": "Mettez la date et l'heure dans l'**objet du mail**. Le client retrouve le rendez-vous en cherchant dans sa boîte, sans ouvrir chaque message."
+		},
+		{
+			"type": "h2",
+			"text": "Le rappel de la veille",
+			"id": "le-rappel-de-la-veille"
+		},
+		{
+			"type": "p",
+			"text": "La confirmation part parfois deux ou trois semaines avant le rendez-vous. Entre-temps, le client a reçu beaucoup d'autres mails. Le rappel de la veille remet le rendez-vous en mémoire au moment où il peut encore s'organiser."
+		},
+		{
+			"type": "p",
+			"text": "Envoyez-le en journée plutôt que tard le soir. Si le client annule, il vous reste une chance de proposer le créneau à quelqu'un d'autre."
+		},
+		{
+			"type": "message",
+			"label": "Modèle de rappel la veille, par mail",
+			"subject": "Rappel : notre rendez-vous demain à [heure]",
+			"lines": [
+				"Bonjour [Prénom],",
+				"",
+				"Petit rappel : nous avons rendez-vous demain, [jour] [date], à [heure], [adresse ou lien de visio].",
+				"Pensez à [pièce ou accès à préparer].",
+				"",
+				"Si un imprévu survient, prévenez-nous au [téléphone] : nous trouverons un autre créneau.",
+				"",
+				"[Signature]"
+			]
+		},
+		{
+			"type": "message",
+			"label": "Version courte pour SMS ou WhatsApp",
+			"lines": [
+				"Bonjour [Prénom], rappel de notre rendez-vous demain [jour] à [heure], [adresse]. Pensez à [pièce à préparer]. Un imprévu ? Appelez le [téléphone]. [Prénom], [entreprise]"
+			]
+		},
+		{
+			"type": "ecran",
+			"modele": "suivi",
+			"titre": "Rendez-vous de demain",
+			"etiquette": "Jeudi 14 janvier",
+			"lignes": [
+				{
+					"nom": "Claire Dumas",
+					"detail": "Visite technique à Uzès",
+					"montant": "9 h 00",
+					"statut": "Confirmé",
+					"ton": "ok"
+				},
+				{
+					"nom": "Menuiserie Aubry",
+					"detail": "Réunion de chantier",
+					"montant": "11 h 30",
+					"statut": "Adresse à vérifier",
+					"ton": "alerte"
+				},
+				{
+					"nom": "Thomas Girard",
+					"detail": "Intervention chaudière",
+					"montant": "14 h 00",
+					"statut": "Rappel prêt",
+					"ton": "attente"
+				},
+				{
+					"nom": "Cabinet Peyre",
+					"detail": "Point d'étape en visio",
+					"montant": "16 h 30",
+					"statut": "Rappel prêt",
+					"ton": "attente"
+				}
+			],
+			"pied": {
+				"libelle": "Rappels prêts à valider",
+				"valeur": "2 sur 4"
+			}
+		},
+		{
+			"type": "p",
+			"text": "Une liste comme celle-ci, regardée chaque après-midi, montre qui a confirmé, quel rappel reste à envoyer et quelle fiche est incomplète."
+		},
+		{
+			"type": "h2",
+			"text": "4 oublis qui font rater un rendez-vous",
+			"id": "quatre-oublis-a-eviter"
+		},
+		{
+			"type": "p",
+			"text": "Avec un bon modèle, les erreurs restantes viennent de la recopie d'un outil à l'autre. En voici quatre à surveiller :"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"**Recopier l'adresse depuis un ancien mail** : le client a déménagé, ou l'intervention a lieu sur un autre site que le siège.",
+				"**Repartir de la confirmation précédente** et laisser la date ou l'heure d'un autre client.",
+				"**Confirmer depuis une boîte que personne ne lit** : le client répond pour décaler, et sa réponse reste sans suite.",
+				"**Déplacer le rendez-vous dans l'agenda sans prévenir le client**, ou prévenir le client sans changer l'agenda."
+			]
+		},
+		{
+			"type": "p",
+			"text": "Chaque information recopiée à la main est une occasion de se tromper d'adresse ou d'heure. Et chaque outil qui garde sa propre version du rendez-vous finit par contredire les autres."
+		},
+		{
+			"type": "exergue",
+			"text": "Chaque information recopiée à la main est une occasion de se tromper d'adresse ou d'heure."
+		},
+		{
+			"type": "h2",
+			"text": "Préparer la confirmation depuis l'agenda",
+			"id": "preparer-depuis-l-agenda"
+		},
+		{
+			"type": "p",
+			"text": "L'agenda sait quand et où a lieu le rendez-vous. Le fichier clients connaît le nom, le mail, le téléphone et l'adresse. Le mail de confirmation n'a besoin que de ces deux sources."
+		},
+		{
+			"type": "h3",
+			"text": "Avec l'invitation de l'agenda"
+		},
+		{
+			"type": "p",
+			"text": "Google Agenda et Outlook peuvent envoyer une invitation au client quand vous l'ajoutez comme participant. C'est un bon début, à une condition : l'invitation ne contient que ce qui est écrit dans l'événement."
+		},
+		{
+			"type": "p",
+			"text": "Si l'adresse, la durée ou les pièces à préparer n'y figurent pas, elles ne partent pas. Et il faut encore taper l'adresse mail du client à la main. Pour que deux agendas restent d'accord, voyez aussi [synchroniser un agenda Outlook et Google](/guides/synchroniser-agenda-outlook-google)."
+		},
+		{
+			"type": "h3",
+			"text": "Avec l'agenda relié au fichier clients"
+		},
+		{
+			"type": "p",
+			"text": "Prenons une entreprise de quinze salariés, à titre d'exemple. La personne à l'accueil crée le rendez-vous dans l'agenda et choisit le client dans la liste. La fiche client fournit l'adresse et le mail, le type d'intervention fournit la durée et les pièces à préparer, et la confirmation arrive prête à relire."
+		},
+		{
+			"type": "ecran",
+			"modele": "relance",
+			"canal": "email",
+			"destinataire": "Thomas Girard",
+			"objet": "Confirmation de votre rendez-vous du jeudi 14 janvier à 14 h",
+			"message": "Bonjour Monsieur Girard,\nJe confirme notre intervention sur votre chaudière jeudi 14 janvier à 14 h, 12 rue des Lilas à Nîmes (environ 1 h 30).\nMerci de préparer le carnet d'entretien de l'appareil.\nPour déplacer le rendez-vous, répondez à ce mail.\nMarc Vidal, Thermique Vidal",
+			"statut": "Prête, à valider",
+			"bouton": "Valider et envoyer"
+		},
+		{
+			"type": "p",
+			"text": "Personne ne recopie les coordonnées : elles viennent de la fiche. Si la fiche n'a pas d'adresse, le message est signalé au lieu de partir avec un trou. C'est ce que je fais au quotidien : [relier vos outils sans en changer](/), agenda et messagerie compris."
+		},
+		{
+			"type": "h2",
+			"text": "L'assistant prépare, vous validez",
+			"id": "l-assistant-prepare-vous-validez"
+		},
+		{
+			"type": "p",
+			"text": "Un assistant IA branché sur l'agenda peut préparer chaque confirmation, puis chaque rappel de la veille, et les placer dans une liste à valider. Vous relisez, vous corrigez si besoin, vous envoyez d'un clic."
+		},
+		{
+			"type": "p",
+			"text": "Ce qu'il ne fait jamais seul :"
+		},
+		{
+			"type": "ul",
+			"items": [
+				"**envoyer** un message à un client sans votre validation ;",
+				"**déplacer** ou annuler un rendez-vous ;",
+				"**inventer** une adresse ou une durée qui manque dans la fiche ;",
+				"**répondre** à un client qui demande à décaler."
+			]
+		},
+		{
+			"type": "p",
+			"text": "La règle tient en une phrase : « Il relance, il classe, il prépare. Vous décidez, vous validez, vous signez. »"
+		},
+		{
+			"type": "illus",
+			"name": "ia-prepare"
+		},
+		{
+			"type": "h2",
+			"text": "Par où commencer",
+			"id": "par-ou-commencer"
+		},
+		{
+			"type": "ol",
+			"items": [
+				"Copiez les deux modèles et adaptez la signature à votre entreprise.",
+				"Pour chaque crochet, notez l'outil où se trouve l'information aujourd'hui.",
+				"Comptez les informations que votre équipe tape deux fois : dans l'agenda, puis dans le mail."
+			]
+		},
+		{
+			"type": "encadre",
+			"genre": "retenir",
+			"text": "**Un rendez-vous, une seule source.** L'heure vit dans l'agenda, l'adresse dans la fiche client : le mail les reprend sans que personne les recopie."
+		},
+		{
+			"type": "p",
+			"text": "Si votre fichier clients est encore un tableur, commencez par [les colonnes utiles d'un fichier clients sous Excel](/guides/fichier-client-excel). Le [diagnostic](/diagnostic) en ligne vous montre ensuite où vos outils se parlent, et où votre équipe fait le lien à la main."
+		}
+	],
+	"faq": [
+		{
+			"q": "Quand envoyer le mail de confirmation de rendez-vous ?",
+			"a": "Dès que le rendez-vous est fixé, le jour même. Les détails sont encore frais et le client peut signaler tout de suite une erreur d'adresse ou d'horaire. Le rappel part ensuite la veille, en journée."
+		},
+		{
+			"q": "Faut-il demander au client de confirmer sa présence ?",
+			"a": "Seulement si quelqu'un lit les réponses et met l'agenda à jour. Sinon, le client répond dans le vide. Une phrase qui explique comment déplacer le rendez-vous suffit souvent."
+		},
+		{
+			"q": "Le rappel de la veille doit-il partir par mail, SMS ou WhatsApp ?",
+			"a": "Prenez le canal que le client lit le plus vite. Le mail garde l'adresse et les pièces à préparer au même endroit que la confirmation ; un message court sur le téléphone se lit plus vite. Certaines entreprises envoient les deux."
+		},
+		{
+			"q": "L'invitation envoyée par l'agenda suffit-elle ?",
+			"a": "Elle peut suffire si l'événement contient tout : adresse complète, durée, pièces à préparer, numéro à joindre. Si ces informations sont ailleurs, dans un mail ou un tableur, l'invitation part incomplète."
+		}
+	],
+	"cta": {
+		"h2": "Où se perdent vos rendez-vous ?",
+		"text": "Si chaque confirmation demande d'ouvrir l'agenda, le fichier clients et une autre boîte mail, le problème vient de la façon dont l'information circule entre vos outils. Le [diagnostic gratuit](/diagnostic) prend trois minutes : vous décrivez vos outils, puis on en parle trente minutes en visio. Vous repartez avec un plan clair, que vous travailliez avec moi ou non.",
+		"label": "Faire mon diagnostic",
+		"href": "/diagnostic"
+	}
+}
